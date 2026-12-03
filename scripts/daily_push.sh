@@ -9,6 +9,12 @@ python3 scripts/probe.py
 python3 scripts/discover.py
 python3 scripts/build_site.py
 
+# 1.2 生成中文日报 + changes.json（唯一调度点：2026-12-03 起由本脚本接管，
+#     原 Hermes cron 09:00 free_api_daily.sh 不再调用 daily_digest.py 以免双跑）。
+#     写入面与 probe.py 不重叠：本步只写 reports/、changes.json、snapshots/(gitignored)。
+#     失败不阻塞主流程，避免日报问题挡住实测推送。
+python3 daily_digest.py || echo "daily_digest 失败，不阻塞主流程"
+
 # 1.5 构建视频选题库（汇总 HF/GitHub 监控产出 + 本站发现）
 python3 scripts/build_topic_bank.py || echo "选题库构建失败，不阻塞主流程"
 
@@ -19,7 +25,7 @@ cp site/index.html site/data.json docs/
 # 3. 提交推送（credential helper 用 .git/.freehub-cred）
 export GIT_TERMINAL_PROMPT=0
 git config credential.helper 'store --file=.git/.freehub-cred'
-git add data site docs video/topic_bank.json video/topic_bank.md
+git add data site docs video/topic_bank.json video/topic_bank.md changes.json reports/
 if git diff --staged --quiet; then
   echo "$(date '+%F %T') 无变化"
   exit 0
