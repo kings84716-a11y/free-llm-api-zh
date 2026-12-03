@@ -1,11 +1,5 @@
 {
- "new_or_models": [
-  "particle-ai/particle-1:free",
-  "recursive/flint-v1.1:free",
-  "~recursive/flint-latest:free"
- ],
- "gone_or_models": [
-  "recursive/flint-v1.0:free"
- ],
+ "new_or_models": [],
+ "gone_or_models": [],
  "new_providers": []
 }
