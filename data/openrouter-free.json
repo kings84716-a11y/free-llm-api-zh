@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-01T09:00:02+08:00",
-  "count": 13,
+  "checked_at": "2026-12-03T17:09:59+08:00",
+  "count": 15,
   "models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -76,8 +76,20 @@
       "modality": "text,image"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "context": 262144,
+      "modality": "text"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "context": 1000000,
+      "modality": "text"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
       "context": 262144,
       "modality": "text"
     }
