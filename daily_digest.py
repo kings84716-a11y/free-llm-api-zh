@@ -142,7 +142,9 @@ def main():
         L.append(f"### {tier_names[tier]}"); L.append("")
         for p in providers:
             if p["tier"]!=tier: continue
-            keyflag="✅已接" if p["status"]=="in_use" else ("🔑待注册" if p["need_key"] else "🆓无需key")
+            # providers.json 无 "status" 字段（schema 漂移修复 2026-12-03）；
+            # 已接 = keys.env 里配了该平台的 key_env
+            keyflag="✅已接" if (p.get("key_env") and p["key_env"] in keys) else ("🔑待注册" if p.get("need_key") else "🆓无需key")
             al=alive.get(p["id"],("",""))
             alicon={"alive":"🟢","alive_auth":"🔐","http_err":"🟡","down":"🔴"}.get(al[0],"⚪")
             L.append(f"- {alicon} **{p['name']}** [{keyflag}] — {p['free_quota']}")
@@ -163,7 +165,7 @@ def main():
         if changes["gone_or_models"]: L+=["**下架的免费模型：**"]+[f"- `{x}`" for x in changes["gone_or_models"]]
         L.append("")
     L+=["## 🪦 已失效/改收费（别再推荐）",""]
-    dep=json.load(open(os.path.join(BASE,"providers.json"))).get("deprecated_2026",[])
+    dep=json.load(open(os.path.join(BASE,"providers.json"))).get("deprecated",[])
     for x in dep: L.append(f"- ~~{x['name']}~~ — {x['reason']}")
     L.append("")
     rep="\n".join(L)
