@@ -1,7 +1,7 @@
-# 视频选题库（自动生成 2026-12-03 09:10，共 132 条）
+# 视频选题库（自动生成 2026-12-03 11:17，共 132 条）
 
 
-## 其他AI工具（51 条）
+## 其他AI工具（52 条）
 - [GitHub|评分5] gokayfem/glsl-studies
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/gokayfem/glsl-studies
 - [GitHub|评分3] RParagon/Launcher-do-rafa
@@ -10,34 +10,34 @@
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/Saxenamadhav72/asana-desktop-advanced
 - [GitHub|评分3] Tusharh619/advanced-ip-scanner-2
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/Tusharh619/advanced-ip-scanner-2
+- [HuggingFace|评分0] mlx-community/Youtu-Embedding-fp16
+    钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Youtu-Embedding-fp16
+- [HuggingFace|评分0] mlx-community/Youtu-Embedding-8bit
+    钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Youtu-Embedding-8bit
 - [HuggingFace|评分0] mlx-community/Lumine2-bf16
     钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Lumine2-bf16
 - [HuggingFace|评分0] mlx-community/Lumine2-8bit
     钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Lumine2-8bit
-- [HuggingFace|评分0] mlx-community/Inkling-2-Mini-MLX-Affine
-    钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Inkling-2-Mini-MLX-Affine
-- [HuggingFace|评分0] mlx-community/Edge0-120B-MLX
-    钩子：新出的AI开源项目，值不值得跟 ｜ https://huggingface.co/mlx-community/Edge0-120B-MLX
 
 ## 开源大模型（48 条）
 - [GitHub|评分4] Root0ne/gguf-radar
     钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://github.com/Root0ne/gguf-radar
-- [HuggingFace|评分1] mradermacher/DesignWorld-35B-RL-i1-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/DesignWorld-35B-RL-i1-GGUF
-- [HuggingFace|评分1] mradermacher/Lumine2-EN-i1-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Lumine2-EN-i1-GGUF
-- [HuggingFace|评分1] mradermacher/Tiamat-70B-i1-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Tiamat-70B-i1-GGUF
-- [HuggingFace|评分1] mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-GGUF
-- [HuggingFace|评分1] mradermacher/Detective-Qwen3-4B-Reasoner-v1-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Detective-Qwen3-4B-Reasoner-v1-GGUF
-- [HuggingFace|评分1] mradermacher/Concise-9B-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Concise-9B-GGUF
-- [HuggingFace|评分1] mradermacher/smolgpt-fables-i1-GGUF
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/smolgpt-fables-i1-GGUF
+- [HuggingFace|评分1] mradermacher/Weird-Magnum-Diamond-24B-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Weird-Magnum-Diamond-24B-GGUF
+- [HuggingFace|评分1] mradermacher/Tema_Q-X9-Thinking-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Tema_Q-X9-Thinking-GGUF
+- [HuggingFace|评分1] mradermacher/Arsenal-edge-4B-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/Arsenal-edge-4B-GGUF
+- [HuggingFace|评分1] mradermacher/RAVO-VAD-4B-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/RAVO-VAD-4B-GGUF
+- [HuggingFace|评分1] mradermacher/augury-2-vl-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/augury-2-vl-GGUF
+- [HuggingFace|评分1] mradermacher/BillyTheKid1903_SLERP-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/BillyTheKid1903_SLERP-GGUF
+- [HuggingFace|评分1] mradermacher/DarknessEnthroned_saiga_fp32-GGUF
+    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://huggingface.co/mradermacher/DarknessEnthroned_saiga_fp32-GGUF
 
-## AI图像/老照片修复（14 条）
+## AI图像/老照片修复（13 条）
 - [GitHub|评分3] riverstudio29/freepik-ai-pro-2026
     钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://github.com/riverstudio29/freepik-ai-pro-2026
 - [HuggingFace|评分3] unsloth/MiniMax-H3-Image-GGUF
@@ -50,22 +50,26 @@
     钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://huggingface.co/unsloth/MOSS-Image-SFT-GGUF
 - [HuggingFace|评分3] unsloth/flux-3-image-klein-pup-GGUF
     钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://huggingface.co/unsloth/flux-3-image-klein-pup-GGUF
-- [HuggingFace|评分2] mlx-community/Ming-Image-0.2-Design-4bit
-    钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://huggingface.co/mlx-community/Ming-Image-0.2-Design-4bit
 - [HuggingFace|评分2] unsloth/MiniMax-H3-Image-FP8
     钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://huggingface.co/unsloth/MiniMax-H3-Image-FP8
+- [HuggingFace|评分2] unsloth/flux-3-image-klein-base-FP8
+    钩子：老照片修复/AI出图新神器，开源免费本地跑 ｜ https://huggingface.co/unsloth/flux-3-image-klein-base-FP8
 
-## 无审查模型（6 条）
+## 无审查模型（8 条）
 - [GitHub|评分5] paipiange/uncensored-nsfw-ai-zh
     钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://github.com/paipiange/uncensored-nsfw-ai-zh
-- [HuggingFace|评分4] mradermacher/Qwen2.5-1.5B-abliterated-mobile-i1-GGUF
-    钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/mradermacher/Qwen2.5-1.5B-abliterated-mobile-i1-GGUF
+- [HuggingFace|评分4] mradermacher/Laguna-S-2.1-Uncensored-Heretic-GGUF
+    钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/mradermacher/Laguna-S-2.1-Uncensored-Heretic-GGUF
+- [HuggingFace|评分4] mradermacher/GPT-OSS-120B-abliterated-v2-bf16-GGUF
+    钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/mradermacher/GPT-OSS-120B-abliterated-v2-bf16-GGUF
 - [HuggingFace|评分4] AtomicChat/Inkling-2-Mini-Uncensored-GGUF
     钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
 - [HuggingFace|评分4] orcarouter/Inkling-2-Mini-abliterated-GGUF
     钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF
 - [HuggingFace|评分4] DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF
     钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF
+- [HuggingFace|评分4] AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
+    钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
 - [HuggingFace|评分3] OpenUncensored/Ergo-Uncensored
     钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://huggingface.co/OpenUncensored/Ergo-Uncensored
 
@@ -81,17 +85,13 @@
 - [GitHub|评分3] Rituwijaya/topaz-video-ai-5
     钩子：本地跑AI视频/数字人，新出的这个项目什么水平 ｜ https://github.com/Rituwijaya/topaz-video-ai-5
 
-## AI Agent（3 条）
+## AI Agent（2 条）
 - [GitHub|评分3] mocasus/unprompted
     钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/mocasus/unprompted
-- [HuggingFace|评分1] mradermacher/Vex-35B-A3B-CyberAgent-GGUF
-    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://huggingface.co/mradermacher/Vex-35B-A3B-CyberAgent-GGUF
 - [HuggingFace|评分1] bartowski/j4n4_Vex-35B-A3B-CyberAgent-GGUF
     钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://huggingface.co/bartowski/j4n4_Vex-35B-A3B-CyberAgent-GGUF
 
-## AI语音/音乐（3 条）
-- [HuggingFace|评分2] mlx-community/Ming-omni-tts-0.5B-bf16
-    钩子：语音克隆/配音新方案，不用付费API ｜ https://huggingface.co/mlx-community/Ming-omni-tts-0.5B-bf16
+## AI语音/音乐（2 条）
 - [HuggingFace|评分2] inworld/voice-isolator
     钩子：语音克隆/配音新方案，不用付费API ｜ https://huggingface.co/inworld/voice-isolator
 - [HuggingFace|评分2] Ekam/Libra-TTS
