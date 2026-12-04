@@ -1,0 +1,81 @@
+{
+  "_doc": "16GB Mac mini 专题的『内存账 × 速度』合并视图数据源。screen.py --pipeline 读它。",
+  "_红线": [
+    "tok_s / prefill_tok_s 只允许两种来源：(a) 我们自己机器上的 bench.json 实测（source 填 bench:路径）；(b) 社区一手数据并附可核验 URL + 环境（source 填 url:...）。",
+    "严禁估算速度。没有速度就留 null，报告会只输出内存账（这本身已经是有效结论）。",
+    "measured_on 必须写真实机器：16GB 原生 / 24GB 限制模拟 / 24GB 未限制 / 社区机器型号。",
+    "本文件里的既有条目全部来自 ~/.hermes/skills/ai-ops/mac-mini-local-models 里已核实的实测记录（24GB M4），标注为 24gb_measured，绝不能当成 16GB 实测。"
+  ],
+  "items": [
+    {
+      "model_id": "mradermacher/Vyom-9b-GGUF",
+      "base_model": "AaravAggarwal/Vyom-9b",
+      "params_b": 9.2,
+      "quant": "IQ4_XS",
+      "weight_gib": 3.73,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "tok_s": null,
+      "prefill_tok_s": null,
+      "measured_on": null,
+      "source": null,
+      "note": "内存账判定 ok_slow。9B 级 hybrid 在 24GB M4 上 4bit 档的锚点是 17-21 tok/s（Qwen3.5-9B 4bit，非本模型），需 16GB 等效机器实测后才能填速度。"
+    },
+    {
+      "model_id": "mradermacher/RAVO-VAD-9B-GGUF",
+      "base_model": "waynechu/RAVO-VAD-9B",
+      "params_b": 9.7,
+      "quant": "IQ4_XS",
+      "weight_gib": 3.65,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "tok_s": null,
+      "prefill_tok_s": null,
+      "measured_on": null,
+      "source": null,
+      "note": "带视觉塔的 9B（mmproj 单独加载），视觉侧内存要另算 0.3-1G，实测时务必一并记录。"
+    },
+    {
+      "model_id": "Qwen/Qwen3-8B-GGUF",
+      "base_model": "Qwen/Qwen3-8B",
+      "params_b": 8.2,
+      "quant": "Q4_K_M",
+      "weight_gib": 4.68,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "tok_s": null,
+      "prefill_tok_s": null,
+      "measured_on": null,
+      "source": null,
+      "note": "对照组/教材：全注意力 dense，144 KiB/tok，32K 就要 4.5G KV —— 用来讲『为什么同尺寸 hybrid 能在 16GB 上跑长上下文』。"
+    },
+    {
+      "model_id": "unsloth/Qwen3.8-27B-GGUF",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "params_b": 27.2,
+      "quant": "IQ3_XS(最小档, names may vary)",
+      "weight_gib": 5.77,
+      "backend": "llama.cpp",
+      "ctx": 4096,
+      "tok_s": null,
+      "prefill_tok_s": null,
+      "measured_on": null,
+      "source": null,
+      "note": "24GB M4 上 27B oQ3e ≈11-13 tok/s（omlx skill 实测，MLX 路线）。16GB 上能否跑通是未知，本集就是要实测这个。"
+    },
+    {
+      "model_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "base_model": null,
+      "params_b": 27.0,
+      "quant": "最小档(3值量化)",
+      "weight_gib": 5.58,
+      "backend": "llama.cpp",
+      "ctx": 4096,
+      "tok_s": null,
+      "prefill_tok_s": null,
+      "measured_on": null,
+      "source": null,
+      "note": "三值量化 27B，内存账 demo（建议上下文只有 4096）。速度必须 16GB 等效实测。"
+    }
+  ]
+}

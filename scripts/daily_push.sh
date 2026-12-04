@@ -18,6 +18,10 @@ python3 daily_digest.py || echo "daily_digest 失败，不阻塞主流程"
 # 1.5 构建视频选题库（汇总 HF/GitHub 监控产出 + 本站发现）
 python3 scripts/build_topic_bank.py || echo "选题库构建失败，不阻塞主流程"
 
+# 1.6 多内存档硬件适配重算（hwfit 口径：真实权重字节 + base config 实算 KV）
+#     只刷新判定列，不动模型类型/评分；HF 限流时会跳过（失败不阻塞）。
+python3 scripts/backfill_hwfit.py --only-missing || echo "hwfit 回填失败，不阻塞主流程"
+
 # 2. 同步 site -> docs（Pages 从 /docs 发布）
 mkdir -p docs
 cp site/index.html site/data.json docs/
