@@ -47,13 +47,21 @@
 | `build_decision_tree.py` | 生成 `evidence/decision_tree.{json,md}` 与指南数据 |
 | `evidence/decision_tree.json` | 决策树：4 内存 × 3 上下文 × 3 后端 = 36 分支 + 16GB 闸门计划 |
 | `evidence/decision_tree.md` | 可读摘要（含 16GB 闸门通过的模型与拒绝理由） |
-| `storyboard_vertical.json` | 竖屏 18 场景分镜（含实测时长与时间码） |
-| `narration_script.md` | 中文旁白稿（含数字来源对照表） |
+| `storyboard_vertical.json` | 上一轮竖屏分镜（18 场景，已被 round2 取代） |
+| `narration_script.md` | 上一轮中文旁白稿（数字来源对照表仍有效） |
 | `live_shot_list.json` | 真机素材清单：G1 闸门（必拍）/ G2 预算内实测 / G3 24GB 全余量 / D 16GB 物理机缺口 |
 | `publish_kit.md` | 标题 / 封面 / 简介 / 标签 / 60s 剪辑点 / 发布红线 |
 | `evidence/fit_table.json` | 权重字节与逐模型内存账（hwfit 实算） |
 | `evidence/external_perf_ledger.json` | 社区速度数据台账（C 级，带 URL） |
 | `competitor_breakdown.md` | 13 个竞品拆解（抄什么 / 躲什么） |
+| **`competitor_breakdown_round2.md`** | **第二轮：15 个样本「怎么拍怎么剪」——章节节奏、画面形态、证据等级与限制** |
+| **`video_blueprint_round2.md`** | **逐镜头蓝图（15 镜 / 5:40，时间码来自 edge-tts 实测）** |
+| **`shot_execution_checklist.md`** | **Mac 侧录屏执行清单（G1/G2/G3 组、每镜头录多久、失败怎么留）** |
+| **`visual_budget_disclosure.md`** | **24GB 物理机按 16GB 预算测试的视觉方案（防误认成 16GB 机器）** |
+| `storyboard_vertical_round2.json` | 第二轮分镜（下游做图/做片的唯一数据源） |
+| `cards_round2/*.png` | 声明卡 / 内存账瀑布图 / 闸门拒绝卡（最小可用版，已目检） |
+| `evidence/round2/samples.json` | 15 个样本的结构化数据（含证据等级） |
+| `evidence/round2/budget_numbers.json` | 画面用预算数字（由 budget_gate 实算，勿手改） |
 
 ## 16GB 预算表（8K / llama.cpp / heavy）
 
@@ -120,8 +128,21 @@ python3 video/ep01-16gb-mac-model-selection/budget_gate.py --candidates video/ep
 # 测口播时长（改稿后必跑，刷新时间码要配合脚本）
 python3 video/ep01-16gb-mac-model-selection/measure_narration.py   # 需要 edge-tts
 
-# 校验：产出物一致性 + 预算闸门 + 35 项 hwfit 回归
+# ---- round2 视频蓝图链路（顺序不能颠倒）----
+V=video/ep01-16gb-mac-model-selection
+# 1) 测旁白真实时长（.venv-video 里有 edge-tts）
+~/free-api-hub/.venv-video/bin/python $V/measure_narration_round2.py
+# 2) 生成分镜 JSON（时间码/预算数字都从实算来，禁止手改）
+python3 $V/build_storyboard_round2.py
+# 3) 渲染人读版蓝图 + 三张关键卡
+python3 $V/render_blueprint_round2.py
+python3 $V/render_cards_round2.py
+# 4) 一致性校验（24GB/16GB 标注、禁用表述、时间码、样本字段）
+python3 $V/check_round2.py
+
+# 校验：产出物一致性 + 预算闸门 + 35 项 hwfit 回归 + round2
 python3 tests/test_ep01_assets.py
 python3 tests/test_ep01_budget_gate.py
 python3 tests/test_hwfit.py
+python3 tests/test_ep01_round2.py
 ```

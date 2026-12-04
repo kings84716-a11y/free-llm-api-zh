@@ -1,0 +1,236 @@
+{
+ "physical_ram_gb": 24,
+ "budget_ram_gb": 16,
+ "metal_wired_gib_16": 12.0,
+ "metal_wired_gib_wrong_if_24": 18.0,
+ "weight_cap_llama_8k": 6.7,
+ "weight_cap_lms_8k": 5.1,
+ "deductions_8k": {
+  "os_gib": 4.0,
+  "daily_apps_gib": 1.5,
+  "session_gib": 1.2,
+  "runtime_gib": 1.4,
+  "runtime_range": [
+   0.7,
+   1.4
+  ],
+  "safety_gib": 1.2
+ },
+ "models": {
+  "1.5B Q4_K_M": {
+   "verdict": "smooth",
+   "margin_gib": 6.94,
+   "weight_gib": 1.041,
+   "evidence": "E2_config_file"
+  },
+  "0.6B Q8_0": {
+   "verdict": "smooth",
+   "margin_gib": 6.73,
+   "weight_gib": 0.596,
+   "evidence": "E2_config_file"
+  },
+  "3.8B Q3_K_M": {
+   "verdict": "smooth",
+   "margin_gib": 5.23,
+   "weight_gib": 1.972,
+   "evidence": "E2_config_file"
+  },
+  "4B Q4_K_M": {
+   "verdict": "smooth",
+   "margin_gib": 4.75,
+   "weight_gib": 2.326,
+   "evidence": "E2_config_file"
+  },
+  "4B Q3_K_M": {
+   "verdict": "smooth",
+   "margin_gib": 4.41,
+   "weight_gib": 1.954,
+   "evidence": "E3_partial"
+  },
+  "8B Q4_K_M": {
+   "verdict": "ok_slow",
+   "margin_gib": 2.39,
+   "weight_gib": 4.682,
+   "evidence": "E2_config_file"
+  },
+  "14B Q3_K_M": {
+   "verdict": "demo",
+   "margin_gib": 0.13,
+   "weight_gib": 6.819,
+   "evidence": "E2_config_file"
+  },
+  "7B Q4_K_M": {
+   "verdict": "offload_only",
+   "margin_gib": -0.96,
+   "weight_gib": 8.722,
+   "evidence": "E2_config_file"
+  },
+  "27B UD-IQ3_XXS": {
+   "verdict": "offload_only",
+   "margin_gib": -3.66,
+   "weight_gib": 10.184,
+   "evidence": "E2_config_file"
+  }
+ },
+ "lmstudio_8k": {
+  "1.5B Q4_K_M": {
+   "verdict": "smooth",
+   "margin_gib": 5.34
+  },
+  "0.6B Q8_0": {
+   "verdict": "smooth",
+   "margin_gib": 5.13
+  },
+  "3.8B Q3_K_M": {
+   "verdict": "ok_slow",
+   "margin_gib": 3.63
+  },
+  "4B Q4_K_M": {
+   "verdict": "ok_slow",
+   "margin_gib": 3.15
+  },
+  "4B Q3_K_M": {
+   "verdict": "ok_slow",
+   "margin_gib": 2.81
+  },
+  "8B Q4_K_M": {
+   "verdict": "demo",
+   "margin_gib": 0.79
+  },
+  "14B Q3_K_M": {
+   "verdict": "offload_only",
+   "margin_gib": -1.47
+  },
+  "7B Q4_K_M": {
+   "verdict": "offload_only",
+   "margin_gib": -2.56
+  },
+  "27B UD-IQ3_XXS": {
+   "verdict": "offload_only",
+   "margin_gib": -5.26
+  }
+ },
+ "budget_32k": {
+  "cap": 6.7,
+  "counts": {
+   "smooth": 2,
+   "ok_slow": 1,
+   "demo": 2,
+   "offload_only": 4,
+   "no": 0
+  }
+ },
+ "tier24": {
+  "headline": "14B Q3_K_M",
+  "margin": 6.03,
+  "m8b": "smooth",
+  "m27b": "ok_slow"
+ },
+ "baseline_source": "design_baseline",
+ "baseline_measured": false,
+ "llama_8k_checked": {
+  "0.6B Q8_0": {
+   "weight_gib": 0.596,
+   "kv_gib": 0.875,
+   "must_gib": 1.47,
+   "headroom_gib": 5.23,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "1.5B Q4_K_M": {
+   "weight_gib": 1.041,
+   "kv_gib": 0.219,
+   "must_gib": 1.26,
+   "headroom_gib": 5.44,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "4B Q4_K_M": {
+   "weight_gib": 2.326,
+   "kv_gib": 1.125,
+   "must_gib": 3.45,
+   "headroom_gib": 3.25,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "4B Q3_K_M": {
+   "weight_gib": 1.954,
+   "kv_gib": 1.062,
+   "must_gib": 3.79,
+   "headroom_gib": 2.91,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "3.8B Q3_K_M": {
+   "weight_gib": 1.972,
+   "kv_gib": 1.0,
+   "must_gib": 2.97,
+   "headroom_gib": 3.73,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "7B Q4_K_M": {
+   "weight_gib": 8.722,
+   "kv_gib": 0.438,
+   "must_gib": null,
+   "headroom_gib": null,
+   "admit": false,
+   "code": "over_budget",
+   "reason": "权重+KV 共 9.16GiB，超 16GB 预算上限 6.70GiB（多了 2.46GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。"
+  },
+  "8B Q4_K_M": {
+   "weight_gib": 4.682,
+   "kv_gib": 1.125,
+   "must_gib": 5.81,
+   "headroom_gib": 0.89,
+   "admit": true,
+   "code": "ok",
+   "reason": null
+  },
+  "14B Q3_K_M": {
+   "weight_gib": 6.819,
+   "kv_gib": 1.25,
+   "must_gib": null,
+   "headroom_gib": null,
+   "admit": false,
+   "code": "over_budget",
+   "reason": "权重+KV 共 8.07GiB，超 16GB 预算上限 6.70GiB（多了 1.37GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。"
+  },
+  "27B UD-IQ3_XXS": {
+   "weight_gib": 10.184,
+   "kv_gib": 0.5,
+   "must_gib": null,
+   "headroom_gib": null,
+   "admit": false,
+   "code": "over_budget",
+   "reason": "权重+KV 共 11.86GiB，超 16GB 预算上限 6.70GiB（多了 5.16GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。"
+  }
+ },
+ "_disclosure": "所有数字由 build_storyboard_round2.py 调 budget_gate.compute()/plan_from_table() 实算；baseline_source=design_baseline（系统占用为设计值，真机基线待量）。",
+ "screens_scenario": {
+  "why": "竖屏主画面放「16GB / 8K」主场景，不是 12GB/4K —— 12GB 用户会把 12GiB Metal 闸门和物理 12GB 搞混",
+  "primary": {
+   "ram": 16,
+   "ctx": 8192,
+   "backend": "llama.cpp"
+  },
+  "alt_12gb": {
+   "ram": 12,
+   "ctx": 4096,
+   "backend": "llama.cpp"
+  },
+  "themes": {
+   "T1_水牌": "演示机的物理内存是多少就是多少；不是 16GB 就换真机占位卡，**不许把内存条 P 成 16GB**",
+   "T2_闸门": "闸门按 16 算，画面常驻「物理 24GB / 预算 16GB」，并红字提示「不是 16GB 真机」",
+   "T3_降配": "物理 16GB 且只在 12GB 预算下跑 → 必须标「16GB 真机 · 12GB 预算」，令牌数只在 T2 的 16GB 预算页出现",
+   "T4_社区": "社区数据（Z1/Z2/Z3/Cxx）：只做引用卡，每张带 URL + 测量条件，不放令牌截图",
+   "T5_厂商": "官方速度一律标「厂商口径」，不与合作方牌并列"
+  },
+  "rule": "三处同时出现：①画面信息条 ②字幕下方一行 ③片尾声明"
+ }
+}

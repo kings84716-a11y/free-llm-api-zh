@@ -25,7 +25,7 @@
   "items": [
    {
     "id": "G1-1",
-    "scene": "s04_step1_machine",
+    "scene": "s04_step1_machine / r05_runner",
     "type": "screenshot",
     "title": "机型锚点：关于本机 + sysctl（24GB 物理机）",
     "verifies": "画面上先承认物理是 24GB —— 不许假装是 16GB 机器",
@@ -43,7 +43,7 @@
    },
    {
     "id": "G1-2",
-    "scene": "s05_step2_baseline",
+    "scene": "s05_step2_baseline / r01_hook",
     "type": "screen_recording",
     "title": "量基线：vm_stat + 压力等级 + 日常 App 常驻",
     "verifies": "预算公式的左半边（系统 + 日常 App）来自真机读数，不是拍脑袋",
@@ -64,7 +64,7 @@
    },
    {
     "id": "G1-3",
-    "scene": "s09_demo_intro",
+    "scene": "s09_demo_intro / r05_runner",
     "type": "screenshot",
     "title": "16GB 预算表（一行公式算给你看）",
     "verifies": "「16 − 系统 − 日常App − 杂项 − 运行时 − 安全 = 权重上限」的过程可暂停核对",
@@ -82,7 +82,7 @@
    },
    {
     "id": "G1-4",
-    "scene": "s10_demo_table / s11_demo_reject",
+    "scene": "s10_demo_table / s11_demo_reject / r07_gate_27b",
     "type": "screen_recording",
     "title": "【名场面】超预算模型被闸门拒绝加载",
     "verifies": "「超限直接不加载」不是口号：屏幕上真的没加载，并给出拒绝原因",
@@ -101,7 +101,7 @@
    },
    {
     "id": "G1-5",
-    "scene": "s12_step5_verify",
+    "scene": "s12_step5_verify / r08_4b",
     "type": "screenshot",
     "title": "预算内的加载现场：RSS / swap / 压力三条读数",
     "verifies": "放行之后到底有没有换页 —— 闸门守住了没有，用读数说话",
@@ -127,7 +127,7 @@
   "items": [
    {
     "id": "G2-1",
-    "scene": "s10_demo_table / s13_speed_evidence",
+    "scene": "s10_demo_table / s13_speed_evidence / r08_4b",
     "type": "bench_log",
     "title": "Qwen3 4B Q4_K_M @ 8K / 32K（主力档）",
     "verifies": "「4B 是 16GB 日常主力」：预算内 + 不换页 + 有速度",
@@ -151,7 +151,7 @@
    },
    {
     "id": "G2-2",
-    "scene": "s10_demo_table / s13_speed_evidence",
+    "scene": "s10_demo_table / s13_speed_evidence / r09_verdict",
     "type": "bench_log",
     "title": "Qwen3 8B Q4_K_M @ 8K（上限档）",
     "verifies": "「8B 能跑但没余量」：预算内但余量薄，看 swap 会不会涨",
@@ -182,7 +182,7 @@
    },
    {
     "id": "G2-4",
-    "scene": "s07_step4_backend",
+    "scene": "s07_step4_backend / r10_backend",
     "type": "screen_recording",
     "title": "同一模型 llama.cpp vs LM Studio，在 16GB 预算下谁放行",
     "verifies": "「换后端 = 预算少 1.6–2.4GiB」，在 16GB 预算下会直接改变放行结果",
@@ -193,6 +193,45 @@
     ],
     "expected": "LM Studio 权重上限 5.1GiB，比 llama.cpp 的 6.7GiB 少 1.6GiB；8B@8K 在 LM Studio 下刚好卡线",
     "evidence": "E2（预算差）+ E1_limited_budget_sim（实测 RSS）"
+   },
+   {
+    "id": "G2-5",
+    "scene": "r08b_failure",
+    "type": "screen_recording",
+    "title": "【失败必留】4B 上下文拉满后 swap 上涨、压力条转黄（不剪辑）",
+    "verifies": "失败是正片：证明「能吐字 ≠ 能常驻」，且是真实读数不是演的",
+    "commands": [
+     "sysctl vm.swapusage",
+     "sysctl -n kern.memorystatus_vm_pressure_level",
+     "vm_stat | head -12"
+    ],
+    "capture": "从「开始卡」录到「卡稳」≥30s；保留触发条件与桌面时间戳",
+    "accept": [
+     "swap 由 0 起涨可辨",
+     "压力条颜色变化可见",
+     "原始日志与视频同一次运行"
+    ],
+    "expected": "上下文 32K 时 swap 上涨；若 swap 未涨 → 记为没测到，不得说「爆了」",
+    "evidence": "E1_limited_budget_sim（受限实测）"
+   },
+   {
+    "id": "G2-6",
+    "scene": "r11_ctx",
+    "type": "screen_recording",
+    "title": "上下文扫描：8K → 32K 两档，swap 与 RSS 同步变化",
+    "verifies": "第 11 镜的「上下文陷阱」不是口头结论",
+    "commands": [
+     "llama-server -c 8192 ...",
+     "llama-server -c 32768 ...",
+     "ps -axo rss=,comm= | grep llama"
+    ],
+    "capture": "每档静置 10s 后录 15s；两档同一桌面负载",
+    "accept": [
+     "两档 RSS 差异可辨",
+     "32K 档 swap 数字可见"
+    ],
+    "expected": "32K 档 RSS 明显高于 8K；swap 允许为 0（那说明没到换页，结论要跟着改）",
+    "evidence": "E1_limited_budget_sim（受限实测）"
    }
   ]
  },
@@ -202,7 +241,7 @@
   "items": [
    {
     "id": "G3-1",
-    "scene": "s14b_24gb_reference",
+    "scene": "s14b_24gb_reference / r12_compare24",
     "type": "screen_recording",
     "title": "24GB 全余量跑 14B Q3_K_M / 27B UD-IQ3_XXS",
     "verifies": "同一台机器多 8GB 之后，哪些模型从「被闸门拒绝」变成「能跑」",

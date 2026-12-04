@@ -1,0 +1,490 @@
+[
+ {
+  "id": "Y1",
+  "platform": "YouTube",
+  "title": "Don't Buy a Mac Mini For Local AI (Do This)",
+  "channel": "Kai",
+  "url": "https://www.youtube.com/watch?v=IRyiP_U7RuA",
+  "published": "2026-09-23",
+  "views": 628760,
+  "subs": 85200,
+  "duration_sec": 1194,
+  "duration_evidence": "镜像页 desc 末章 15:19 + 默认 720p 视频流 dur=1194s（2026-12-04 读取）",
+  "chapters": [
+   [
+    "00:00",
+    "Why I Almost Bought a $2,700 Mac Mini"
+   ],
+   [
+    "01:39",
+    "The Mac Mini's Real Price for Local AI"
+   ],
+   [
+    "04:41",
+    "Why Memory Bandwidth Matters for AI"
+   ],
+   [
+    "05:29",
+    "The 64GB Mac Mini Hits a Hard Ceiling"
+   ],
+   [
+    "07:34",
+    "The Hidden DRAM Shortage Driving Prices"
+   ],
+   [
+    "10:59",
+    "The Free Fix: Change Your Inference Server"
+   ],
+   [
+    "15:19",
+    "The Mac Mini Configuration I'd Actually Buy"
+   ]
+  ],
+  "desc_quote": "Don't buy a Mac Mini for local AI without first reviewing the data. This breakdown separates marketing claims from real-world performance. ... focusing on actual throughput rather than theoretical maximums.",
+  "structure_pattern": "反种草标题 + 7 章 / 平均 2–3.5 分钟一章；10:59 处一章专门讲「换个推理后端就免费变快」= 后端对比独立成章",
+  "what_to_steal": "① 标题否定式；② 「后端=免费修复」独立成章（我们的 llama.cpp vs LM Studio 对应此章）；③ 15:19 才给购买建议（结论放最后但标题先给方向）",
+  "what_to_avoid": "把整片做成购买劝退（我们不劝退，只给档位）",
+  "evidence_level": "A（章节原文 + 时长交叉验证）"
+ },
+ {
+  "id": "Y2",
+  "platform": "YouTube",
+  "title": "Best Local LLM for a 16 GB Mac (2026)",
+  "channel": "TechLTalks",
+  "url": "https://www.youtube.com/watch?v=uBkANKNl6n0",
+  "published": "2026-11-14",
+  "views": 263,
+  "subs": 6,
+  "duration_sec": 480.56,
+  "duration_evidence": "镜像页 360p 流 dur=480.56s；desc 末章 07:33",
+  "chapters": [
+   [
+    "00:00",
+    "Why your Mac freezes"
+   ],
+   [
+    "00:18",
+    "The 16 GB shelf"
+   ],
+   [
+    "00:39",
+    "The free +1 GB trick"
+   ],
+   [
+    "01:00",
+    "The fit ladder"
+   ],
+   [
+    "01:51",
+    "The sweet spot"
+   ],
+   [
+    "03:03",
+    "The big models that surprise"
+   ],
+   [
+    "05:05",
+    "The SSD streaming trick"
+   ],
+   [
+    "05:35",
+    "One warning + the rule"
+   ],
+   [
+    "06:17",
+    "The final ranking"
+   ],
+   [
+    "07:11",
+    "The honest part"
+   ],
+   [
+    "07:33",
+    "Black Friday & out"
+   ]
+  ],
+  "desc_quote": "You'll see why 16 GB is really a ~12 GB shelf, the free terminal trick that buys back about 1 GB, which model is the sweet spot today, how 27B models squeeze in at 2-bit, the SSD streaming trick and ONE setting to leave alone — then the final ranking, winner first, plus the honest part: what 16 GB is NOT.",
+  "structure_pattern": "**短章**：9 个内容章里 7 个 ≤90 秒；开头三个章各 18–21 秒（Hook→Shelf→Trick）；结论章 06:17 只占 54 秒",
+  "what_to_steal": "① 「16GB 其实是 ~12GB 货架」这个**单位换算式命名**（我们已有 12GiB Metal 闸门，可直接叫「12GiB 货架」）；② 前 60 秒塞 3 个短章不喘气；③ 最后留「honest part」承认边界（对应我们的「本期缺 16GB 物理机」声明）",
+  "what_to_avoid": "只有 263 次播放——**数据密度高但传播为 0**，说明纯清单+弱封面在 2026 已经打不动；我们必须在封面/前 3 秒就放矛盾",
+  "evidence_level": "A（章节原文 + 时长交叉验证）"
+ },
+ {
+  "id": "Y3",
+  "platform": "YouTube",
+  "title": "Mac mini for local AI: 16GB, 32GB or 64GB? What each one actually runs",
+  "channel": "KernelBrief",
+  "url": "https://www.youtube.com/watch?v=VYpX4fQd8Ys",
+  "published": "2026-10-11",
+  "views": null,
+  "subs": 2160,
+  "duration_sec": null,
+  "duration_evidence": "仅镜像页章节文本（末章 13:24，推定 ≥15 分钟），**时长未验证**",
+  "chapters": [
+   [
+    "0:00",
+    "Mac mini for local AI: 16GB, 32GB or 64GB?"
+   ],
+   [
+    "0:30",
+    "The 6 Mac mini configs: price, memory, bandwidth"
+   ],
+   [
+    "1:45",
+    "How much memory the AI gets on each Mac mini"
+   ],
+   [
+    "3:37",
+    "Price per usable GB: the cheapest Mac mini for AI"
+   ],
+   [
+    "4:17",
+    "What fits on the 16GB, 24GB and 32GB M6 Mac mini"
+   ],
+   [
+    "8:42",
+    "M5 Pro Mac mini: 24GB, 48GB, 64GB for local LLMs"
+   ],
+   [
+    "9:59",
+    "Tokens per second: the memory bandwidth math"
+   ],
+   [
+    "13:24",
+    "Why a bigger model can run faster on a Mac (MoE, Splash)"
+   ]
+  ],
+  "desc_quote": "macOS gives the AI only about 12 of the base model's 16GB. ... how much memory the GPU really gets on each (read from people's llama.cpp logs on current macOS), the price per gigabyte the AI can use",
+  "structure_pattern": "「先把货架算出来 → 再谈装什么 → 最后谈速度」的三段式；1:45–3:37 专门一章讲 **AI 实际可用内存**（约 12/16GB），即我们开场声明卡要讲的东西",
+  "what_to_steal": "① 「usable GB」概念先于模型清单出现；② 「price per usable GB」把预算换算成单价——我们可做「每 GiB 可用内存成本」卡片；③ 速度章单独放后面，不和选型混",
+  "what_to_avoid": "横跨 6 台机器的宽表在竖屏手机上看不清（我们只做 16/24 两档）",
+  "evidence_level": "B（章节原文齐全；播放量/时长未取到）"
+ },
+ {
+  "id": "Y4",
+  "platform": "YouTube",
+  "title": "Complete Mac mini M6 Local LLM Stress Test — 5 Models, 3 Inference Engines",
+  "channel": "Execute Automation",
+  "url": "https://www.youtube.com/watch?v=324FWG_5z4M",
+  "published": "2026-09-26",
+  "views": null,
+  "subs": 121000,
+  "duration_sec": null,
+  "duration_evidence": "仅章节文本（末章 15:00），**时长未验证**",
+  "chapters": [
+   [
+    "00:00",
+    "Introduction"
+   ],
+   [
+    "02:50",
+    "Performance of Gemma4-26B MoE in M6"
+   ],
+   [
+    "04:52",
+    "Performance of QWEN3.6-35B MoE in M6"
+   ],
+   [
+    "06:55",
+    "Performance of Bonsai 2-27B MoE in M6"
+   ],
+   [
+    "09:14",
+    "Performance of QWEN3.8-27B in MTPLX"
+   ],
+   [
+    "11:12",
+    "QWEN3.6-35B with Pi Coding Agent"
+   ],
+   [
+    "12:14",
+    "Gemma4-26B with Pi Coding Agent"
+   ],
+   [
+    "13:17",
+    "QWEN3.8-27B-Splash with LM Studio"
+   ],
+   [
+    "15:00",
+    "Conclusion and Final Verdict"
+   ]
+  ],
+  "desc_quote": "Instead of testing just one model and looking at tokens per second, I wanted to see how this compact machine handles different model architectures, memory requirements and real-world local inference workloads. ... using oMLX, MTPLX and LM Studio.",
+  "structure_pattern": "**每模型一章（约 2 分钟）**，章内固定顺序：加载 → 吐字 → 真实任务 → 缺点；最后 2 分钟才总结",
+  "what_to_steal": "① 「一模型一章 ≈ 2 分钟」是我们 4B/8B/14B/27B 四档横评可以直接套的分章节奏；② 明说「不只看出 tok/s，还看真实负载」→ 我们给 8B 加「长上下文换页」的真实负载段；③ 三引擎对比集中放在最后两章",
+  "what_to_avoid": "35B/27B 在 M6 上跑是纯炫技（观众会误以为 16GB 也行）——我们 27B 必须同屏红叉 + 代价",
+  "evidence_level": "B（章节原文齐全；播放量/时长未取到）"
+ },
+ {
+  "id": "Y5",
+  "platform": "YouTube",
+  "title": "Best Local AI Models for Every VRAM Tier (4GB to 32GB+)",
+  "channel": "Cloud Codes",
+  "url": "https://www.youtube.com/watch?v=JQfA5WzRKN8",
+  "published": "2026-08-13",
+  "views": 64448,
+  "subs": 43800,
+  "duration_sec": null,
+  "duration_evidence": "仅章节文本（末章 18:52）",
+  "chapters": [
+   [
+    "0:00",
+    "The Steam Hardware Shift: 16GB VRAM Takes #1"
+   ],
+   [
+    "1:07",
+    "The Quantization Math: Q4_K_M Arithmetic"
+   ],
+   [
+    "3:21",
+    "4GB VRAM Tier: Microsoft Phi-4 Mini (3.8B)"
+   ],
+   [
+    "5:25",
+    "6GB VRAM Tier"
+   ],
+   [
+    "7:23",
+    "8GB VRAM Tier"
+   ],
+   [
+    "10:41",
+    "16GB VRAM Tier: Qwen 3.6 35B MoE (100 tok/s)"
+   ],
+   [
+    "12:08",
+    "24GB VRAM Tier"
+   ],
+   [
+    "13:40",
+    "32GB+ Workstation Tier"
+   ],
+   [
+    "15:03",
+    "Artificial Analysis Index v4.1: Local vs Frontier Gap"
+   ],
+   [
+    "17:32",
+    "The 22.2 Point Discovery"
+   ],
+   [
+    "18:52",
+    "Final Summary: The Complete Local AI Buying Ladder"
+   ]
+  ],
+  "desc_quote": "Meet the definitive 2026 local LLM tier list and the 22.2-point harness discovery that changes everything. ... breaks down the memory arithmetic, quantization math (Q4_K_M at 4.8 bits/weight), and benchmark rankings across every consumer VRAM budget.",
+  "structure_pattern": "**先算量化数学（1:07–3:21），再按档位逐个过（每档 2 分钟）**，档内公式固定：这个档 → 代表作 → 速度 → 为什么",
+  "what_to_steal": "① 显存/内存档位 = 章节名，观众按自己的机器直接跳章（我们也应把 16GB / 24GB 写进章节标题）；② 「先讲量化数学再讲模型」——比多数教程更抗质疑；③ 结尾一张「buying ladder」总表",
+  "what_to_avoid": "标题用「definitive」「changes everything」并引外部榜单（Artificial Analysis）作为权威背书，与我们「可复现实测」定位冲突",
+  "evidence_level": "B（章节原文齐全；播放量取自镜像页）"
+ },
+ {
+  "id": "Y6",
+  "platform": "YouTube",
+  "title": "M4 Mac mini to M6 Mac mini Base Models — Should You Upgrade? Plus Tons of Benchmarks",
+  "channel": "Craig Neidel",
+  "url": "https://www.youtube.com/watch?v=CeRbQ1Kd53I",
+  "published": "2026-10-20",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "仅章节文本（末章 14:11）",
+  "chapters": [
+   [
+    "0:00",
+    "Upgrade M4 to M6 Mac mini Base Model"
+   ],
+   [
+    "1:30",
+    "Geekbench 7"
+   ],
+   [
+    "4:32",
+    "SSD Speed"
+   ],
+   [
+    "5:04",
+    "Memory Bandwidth"
+   ],
+   [
+    "12:17",
+    "AI Benchmark Prefill Speed Test"
+   ],
+   [
+    "13:26",
+    "AI Benchmark Decode Speed Test"
+   ],
+   [
+    "14:11",
+    "Video Game Benchmarks"
+   ]
+  ],
+  "desc_quote": "Is 16 GB enough memory on the M6 Mac mini and how well does it perform with everyday tasks?",
+  "structure_pattern": "**跑分流水线式**：一个基准一段，标题写清「是什么测试」；AI 部分只占最后 2 段（12:17 prefill / 13:26 decode）",
+  "what_to_steal": "把 prefill 与 decode **拆成两张卡**（我们的 tok/s 只讲 decode 会被懂行的人挑刺，prefill 也要给）",
+  "what_to_avoid": "这种「全跑分」片完播率靠硬件爱好者，不解决「我该装哪个」——我们不做",
+  "evidence_level": "B（章节原文齐全；数据未取到）"
+ },
+ {
+  "id": "Y7",
+  "platform": "YouTube",
+  "title": "What Local LLMs Can You Run on the $599 M4 Mac Mini?",
+  "channel": "BlueSpork",
+  "url": "https://www.youtube.com/watch?v=_XgDngY_Qy8",
+  "published": "2025-01-22",
+  "views": 66404,
+  "subs": 15000,
+  "duration_sec": null,
+  "duration_evidence": "仅镜像页头部数据（无章节）",
+  "chapters": [],
+  "desc_quote": "Testing local LLMs on the $599 M4 Mac Mini to see which models run, how they perform, and where they hit their limits.",
+  "structure_pattern": "无章节；价格锚点开头（$599）",
+  "what_to_steal": "「where they hit their limits」写进简介 = 先承诺「我们会拍到上限」，降低观众「又是吹」的预期",
+  "what_to_avoid": "2025 年 1 月的老片（模型代际已过），只能学结构不能引数据",
+  "evidence_level": "C（仅标题/简介/播放量）"
+ },
+ {
+  "id": "B1",
+  "platform": "Bilibili",
+  "title": "899元Mac Mini能替代200美元AI订阅吗？实测本地大模型",
+  "channel": "想为你流泪",
+  "url": "https://www.bilibili.com/video/BV1Sn4b6vEsm/",
+  "published": "2026-10-23",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "页面仅渲染标题与 up 主（无章节/无播放量，B站风控 412）",
+  "chapters": [],
+  "desc_quote": "（页面文本未取到；标题即为唯一可靠证据）简介挂 YouTube 源（2025-10-23）",
+  "structure_pattern": "价格锚点二选一（899 元 vs 200 美元）",
+  "what_to_steal": "价格对比钩子（我们可做「16GB Mac mini ≈ 一台 XX 的价位，能省多少订阅费」——**不做收益承诺**）",
+  "what_to_avoid": "「替代订阅」是收益承诺型标题，实测常常打脸",
+  "evidence_level": "D（仅标题；B站风控，播放量/章节未取到）"
+ },
+ {
+  "id": "B2",
+  "platform": "Bilibili",
+  "title": "m4 mac mini 在运行AI模型上的性能表现测试…结论:不如买块N卡",
+  "channel": "刘悦的技术博客",
+  "url": "https://www.bilibili.com/video/BV1fiUaYEExU/",
+  "published": "2024-11",
+  "views": 188000,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "播放量取自上一轮拆解记录；本次页面仅渲染标题/up 主与知识星球引流",
+  "chapters": [],
+  "desc_quote": "（简介仅含知识星球链接）结论写进标题",
+  "structure_pattern": "结论先行 + 唱衰",
+  "what_to_steal": "把结论写进标题的勇气（我们标题保留「不该装的是 8B」这类反直觉结论）",
+  "what_to_avoid": "结论靠情绪（「不如买 N 卡」）而非可复现读数",
+  "evidence_level": "D（标题可验证；章节不可得）"
+ },
+ {
+  "id": "B3",
+  "platform": "Bilibili",
+  "title": "Qwen3.8-27B MAC-M4 本地实测",
+  "channel": "探索未至之境",
+  "url": "https://www.bilibili.com/video/BV1EJbS6yEx2/",
+  "published": "2026-08-16",
+  "views": 22300,
+  "subs": 15700,
+  "duration_sec": null,
+  "duration_evidence": "页面渲染出播放量 22.3K 与简介原文（英文界面）",
+  "chapters": [],
+  "desc_quote": "This video was automatically generated by video-podcast-maker ... A full day of testing Qwen3.8-27B (nvfp4 4bit quantization, Ollama + MLX backend, MTP speculative decoding) on M4 Max 128G unified memory.",
+  "structure_pattern": "**AI 自动生成的播客式视频**（video-podcast-maker 项目出片）；标题写 MAC-M4，简介才写 M4 Max 128G",
+  "what_to_steal": "（无——这是反面教材）",
+  "what_to_avoid": "**机型口径陷阱**：标题「MAC-M4」易被读成丐版 16G，实际 128G。我们必须在**标题/封面/每帧信息条**三处同时出现「24GB 物理 / 16GB 预算」",
+  "evidence_level": "A（播放量+简介原文）"
+ },
+ {
+  "id": "B4",
+  "platform": "Bilibili",
+  "title": "坏了！苹果真有生产力了：我用3500块的Mac mini跑了这些大模型",
+  "channel": "量子位",
+  "url": "https://www.bilibili.com/video/BV12Mz1YkEq3/",
+  "published": "2025",
+  "views": 224000,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "播放量取自上一轮拆解记录；本次页面仅渲染标题/标签/up 主",
+  "chapters": [],
+  "desc_quote": "（媒体号；页面 tags: 生成式AI / AI）",
+  "structure_pattern": "价格 + 清单式（媒体号）",
+  "what_to_steal": "清单感结构（能跑的 / 跑不动的双榜）",
+  "what_to_avoid": "只说「生产力」，不给失败样本",
+  "evidence_level": "D（标题+标签可验证）"
+ },
+ {
+  "id": "Z1",
+  "platform": "中文博客",
+  "title": "实测 18 个本地大模型，Mac mini 16g 还是挺能打的",
+  "channel": "萝卜 / thinking.vip",
+  "url": "https://thinking.vip/blogs/c9f40891-bf24-488f-8708-4a5cae329ca9",
+  "published": "2026-11-10",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "图文博客，无视频",
+  "chapters": [],
+  "desc_quote": "我在 Mac mini M4 16g 上测试了 18 个大模型，从千问 0.8B，到 27B，从图片理解到图片生成编辑，从音频识别到生成和克隆，甚至视频生成。",
+  "structure_pattern": "**每个模型固定三行**：模型名 / 速度 tok/s / 一句毒舌点评；按「对话→视觉→语音→视频」分组",
+  "what_to_steal": "**三行卡**是最适合竖屏的数据密度单元：速度大数字 + 判定 + 一句人话点评（每张 3 秒，一秒一扫）",
+  "what_to_avoid": "无环境说明（上下文/量化经常缺），我们不能只给 tok/s",
+  "evidence_level": "A（页面原文）"
+ },
+ {
+  "id": "Z2",
+  "platform": "中文博客",
+  "title": "M4 Mac mini 16GB 还是 24GB？跑 Ollama 一周后我后悔买错了",
+  "channel": "ZavCloud",
+  "url": "https://zavcloud.com/zh/blog/articles/m4-mac-mini-16gb-vs-24gb-bendi-ai/m4-mac-mini-16gb-vs-24gb-bendi-ai.html",
+  "published": "2026-06",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "图文博客",
+  "chapters": [],
+  "desc_quote": "不到一周，Activity Monitor 里的 内存压力就变黄，Swap 常年在 1GB 上下漂。同事那台 24GB 同模型、同脚本，压力条却是绿的。",
+  "structure_pattern": "**现象 → 复现方法 → 数据表 → 结论** 四段；现象用「压力条变黄」这种视觉符号描述",
+  "what_to_steal": "① 用**压力条颜色**当主视觉符号（绿/黄/红三态，观众一眼懂）；② 「两台机同脚本对照」= 我们的 16GB 预算 vs 24GB 全余量对照段",
+  "what_to_avoid": "标题「我后悔买错了」是买后焦虑营销，我们不做",
+  "evidence_level": "A（页面原文）"
+ },
+ {
+  "id": "Z3",
+  "platform": "中文博客",
+  "title": "Llama 3.1 8B on a 16GB Mac Mini M4: 21 tok/s, Swap at 32K",
+  "channel": "picklog.cc",
+  "url": "https://www.picklog.cc/blog/llama-3-1-8b-mac-mini-m4",
+  "published": "2026-09-12（数据时间戳）",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "图文博客，含机读数据表",
+  "chapters": [],
+  "desc_quote": "When the benchmark started, 10.29 GiB of RAM was already in use ... I give both because they change what 'fits' means. ... At 32K the process reaches 9.28 GB, the system passes 14.5 GiB in use, and macOS creates a 2 GB swap file and fills 0.95 GiB of it.",
+  "structure_pattern": "**结论句 → 具体文件字节 → 速度表 → 内存/上下文扫描表 → 注意事项**；表格列就是画面元素（n_ctx / RSS / RAM in use / Swap / Decode）",
+  "what_to_steal": "① 上下文扫描表正适合做**动态柱状图**（4K→64K 五档，同步上升 RAM 与 swap）；② 「我给出两个基线，因为他们改变fits的定义」= 我们必须在画面标「当时系统已用 X GiB」；③ 结尾 caveat（分配≠填满）也要上屏",
+  "what_to_avoid": "长文向的单线程叙述，视频里要拆成卡片",
+  "evidence_level": "A（页面原文 + 数据表）"
+ },
+ {
+  "id": "Z4",
+  "platform": "中文博客",
+  "title": "Ollama 显存不足怎么办：24GB Mac 实测 num_ctx / 并发 / KV 量化",
+  "channel": "Coocon",
+  "url": "https://tools.cooconsbit.com/zh/articles/ollama-out-of-memory-mac",
+  "published": "2026-10-05",
+  "views": null,
+  "subs": null,
+  "duration_sec": null,
+  "duration_evidence": "图文博客",
+  "chapters": [],
+  "desc_quote": "Ollama 不会拦你，直接开始疯狂换页。... Mac 上全放 CPU 只慢 25%",
+  "structure_pattern": "**报错现象 → 为什么 → 两个变量 → 解法参数**",
+  "what_to_steal": "「Ollama 不拦你」是我们闸门演示的最佳对照：**工具默认不拦，所以我们做闸门**——一句话立住本期方法论",
+  "what_to_avoid": "—",
+  "evidence_level": "A（页面原文）"
+ }
+]
