@@ -1,0 +1,5726 @@
+{
+ "generated_at": "2026-12-04T05:38:31Z",
+ "ctx": 8192,
+ "engine": "model_lib/hwfit.py",
+ "rows": [
+  {
+   "model_id": "Qwen/Qwen3-0.6B-GGUF",
+   "tier": "0.6B",
+   "label": "Qwen3 0.6B Q8_0",
+   "use_case": "分类/打标/极速补全",
+   "note": "小到没脾气，但别指望它写文章",
+   "license": null,
+   "weight_gib": 0.596,
+   "quant": "Q8_0",
+   "quant_gib": 0.596,
+   "parts": 1,
+   "kv_kib_per_tok": 112.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "tier": "1.5B",
+   "label": "Qwen2.5 1.5B Q4_K_M",
+   "use_case": "翻译/改写/离线助手",
+   "note": "老架构，胜在便宜",
+   "license": null,
+   "weight_gib": 0.701,
+   "quant": "Q2_K",
+   "quant_gib": 0.701,
+   "parts": 1,
+   "kv_kib_per_tok": 28.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "Qwen/Qwen3-4B-GGUF",
+   "tier": "4B",
+   "label": "Qwen3 4B Q4_K_M",
+   "use_case": "日常聊天 + 轻代码（主推）",
+   "note": "本期最优解",
+   "license": null,
+   "weight_gib": 2.326,
+   "quant": "Q4_K_M",
+   "quant_gib": 2.326,
+   "parts": 1,
+   "kv_kib_per_tok": 144.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "unsloth/gemma-3-4b-it-GGUF",
+   "tier": "4B",
+   "label": "Gemma 3 4B UD-Q4_K_XL",
+   "use_case": "聊天/写作/看图（带视觉塔）",
+   "note": "对标 Qwen3 4B 的另一个选择",
+   "license": null,
+   "weight_gib": 1.099,
+   "quant": "UD-IQ1_S",
+   "quant_gib": 1.099,
+   "parts": 1,
+   "kv_kib_per_tok": 136.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.77,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E3_partial",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+   "tier": "3.8B",
+   "label": "Phi-4-mini IQ4_XS",
+   "use_case": "推理/数学/结构化输出",
+   "note": "小模型里的理科生",
+   "license": null,
+   "weight_gib": 1.404,
+   "quant": "IQ2_M",
+   "quant_gib": 1.404,
+   "parts": 1,
+   "kv_kib_per_tok": 128.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "tier": "7B",
+   "label": "Qwen2.5-Coder 7B Q3_K_M",
+   "use_case": "代码补全/写脚本",
+   "note": "7B 代码档，但只能吃 Q3",
+   "license": null,
+   "weight_gib": 3.547,
+   "quant": "Q3_K_M",
+   "quant_gib": 3.547,
+   "parts": 1,
+   "kv_kib_per_tok": 56.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "Qwen/Qwen3-8B-GGUF",
+   "tier": "8B",
+   "label": "Qwen3 8B Q4_K_M",
+   "use_case": "全能力（但内存吃紧）",
+   "note": "网上最常推荐，实际是��限档",
+   "license": null,
+   "weight_gib": 4.682,
+   "quant": "Q4_K_M",
+   "quant_gib": 4.682,
+   "parts": 1,
+   "kv_kib_per_tok": 144.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "unsloth/Qwen3-14B-GGUF",
+   "tier": "14B",
+   "label": "Qwen3 14B UD-IQ2_M",
+   "use_case": "想要更大脑容量",
+   "note": "全靠 2bit 量化挤进来，质量存疑",
+   "license": null,
+   "weight_gib": 3.565,
+   "quant": "UD-IQ1_S",
+   "quant_gib": 3.565,
+   "parts": 1,
+   "kv_kib_per_tok": 160.0,
+   "hybrid": false,
+   "kv_gib_8192": null,
+   "vision_gib": 0.0,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 16,
+   "needs_verify": true,
+   "error": null
+  },
+  {
+   "model_id": "unsloth/Qwen3.8-27B-GGUF",
+   "tier": "27B",
+   "label": "Qwen3.8 27B UD-IQ1_M",
+   "use_case": "想一步到位",
+   "note": "16GB 上的反面案例",
+   "license": null,
+   "weight_gib": 6.267,
+   "quant": "UD-IQ1_M",
+   "quant_gib": 6.267,
+   "parts": 1,
+   "kv_kib_per_tok": 64.0,
+   "hybrid": true,
+   "kv_gib_8192": null,
+   "vision_gib": 0.77,
+   "backend": "llama.cpp / LM Studio / Ollama",
+   "v16_lc": null,
+   "v16_lc_text": null,
+   "v16_lc_peak_worst": null,
+   "v16_lc_margin": null,
+   "v16_lms": null,
+   "v16_lms_text": null,
+   "v16_lms_margin": null,
+   "offload": null,
+   "evidence": "E2_config_file",
+   "min_tier": 24,
+   "needs_verify": true,
+   "error": null
+  }
+ ],
+ "raw": [
+  {
+   "model_id": "Qwen/Qwen3-0.6B-GGUF",
+   "base_model": "Qwen/Qwen3-0.6B",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 0.596,
+     "quant": "Q8_0",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "Q8_0",
+       "gib": 0.596,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen3ForCausalLM",
+   "weight_gib": {
+    "gguf": 0.596
+   },
+   "kv": {
+    "kv_bytes_per_tok": 114688,
+    "full_layers": 28,
+    "layers": 28,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 112.0
+   },
+   "kv_table_gib": {
+    "4096": 0.438,
+    "8192": 0.875,
+    "16384": 1.75,
+    "32768": 3.5,
+    "65536": 7.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 2.87,
+      "peak_gib_best": 2.17,
+      "margin_gib": 6.73,
+      "wired_headroom_gib": 10.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 4.47,
+      "peak_gib_best": 3.27,
+      "margin_gib": 5.13,
+      "wired_headroom_gib": 10.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 2.87,
+      "peak_gib_best": 2.17,
+      "margin_gib": 12.63,
+      "wired_headroom_gib": 16.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 4.47,
+      "peak_gib_best": 3.27,
+      "margin_gib": 11.03,
+      "wired_headroom_gib": 16.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 2.87,
+      "peak_gib_best": 2.17,
+      "margin_gib": 19.63,
+      "wired_headroom_gib": 22.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 4.47,
+      "peak_gib_best": 3.27,
+      "margin_gib": 18.03,
+      "wired_headroom_gib": 22.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 2.87,
+      "peak_gib_best": 2.17,
+      "margin_gib": 34.63,
+      "wired_headroom_gib": 34.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 1.47,
+      "peak_gib_worst": 4.47,
+      "peak_gib_best": 3.27,
+      "margin_gib": 33.03,
+      "wired_headroom_gib": 34.53,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.875,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.596,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 0.6GiB；KV 112.0KiB/tok→@8192 0.88GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:26Z"
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 0.701,
+     "quant": "Q2_K",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "Q2_K",
+       "gib": 0.701,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_M",
+       "gib": 0.861,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q4_0",
+       "gib": 0.993,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q4_K_M",
+       "gib": 1.041,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_0",
+       "gib": 1.173,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_K_M",
+       "gib": 1.197,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q6_K",
+       "gib": 1.364,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q8_0",
+       "gib": 1.764,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UNKNOWN",
+       "gib": 3.316,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen2ForCausalLM",
+   "weight_gib": {
+    "gguf": 0.701
+   },
+   "kv": {
+    "kv_bytes_per_tok": 28672,
+    "full_layers": 28,
+    "layers": 28,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 28.0
+   },
+   "kv_table_gib": {
+    "4096": 0.109,
+    "8192": 0.219,
+    "16384": 0.438,
+    "32768": 0.875,
+    "65536": 1.75
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 2.32,
+      "peak_gib_best": 1.62,
+      "margin_gib": 7.28,
+      "wired_headroom_gib": 11.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 3.92,
+      "peak_gib_best": 2.72,
+      "margin_gib": 5.68,
+      "wired_headroom_gib": 11.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 2.32,
+      "peak_gib_best": 1.62,
+      "margin_gib": 13.18,
+      "wired_headroom_gib": 17.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 3.92,
+      "peak_gib_best": 2.72,
+      "margin_gib": 11.58,
+      "wired_headroom_gib": 17.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 2.32,
+      "peak_gib_best": 1.62,
+      "margin_gib": 20.18,
+      "wired_headroom_gib": 23.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 3.92,
+      "peak_gib_best": 2.72,
+      "margin_gib": 18.58,
+      "wired_headroom_gib": 23.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 2.32,
+      "peak_gib_best": 1.62,
+      "margin_gib": 35.18,
+      "wired_headroom_gib": 35.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 0.92,
+      "peak_gib_worst": 3.92,
+      "peak_gib_best": 2.72,
+      "margin_gib": 33.58,
+      "wired_headroom_gib": 35.08,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.219,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 0.701,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 0.7GiB；KV 28.0KiB/tok→@8192 0.22GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:27Z"
+  },
+  {
+   "model_id": "Qwen/Qwen3-4B-GGUF",
+   "base_model": "Qwen/Qwen3-4B",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 2.326,
+     "quant": "Q4_K_M",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "Q4_K_M",
+       "gib": 2.326,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_0",
+       "gib": 2.63,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_K_M",
+       "gib": 2.691,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q6_K",
+       "gib": 3.079,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q8_0",
+       "gib": 3.986,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen3ForCausalLM",
+   "weight_gib": {
+    "gguf": 2.326
+   },
+   "kv": {
+    "kv_bytes_per_tok": 147456,
+    "full_layers": 36,
+    "layers": 36,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 144.0
+   },
+   "kv_table_gib": {
+    "4096": 0.562,
+    "8192": 1.125,
+    "16384": 2.25,
+    "32768": 4.5,
+    "65536": 9.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 4.85,
+      "peak_gib_best": 4.15,
+      "margin_gib": 4.75,
+      "wired_headroom_gib": 8.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 6.45,
+      "peak_gib_best": 5.25,
+      "margin_gib": 3.15,
+      "wired_headroom_gib": 8.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 4.85,
+      "peak_gib_best": 4.15,
+      "margin_gib": 10.65,
+      "wired_headroom_gib": 14.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 6.45,
+      "peak_gib_best": 5.25,
+      "margin_gib": 9.05,
+      "wired_headroom_gib": 14.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 4.85,
+      "peak_gib_best": 4.15,
+      "margin_gib": 17.65,
+      "wired_headroom_gib": 20.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 6.45,
+      "peak_gib_best": 5.25,
+      "margin_gib": 16.05,
+      "wired_headroom_gib": 20.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 4.85,
+      "peak_gib_best": 4.15,
+      "margin_gib": 32.65,
+      "wired_headroom_gib": 32.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 3.45,
+      "peak_gib_worst": 6.45,
+      "peak_gib_best": 5.25,
+      "margin_gib": 31.05,
+      "wired_headroom_gib": 32.55,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 2.326,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "ok_slow",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 2.3GiB；KV 144.0KiB/tok→@8192 1.12GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:27Z"
+  },
+  {
+   "model_id": "unsloth/gemma-3-4b-it-GGUF",
+   "base_model": "google/gemma-3-4b-it",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 1.099,
+     "quant": "UD-IQ1_S",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "UD-IQ1_S",
+       "gib": 1.099,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ1_M",
+       "gib": 1.155,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_XXS",
+       "gib": 1.25,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_M",
+       "gib": 1.458,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ3_XXS",
+       "gib": 1.593,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K",
+       "gib": 1.61,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K_L",
+       "gib": 1.61,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-Q2_K_XL",
+       "gib": 1.648,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_S",
+       "gib": 1.804,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_M",
+       "gib": 1.954,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "self",
+   "architectures": "Gemma3ForConditionalGeneration",
+   "weight_gib": {
+    "gguf": 1.099
+   },
+   "kv": {
+    "kv_bytes_per_tok": 139264,
+    "full_layers": 34,
+    "layers": 34,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 136.0
+   },
+   "kv_table_gib": {
+    "4096": 0.531,
+    "8192": 1.062,
+    "16384": 2.125,
+    "32768": 4.25,
+    "65536": 8.5
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.77,
+    "present": true,
+    "depth": 27,
+    "hidden": 1152,
+    "note": "视觉塔通常保持 bf16，不随语言模型一起降到 3-4bit"
+   },
+   "aux_files": [
+    {
+     "file": "mmproj-BF16.gguf",
+     "gib": 0.793
+    },
+    {
+     "file": "mmproj-F16.gguf",
+     "gib": 0.793
+    },
+    {
+     "file": "mmproj-F32.gguf",
+     "gib": 1.558
+    }
+   ],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 4.35,
+      "peak_gib_best": 3.65,
+      "margin_gib": 5.25,
+      "wired_headroom_gib": 9.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 5.95,
+      "peak_gib_best": 4.75,
+      "margin_gib": 3.65,
+      "wired_headroom_gib": 9.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 4.35,
+      "peak_gib_best": 3.65,
+      "margin_gib": 11.15,
+      "wired_headroom_gib": 15.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 5.95,
+      "peak_gib_best": 4.75,
+      "margin_gib": 9.55,
+      "wired_headroom_gib": 15.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 4.35,
+      "peak_gib_best": 3.65,
+      "margin_gib": 18.15,
+      "wired_headroom_gib": 21.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 5.95,
+      "peak_gib_best": 4.75,
+      "margin_gib": 16.55,
+      "wired_headroom_gib": 21.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 4.35,
+      "peak_gib_best": 3.65,
+      "margin_gib": 33.15,
+      "wired_headroom_gib": 33.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 2.16,
+      "peak_gib_worst": 5.95,
+      "peak_gib_best": 4.75,
+      "margin_gib": 31.55,
+      "wired_headroom_gib": 33.84,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.062,
+      "state_gib": 0.0,
+      "extra_gib": 0.79,
+      "extra_parts": [
+       "mmproj 0.79GiB"
+      ],
+      "weight_gib": 1.099,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E3_partial",
+   "evidence_label": "估算（缺量化档位或 KV 参数，可信度低）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "ok_slow",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 1.1GiB；视觉塔 ~0.8GiB(bf16,另算)；KV 136.0KiB/tok→@8192 1.06GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:28Z"
+  },
+  {
+   "model_id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+   "base_model": "microsoft/Phi-4-mini-instruct",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 1.404,
+     "quant": "IQ2_M",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "IQ2_M",
+       "gib": 1.404,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "IQ3_XXS",
+       "gib": 1.564,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K",
+       "gib": 1.567,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K_L",
+       "gib": 1.706,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "IQ3_XS",
+       "gib": 1.714,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_S",
+       "gib": 1.767,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "IQ3_M",
+       "gib": 1.879,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_M",
+       "gib": 1.972,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "IQ4_XS",
+       "gib": 2.072,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_L",
+       "gib": 2.095,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Phi3ForCausalLM",
+   "weight_gib": {
+    "gguf": 1.404
+   },
+   "kv": {
+    "kv_bytes_per_tok": 131072,
+    "full_layers": 32,
+    "layers": 32,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 128.0
+   },
+   "kv_table_gib": {
+    "4096": 0.5,
+    "8192": 1.0,
+    "16384": 2.0,
+    "32768": 4.0,
+    "65536": 8.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 3.8,
+      "peak_gib_best": 3.1,
+      "margin_gib": 5.8,
+      "wired_headroom_gib": 9.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 5.4,
+      "peak_gib_best": 4.2,
+      "margin_gib": 4.2,
+      "wired_headroom_gib": 9.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 3.8,
+      "peak_gib_best": 3.1,
+      "margin_gib": 11.7,
+      "wired_headroom_gib": 15.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 5.4,
+      "peak_gib_best": 4.2,
+      "margin_gib": 10.1,
+      "wired_headroom_gib": 15.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 3.8,
+      "peak_gib_best": 3.1,
+      "margin_gib": 18.7,
+      "wired_headroom_gib": 21.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 5.4,
+      "peak_gib_best": 4.2,
+      "margin_gib": 17.1,
+      "wired_headroom_gib": 21.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 3.8,
+      "peak_gib_best": 3.1,
+      "margin_gib": 33.7,
+      "wired_headroom_gib": 33.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 2.4,
+      "peak_gib_worst": 5.4,
+      "peak_gib_best": 4.2,
+      "margin_gib": 32.1,
+      "wired_headroom_gib": 33.6,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.0,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 1.404,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 1.4GiB；KV 128.0KiB/tok→@8192 1.00GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:28Z"
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 3.547,
+     "quant": "Q3_K_M",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "Q3_K_M",
+       "gib": 3.547,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_0",
+       "gib": 4.95,
+       "files": 2,
+       "part_count": 2,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q4_0",
+       "gib": 8.254,
+       "files": 3,
+       "part_count": 2,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q4_K_M",
+       "gib": 8.722,
+       "files": 3,
+       "part_count": 2,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_K_M",
+       "gib": 10.142,
+       "files": 3,
+       "part_count": 2,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q6_K",
+       "gib": 11.649,
+       "files": 3,
+       "part_count": 2,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q8_0",
+       "gib": 15.084,
+       "files": 4,
+       "part_count": 3,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UNKNOWN",
+       "gib": 28.381,
+       "files": 5,
+       "part_count": 4,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen2ForCausalLM",
+   "weight_gib": {
+    "gguf": 3.547
+   },
+   "kv": {
+    "kv_bytes_per_tok": 57344,
+    "full_layers": 28,
+    "layers": 28,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 56.0
+   },
+   "kv_table_gib": {
+    "4096": 0.219,
+    "8192": 0.438,
+    "16384": 0.875,
+    "32768": 1.75,
+    "65536": 3.5
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 5.38,
+      "peak_gib_best": 4.69,
+      "margin_gib": 4.21,
+      "wired_headroom_gib": 8.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 6.99,
+      "peak_gib_best": 5.79,
+      "margin_gib": 2.61,
+      "wired_headroom_gib": 8.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 5.38,
+      "peak_gib_best": 4.69,
+      "margin_gib": 10.11,
+      "wired_headroom_gib": 14.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 6.99,
+      "peak_gib_best": 5.79,
+      "margin_gib": 8.52,
+      "wired_headroom_gib": 14.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 5.38,
+      "peak_gib_best": 4.69,
+      "margin_gib": 17.12,
+      "wired_headroom_gib": 20.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 6.99,
+      "peak_gib_best": 5.79,
+      "margin_gib": 15.52,
+      "wired_headroom_gib": 20.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 5.38,
+      "peak_gib_best": 4.69,
+      "margin_gib": 32.12,
+      "wired_headroom_gib": 32.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 3.99,
+      "peak_gib_worst": 6.99,
+      "peak_gib_best": 5.79,
+      "margin_gib": 30.52,
+      "wired_headroom_gib": 32.02,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.438,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.547,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "smooth",
+      "lmstudio": "ok_slow",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 3.5GiB；KV 56.0KiB/tok→@8192 0.44GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:29Z"
+  },
+  {
+   "model_id": "Qwen/Qwen3-8B-GGUF",
+   "base_model": "Qwen/Qwen3-8B",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 4.682,
+     "quant": "Q4_K_M",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "Q4_K_M",
+       "gib": 4.682,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_0",
+       "gib": 5.328,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q5_K_M",
+       "gib": 5.449,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q6_K",
+       "gib": 6.264,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q8_0",
+       "gib": 8.111,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen3ForCausalLM",
+   "weight_gib": {
+    "gguf": 4.682
+   },
+   "kv": {
+    "kv_bytes_per_tok": 147456,
+    "full_layers": 36,
+    "layers": 36,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 144.0
+   },
+   "kv_table_gib": {
+    "4096": 0.562,
+    "8192": 1.125,
+    "16384": 2.25,
+    "32768": 4.5,
+    "65536": 9.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 7.21,
+      "peak_gib_best": 6.51,
+      "margin_gib": 2.39,
+      "wired_headroom_gib": 6.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "demo",
+      "verdict_text": "🟠 只能演示",
+      "reason": "余量 <1GiB：只能单轮短上下文演示，任何抖动就 OOM",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 8.81,
+      "peak_gib_best": 7.61,
+      "margin_gib": 0.79,
+      "wired_headroom_gib": 6.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 7.21,
+      "peak_gib_best": 6.51,
+      "margin_gib": 8.29,
+      "wired_headroom_gib": 12.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 8.81,
+      "peak_gib_best": 7.61,
+      "margin_gib": 6.69,
+      "wired_headroom_gib": 12.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 7.21,
+      "peak_gib_best": 6.51,
+      "margin_gib": 15.29,
+      "wired_headroom_gib": 18.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 8.81,
+      "peak_gib_best": 7.61,
+      "margin_gib": 13.69,
+      "wired_headroom_gib": 18.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 7.21,
+      "peak_gib_best": 6.51,
+      "margin_gib": 30.29,
+      "wired_headroom_gib": 30.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 5.81,
+      "peak_gib_worst": 8.81,
+      "peak_gib_best": 7.61,
+      "margin_gib": 28.69,
+      "wired_headroom_gib": 30.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.125,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 4.682,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "ok_slow",
+      "lmstudio": "demo",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 4.7GiB；KV 144.0KiB/tok→@8192 1.12GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:29Z"
+  },
+  {
+   "model_id": "unsloth/Qwen3-14B-GGUF",
+   "base_model": "Qwen/Qwen3-14B",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 3.565,
+     "quant": "UD-IQ1_S",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "UD-IQ1_S",
+       "gib": 3.565,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ1_M",
+       "gib": 3.786,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_XXS",
+       "gib": 4.163,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_M",
+       "gib": 5.053,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K",
+       "gib": 5.359,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q2_K_L",
+       "gib": 5.529,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ3_XXS",
+       "gib": 5.601,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-Q2_K_XL",
+       "gib": 5.651,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_S",
+       "gib": 6.2,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "Q3_K_M",
+       "gib": 6.819,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen3ForCausalLM",
+   "weight_gib": {
+    "gguf": 3.565
+   },
+   "kv": {
+    "kv_bytes_per_tok": 163840,
+    "full_layers": 40,
+    "layers": 40,
+    "hybrid": false,
+    "kind": "gqa",
+    "kv_kib_per_tok": 160.0
+   },
+   "kv_table_gib": {
+    "4096": 0.625,
+    "8192": 1.25,
+    "16384": 2.5,
+    "32768": 5.0,
+    "65536": 10.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.0,
+    "recurrent_gib": 0.0,
+    "total_gib": 0.0,
+    "dtype": null
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 0,
+    "weight_gib": 0.0,
+    "kv_kib_per_tok": 0.0,
+    "total_gib": 0.0,
+    "present": false
+   },
+   "vision": {
+    "gib": 0.0,
+    "present": false
+   },
+   "aux_files": [],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 6.21,
+      "peak_gib_best": 5.51,
+      "margin_gib": 3.38,
+      "wired_headroom_gib": 7.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "demo",
+      "verdict_text": "🟠 只能演示",
+      "reason": "余量 1-2GiB：短上下文演示，做不了正经活",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 7.81,
+      "peak_gib_best": 6.61,
+      "margin_gib": 1.79,
+      "wired_headroom_gib": 7.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 6.21,
+      "peak_gib_best": 5.51,
+      "margin_gib": 9.29,
+      "wired_headroom_gib": 13.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 7.81,
+      "peak_gib_best": 6.61,
+      "margin_gib": 7.69,
+      "wired_headroom_gib": 13.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 6.21,
+      "peak_gib_best": 5.51,
+      "margin_gib": 16.29,
+      "wired_headroom_gib": 19.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 7.81,
+      "peak_gib_best": 6.61,
+      "margin_gib": 14.69,
+      "wired_headroom_gib": 19.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 6.21,
+      "peak_gib_best": 5.51,
+      "margin_gib": 31.29,
+      "wired_headroom_gib": 31.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 4.81,
+      "peak_gib_worst": 7.81,
+      "peak_gib_best": 6.61,
+      "margin_gib": 29.69,
+      "wired_headroom_gib": 31.19,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 1.25,
+      "state_gib": 0.0,
+      "extra_gib": 0.0,
+      "extra_parts": [],
+      "weight_gib": 3.565,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "ok_slow",
+      "lmstudio": "demo",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 3.6GiB；KV 160.0KiB/tok→@8192 1.25GiB",
+    "min_usable_tier": 16,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:30Z"
+  },
+  {
+   "model_id": "unsloth/Qwen3.8-27B-GGUF",
+   "base_model": "Qwen/Qwen3.8-27B",
+   "ctx_assumed": 8192,
+   "routes": {
+    "gguf": {
+     "gib": 6.267,
+     "quant": "UD-IQ1_M",
+     "complete": true,
+     "tiers": [
+      {
+       "quant": "UD-IQ1_M",
+       "gib": 6.267,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_XXS",
+       "gib": 6.711,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_XS",
+       "gib": 7.102,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ2_S",
+       "gib": 7.844,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-Q2_K_XL",
+       "gib": 9.265,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ3_XXS",
+       "gib": 10.184,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ3_S",
+       "gib": 11.214,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-Q3_K_XL",
+       "gib": 12.244,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-IQ4_XS",
+       "gib": 13.367,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      },
+      {
+       "quant": "UD-Q4_K_S",
+       "gib": 14.303,
+       "files": 1,
+       "part_count": 1,
+       "complete": true,
+       "set": ""
+      }
+     ],
+     "backends": [
+      "llama.cpp",
+      "lmstudio",
+      "ollama"
+     ],
+     "source": "hf_tree_bytes"
+    }
+   },
+   "config_source": "base_model",
+   "architectures": "Qwen3_5ForConditionalGeneration",
+   "weight_gib": {
+    "gguf": 6.267
+   },
+   "kv": {
+    "kv_bytes_per_tok": 65536,
+    "full_layers": 16,
+    "layers": 64,
+    "hybrid": true,
+    "kind": "gqa",
+    "kv_kib_per_tok": 64.0
+   },
+   "kv_table_gib": {
+    "4096": 0.25,
+    "8192": 0.5,
+    "16384": 1.0,
+    "32768": 2.0,
+    "65536": 4.0
+   },
+   "ssm_state": {
+    "conv_gib": 0.007,
+    "recurrent_gib": 0.047,
+    "total_gib": 0.054,
+    "dtype": "float32",
+    "linear_layers": 48,
+    "note": "SSM 状态按 float32 算（不是 bf16！）"
+   },
+   "ngram_embed": {
+    "gib": 0.0,
+    "present": false
+   },
+   "mtp": {
+    "layers": 1,
+    "weight_gib": 0.35,
+    "kv_kib_per_tok": 4.0,
+    "total_gib": 0.35,
+    "present": true,
+    "note": "MTP 额外占权重 + 自己一份 KV；接受率再高也要先装得下"
+   },
+   "vision": {
+    "gib": 0.77,
+    "present": true,
+    "depth": 27,
+    "hidden": 1152,
+    "note": "视觉塔通常保持 bf16，不随语言模型一起降到 3-4bit"
+   },
+   "aux_files": [
+    {
+     "file": "MTP/mtp-Qwen3.8-27B-Q4_0.gguf",
+     "gib": 1.276
+    },
+    {
+     "file": "imatrix_unsloth.gguf",
+     "gib": 0.013
+    },
+    {
+     "file": "mmproj-BF16.gguf",
+     "gib": 0.867
+    },
+    {
+     "file": "mmproj-F16.gguf",
+     "gib": 0.864
+    }
+   ],
+   "fit": {
+    "16": {
+     "llama.cpp": {
+      "ram_gb": 16,
+      "backend": "llama.cpp",
+      "verdict": "offload_only",
+      "verdict_text": "🟤 只能 SSD offload（体验级）",
+      "reason": "必需驻留量超可用预算 0.8GiB，但权重能进 wired —— 只剩 SSD offload 体验级路线",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "llama.cpp",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 8.2,
+       "avail_weights_kv_hi": 8.9,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 8.2,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 10.4,
+      "peak_gib_best": 9.7,
+      "margin_gib": -0.8,
+      "wired_headroom_gib": 5.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 16,
+      "backend": "lmstudio",
+      "verdict": "offload_only",
+      "verdict_text": "🟤 只能 SSD offload（体验级）",
+      "reason": "必需驻留量超可用预算 2.4GiB，但权重能进 wired —— 只剩 SSD offload 体验级路线",
+      "budget": {
+       "ram_gb": 16,
+       "backend": "lmstudio",
+       "total": 16.0,
+       "os_resident": 4.0,
+       "session": 1.2,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.2,
+       "avail_weights_kv_lo": 6.6,
+       "avail_weights_kv_hi": 7.8,
+       "metal_wired_hint": 12.0,
+       "avail_capped_by_wired": 6.6,
+       "components": {
+        "os": 4.0,
+        "session": 1.2,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.2
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 12.0,
+      "peak_gib_best": 10.8,
+      "margin_gib": -2.4,
+      "wired_headroom_gib": 5.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 16,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "24": {
+     "llama.cpp": {
+      "ram_gb": 24,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "llama.cpp",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 14.1,
+       "avail_weights_kv_hi": 14.8,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 14.1,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 10.4,
+      "peak_gib_best": 9.7,
+      "margin_gib": 5.1,
+      "wired_headroom_gib": 11.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 24,
+      "backend": "lmstudio",
+      "verdict": "ok_slow",
+      "verdict_text": "🟡 能跑但慢",
+      "reason": "余量 2-4GiB：能跑，长上下文/多任务要小心",
+      "budget": {
+       "ram_gb": 24,
+       "backend": "lmstudio",
+       "total": 24.0,
+       "os_resident": 5.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 1.5,
+       "avail_weights_kv_lo": 12.5,
+       "avail_weights_kv_hi": 13.7,
+       "metal_wired_hint": 18.0,
+       "avail_capped_by_wired": 12.5,
+       "components": {
+        "os": 5.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 1.5
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 12.0,
+      "peak_gib_best": 10.8,
+      "margin_gib": 3.5,
+      "wired_headroom_gib": 11.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 24,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "32": {
+     "llama.cpp": {
+      "ram_gb": 32,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "llama.cpp",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 21.1,
+       "avail_weights_kv_hi": 21.8,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 21.1,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 10.4,
+      "peak_gib_best": 9.7,
+      "margin_gib": 12.1,
+      "wired_headroom_gib": 17.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 32,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 32,
+       "backend": "lmstudio",
+       "total": 32.0,
+       "os_resident": 6.0,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.0,
+       "avail_weights_kv_lo": 19.5,
+       "avail_weights_kv_hi": 20.7,
+       "metal_wired_hint": 24.0,
+       "avail_capped_by_wired": 19.5,
+       "components": {
+        "os": 6.0,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.0
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 12.0,
+      "peak_gib_best": 10.8,
+      "margin_gib": 10.5,
+      "wired_headroom_gib": 17.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 32,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    },
+    "48": {
+     "llama.cpp": {
+      "ram_gb": 48,
+      "backend": "llama.cpp",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "llama.cpp",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "runtime_fixed": 1.05,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 36.1,
+       "avail_weights_kv_hi": 36.8,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 36.0,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 0.7,
+        "runtime_hi": 1.4,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 10.4,
+      "peak_gib_best": 9.7,
+      "margin_gib": 27.1,
+      "wired_headroom_gib": 29.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "lmstudio": {
+      "ram_gb": 48,
+      "backend": "lmstudio",
+      "verdict": "smooth",
+      "verdict_text": "🟢 流畅干活",
+      "reason": "余量 ≥4GiB",
+      "budget": {
+       "ram_gb": 48,
+       "backend": "lmstudio",
+       "total": 48.0,
+       "os_resident": 6.5,
+       "session": 1.5,
+       "runtime_range": [
+        1.8,
+        3.0
+       ],
+       "runtime_fixed": 2.4,
+       "safety": 2.5,
+       "avail_weights_kv_lo": 34.5,
+       "avail_weights_kv_hi": 35.7,
+       "metal_wired_hint": 36.0,
+       "avail_capped_by_wired": 34.5,
+       "components": {
+        "os": 6.5,
+        "session": 1.5,
+        "runtime_lo": 1.8,
+        "runtime_hi": 3.0,
+        "safety": 2.5
+       }
+      },
+      "must_resident_gib": 6.85,
+      "peak_gib_worst": 12.0,
+      "peak_gib_best": 10.8,
+      "margin_gib": 25.5,
+      "wired_headroom_gib": 29.15,
+      "ssd_offload": {
+       "feasible": true,
+       "level": "not_needed",
+       "note": "必需驻留量在 wired 内，不需要 offload 就能全量驻留"
+      },
+      "needs_verify": true,
+      "ctx_assumed": 8192,
+      "kv_gib": 0.5,
+      "state_gib": 0.085,
+      "extra_gib": 2.14,
+      "extra_parts": [
+       "mmproj 0.87GiB",
+       "MTP 头 1.28GiB"
+      ],
+      "weight_gib": 6.267,
+      "ngram_gib": 0.0,
+      "ngram_note": "GGUF 的 n-gram/engram 表是独立文件，见 extra"
+     },
+     "mlx-lm": {
+      "ram_gb": 48,
+      "backend": "mlx-lm",
+      "verdict": "not_applicable",
+      "verdict_text": "—",
+      "reason": "该模型没有 mlx 权重路径",
+      "needs_verify": true
+     }
+    }
+   },
+   "evidence": "E2_config_file",
+   "evidence_label": "估算（读真实文件字节 + 原仓 config）",
+   "needs_verify": true,
+   "summary": {
+    "ctx": 8192,
+    "tiers": {
+     "16": {
+      "llama.cpp": "offload_only",
+      "lmstudio": "offload_only",
+      "mlx-lm": "not_applicable"
+     },
+     "24": {
+      "llama.cpp": "smooth",
+      "lmstudio": "ok_slow",
+      "mlx-lm": "not_applicable"
+     },
+     "32": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     },
+     "48": {
+      "llama.cpp": "smooth",
+      "lmstudio": "smooth",
+      "mlx-lm": "not_applicable"
+     }
+    },
+    "bottleneck": "权重 6.3GiB；视觉塔 ~0.8GiB(bf16,另算)；MTP 1 层(+4.0KiB/tok KV)；KV 64.0KiB/tok→@8192 0.50GiB；SSM 状态 0.05GiB(float32)",
+    "min_usable_tier": 24,
+    "route": "gguf"
+   },
+   "measured": null,
+   "_probed_at": "2026-12-04T05:38:31Z"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "_note": "社区一手实测/口径核对台账。**不是我们自己的实测**——标注为「社区实测(C级)」。每条含原文链接与关键数字，视频引用时必须念出处。",
+  "verified_at": "2026-12-04",
+  "items": [
+    {
+      "id": "C1",
+      "source": "picklog.cc — Local LLM on a 16GB Mac Mini: 47 tok/s, ANE at 0.000 W",
+      "url": "https://picklog.cc/blog/local-llm-mac-mini-16gb",
+      "machine": "Mac16,10 / M4 10-core GPU / 16GB / macOS 26.4.1",
+      "fact": "Qwen2.5-3B-Instruct Q4_K_M：llama-bench pp512=556.85 tok/s，tg128=47.37 tok/s（Metal 全 GPU）；CPU-only 4 线程 34.17 tok/s。峰值 RSS 3.28GB（Metal）。",
+      "extra": "recommendedMaxWorkingSetSize = 12713.12 MB（Metal 单进程上限≈12.4GiB），与 hwfit 的 0.75×16=12.0GiB 闸门口径一致",
+      "use_in_video": "2B/3B 档的速度参照 + 12GB 是硬顶的第三方印证"
+    },
+    {
+      "id": "C2",
+      "source": "picklog.cc — Llama 3.1 8B on a 16GB Mac Mini M4: 21 tok/s, Swap at 32K",
+      "url": "https://picklog.cc/blog/llama-3-1-8b-mac-mini-m4",
+      "machine": "同上",
+      "fact": "Llama-3.1-8B-Instruct Q4_K_M：decode 20.95 tok/s，pp512=229.23 tok/s；8K 上下文 RSS 6.14GB、swap 0；16K RSS 7.15GB、swap 0；32K swap 0.95GiB；64K swap 3.48GiB 且 decode 掉到 14.59 tok/s。",
+      "extra": "系统基线本身已占 8.60–10.29 GiB（有 agent 栈在跑）",
+      "use_in_video": "8B 档：能跑，但上下文 32K 开始换页，这就是「16GB 的天花板」现场证据"
+    },
+    {
+      "id": "C3",
+      "source": "picklog.cc — llama.cpp KV Cache Quantization: q4_0 Fits 128K on 16GB",
+      "url": "https://picklog.cc/blog/llama-cpp-kv-cache-quantization",
+      "machine": "同上",
+      "fact": "Llama-3.1-8B：f16 KV=131072 B/tok、q8_0=69632、q4_0=36864。32K/q64K/q4_0 各档 RSS 与 swap：q4_0@128K RSS 9.22GB swap 0 decode 20.76；q8_0@128K 直接 Metal OOM。",
+      "extra": "KV 量化必须开 flash attention（-fa on）；混合 ctk/ctv 会被 Metal 拒绝",
+      "use_in_video": "「8B 不是装不上，是 KV 缓存没算进来」——KV 量化的实操解法"
+    },
+    {
+      "id": "C4",
+      "source": "llama.cpp Discussion #4167 (Apple Silicon 性能表)",
+      "url": "https://github.com/ggml-org/llama.cpp/discussions/4167",
+      "machine": "M4 10-core GPU（表格行）",
+      "fact": "7B Q4_0：PP 221.29 tok/s，TG 24.11 tok/s（last updated 2026-08-31）",
+      "use_in_video": "官方社区表格交叉验证 C2 的 8B≈21-24 tok/s 量级"
+    },
+    {
+      "id": "C5",
+      "source": "llamaperf.com — M4 16GB 报告聚合",
+      "url": "https://llamaperf.com/gpu/m4-16gb",
+      "machine": "M4 16GB（多来源社区报告，非同一台机）",
+      "fact": "Qwen3-4B Q4_K_M（2.32GiB）在 M4 16GB MacBook Air：33.40 t/s 生成、355.79 t/s 读提示（llama.cpp b11960）。Qwen3-8B 4bit 中位 16.6 tok/s（M4 16GB，37 份报告）。",
+      "use_in_video": "4B 档是我们主推档，速度参照 33 tok/s；8B 中位 16.6 tok/s 比 C2 略低（不同机器/负载）——两个都念，别只挑好看的"
+    },
+    {
+      "id": "C6",
+      "source": "llmcheck.net — Can I run Qwen 3 8B on a Mac",
+      "url": "https://llmcheck.net/can-i-run/qwen-3-8b/",
+      "machine": "Mac mini M4 16GB（其索引）",
+      "fact": "Qwen3-8B Q4_K_M：4K 上下文约 6GB，64K 需 16GB（16-bit KV）；M4 16GB 估计 20 tok/s、最长上下文 34K。",
+      "extra": "标注为 estimated（估算），非实测",
+      "use_in_video": "「16GB 能不能跑 8B」的两派答案：能跑≠够用"
+    },
+    {
+      "id": "C7",
+      "source": "github drwjkirkpatrick-web/apple-16gb-local-llm",
+      "url": "https://github.com/drwjkirkpatrick-web/apple-16gb-local-llm",
+      "machine": "16GB Apple Silicon（作者口径±，非实测报告）",
+      "fact": "Qwen3-8B Q4_K_M 权重 4.68GiB（与 hwfit 实算字节完全一致）；q8_0 KV@65536=4.78GiB；llama-server 总占用约 10.47GiB；速度区间约 20–30 tok/s。",
+      "extra": "**权重 4.68GiB 与本地 hwfit 从 HF tree API 实算的 4.682GiB 吻合** —— 这是外部独立印证我们字节口径的最硬一条",
+      "use_in_video": "证据链闭环：外部独立算出同一个字节数 → 说明我们的 4.68GiB 不是编的"
+    },
+    {
+      "id": "C8",
+      "source": "willitrunai.com — Best LLM for 16GB Mac",
+      "url": "https://willitrunai.com/blog/best-llm-for-16gb-mac",
+      "machine": "观点文（非实测）",
+      "fact": "主流建议：daily driver 选 8B/9B 的 Q4–Q5；12B 属「有进取心」；dense 14B 当日常主力不建议。但同时说「Qwen3-8B/Qwen3.5-9B 起步」，与「16GB 上 8B 只剩 1-2GB 余量」矛盾。",
+      "use_in_video": "**本期核心反差点**：网上普遍推荐 8B，但按真实内存账，8B 在 16GB 上只剩 0.8–2.4GB 余量，一开长上下文就换页。这就是「一眼别装」的由来。"
+    },
+    {
+      "id": "C9",
+      "source": "HuggingFace file tree（litert-community，ours 直连 API 实查）",
+      "url": "https://huggingface.co/litert-community/Phi-4-mini-instruct",
+      "machine": "n/a",
+      "fact": "litert-community/Phi-4-mini-instruct：q8 ekv4096 .litertlm = 3.64GiB（license mit，下载 23148）；litert-community/Gemma3-4B-IT：int4-web.task 2.38GiB / q4_0 2.69GiB / int8 3.63GiB（license gemma，下载 0）。",
+      "extra": "Google AI Edge Gallery 走 .litertlm/.task 这套格式，不是 GGUF；litert-community/gemma-3-1b-it 返回 401（需登录，不采用）",
+      "use_in_video": "「Google 官方那套格式也能跑」一节，并说明为什么我们主推 GGUF 而不是它"
+    }
+  ],
+  "labeling_rule": "全部 C 级：他人实测/他人口径，标注「社区实测」+ 链接，绝不写成本机实测。本机（US 服务器 + 后续 16GB Mac mini）实测另立 E1 级记录，并写入 bench.json。"
+}
