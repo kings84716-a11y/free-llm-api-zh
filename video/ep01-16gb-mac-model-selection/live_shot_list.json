@@ -1,199 +1,284 @@
 {
- "_doc": "EP01 真机素材清单。分两组：A 组 = 创作者 24GB 机器可拍（可升 E1）；B 组 = 16GB 真机/用户视角待补（不可伪造）。",
+ "_doc": "EP01 真机素材清单。口径：拍摄机是 24GB Mac mini，但**一律按 16GB 预算守门**来测（视频服务 16GB 用户）。G1 = 预算闸门与基线（必拍，证明守门）；G2 = 预算内真机实测（E1_limited_budget_sim）；G3 = 24GB 全余量对照（只在「多 8GB 买到什么」段落用，必须显式标 24GB）；G4 = 仍缺的 16GB 物理机素材（不可伪造）。",
  "_tier_policy": {
-  "16": "16GB = 目标观众 / 决策基准。本期重点、标题、封面都围绕这一档。其结论目前是 E2 实算，16GB 真机实测尚未补齐。",
-  "24": "24GB = 创作者实测对照机。可拍真机素材（E1），但只用于 ①验证模型 ②演示多 8GB 的跃迁。引用时必须标「24GB」。"
+  "16": "16GB = 目标观众 / 决策基准。所有模型先过 16GB 预算闸门：超限不加载并录拒绝原因；预算内才装。证据等级 E1_limited_budget_sim（受限实测）。**不得说成「16GB 真机实测」**。",
+  "24": "24GB = 拍摄机。默认只当 16GB 预算的试验台；只有 G3 组允许按 24GB 全余量跑，且必须画面标「24GB 全余量 · 不属于 16GB 结论」。"
+ },
+ "_evidence_levels": {
+  "E1_measured": "16GB 物理机实测（本期 0 条，G4 组补齐前不得使用）",
+  "E1_limited_budget_sim": "24GB 机按 16GB 预算守门 + 真机读数（本期目标等级）",
+  "E2_config_file": "只有内存账，没有本机读数",
+  "E3_partial": "缺量化档/KV 参数，结论可信度低",
+  "C": "社区一手实测（带 URL），非本机"
  },
  "_output_dir": "video/ep01-16gb-mac-model-selection/live/",
  "_accept_rules": [
-  "所有截图/录屏必须让「机型 + 内存」可见（关于本机 或 顶部信息条），防标题写 16GB、实拍 128GB 的翻车。",
-  "24GB 素材一律在文件名和信息条上标 24gb，禁止混入 16GB 段落。",
+  "所有截图/录屏必须让「机型 + 物理内存」可见（关于本机 或 顶部信息条），**并且**让「预算档位 16GB」可见 —— 两个数必须同屏，否则观众无法判断这是 16GB 预算还是 24GB 余量。",
+  "每条 run 记录必须来自 plan_16gb_sim.py run（带 gates / baseline_source / evidence_limits），手填数字一律不认。",
+  "闸门拒绝的记录本身是有效素材：拒绝原因要原样上屏（不要重写成「大概装不下」）。",
   "终端命令与其输出必须在同一画面，可暂停核对；不许只截输出。",
-  "bench.json 缺任何一列都算没测（格式见 §4）。"
+  "采样缺列（tok_s / peak_rss / swap_delta / max_pressure）算没测，见 plan_16gb_sim.py check。"
  ],
- "group_a_24gb_shootable": {
-  "label": "A 组｜24GB 创作者机·可拍（E1 证据）",
-  "note": "这些能真正跑出来，是可发布的实测素材；但只能证明 24GB，不能证明 16GB。",
+ "group_g1_budget_gate": {
+  "label": "G1 组｜基线 + 预算闸门（必拍，证明「按 16GB 守门」）",
+  "note": "这组是本期新口径的核心证据：没有它，「16GB 预算测试」就只是嘴上说说。",
   "items": [
    {
-    "id": "A1",
-    "scene": "s14b_24gb_reference",
-    "type": "screenshot + recording",
-    "title": "关于本机 + sysctl（24GB 机型锚点）",
-    "verifies": "全片「24GB 对照机」的机型锚点；第 1 步演示",
+    "id": "G1-1",
+    "scene": "s04_step1_machine",
+    "type": "screenshot",
+    "title": "机型锚点：关于本机 + sysctl（24GB 物理机）",
+    "verifies": "画面上先承认物理是 24GB —— 不许假装是 16GB 机器",
     "commands": [
      "system_profiler SPHardwareDataType | grep -E \"Model Identifier|Chip|Memory\"",
      "sysctl -n hw.memsize hw.model"
     ],
     "accept": [
      "内存显示 24GB",
-     "hw.memsize 输出 25769803776",
+     "hw.memsize = 25769803776",
      "机型标识可见"
     ],
-    "expected": "17179869184×1.5 = 25769803776 字节 = 24 GiB",
-    "evidence": "E1（本机 24GB）"
+    "expected": "24 GiB 物理内存；**后面所有预算一律按 16 算，画面要同时在角标写「预算档 16GB」**",
+    "evidence": "E1（物理机事实，不是结论）"
    },
    {
-    "id": "A2",
-    "scene": "s14b_24gb_reference",
-    "type": "bench_log",
-    "title": "24GB 真机 llama-bench：4B / 8B / 14B / 27B",
-    "verifies": "hwfit 预测 vs 24GB 实测是否吻合（这是验证 16GB 估算可信度的唯一办法）",
-    "commands": [
-     "llama-bench -m ./Qwen3-4B-Q4_K_M.gguf -p 512 -n 128 -ngl 99",
-     "llama-bench -m ./Qwen3-8B-Q4_K_M.gguf -p 512 -n 128 -ngl 99",
-     "llama-bench -m ./Qwen3-14B-Q3_K_M.gguf -p 512 -n 128 -ngl 99",
-     "llama-bench -m ./Qwen3.8-27B-UD-IQ3_XXS.gguf -p 512 -n 128 -ngl 99"
-    ],
-    "capture": "完整 stdout 存 evidence/bench_24gb_m4mini.txt，整理成 bench.json",
-    "accept": [
-     "每个模型 pp512 / tg128 都有",
-     "内存档位字段写 24",
-     "机型与 OS 写全"
-    ],
-    "expected": "按 hwfit 24GB 预算：8B 余量 8.29、14B 9.29、27B 6.16（均应 🟢）。若实测性能对不上，以实测为准并回改",
-    "evidence": "E1（本机 24GB）"
-   },
-   {
-    "id": "A3",
-    "scene": "s14b_24gb_reference",
-    "type": "screen_recording",
-    "title": "24GB 上 27B 真正跑起来（跃迁演示的爆点）",
-    "verifies": "「27B 在 16GB 只能演示（+0.26），在 24GB 能当主力（+6.16）」",
-    "commands": [
-     "llama-server -m ./Qwen3.8-27B-UD-IQ3_XXS.gguf -c 8192 -ngl 99 -fa on"
-    ],
-    "capture": "加载日志（model size / KV cache 行）+ 一次长回答 + 活动监视器（内存压力绿条、swap 0）",
-    "accept": [
-     "上下文 8192 可见",
-     "swap 数值可见（应接近 0）",
-     "回复速度肉眼可判"
-    ],
-    "expected": "应能流畅跑；这是「24GB 才有这档位」的最强证据",
-    "evidence": "E1（本机 24GB）"
-   },
-   {
-    "id": "A4",
-    "scene": "s07_step4_backend",
-    "type": "screenshot",
-    "title": "同一模型 LM Studio vs llama.cpp 内存占用对比（24GB 上做）",
-    "verifies": "后端运行时开销差 1.6–2.4GiB 的论点",
-    "capture": "同一 4B@8K 分别用 LM Studio 与 llama-server 加载，各截活动监视器 + 日志里的 model/KV 字节",
-    "accept": [
-     "两次的上下文设置一致（8192）",
-     "两次的内存占用可同屏对比"
-    ],
-    "expected": "LM Studio 应明显多吃一截；差值就是叙事里那 2.4GiB 的来源",
-    "evidence": "E1（本机 24GB）"
-   },
-   {
-    "id": "A5",
+    "id": "G1-2",
     "scene": "s05_step2_baseline",
     "type": "screen_recording",
-    "title": "24GB 日常负载基线 + swap 出现过程",
-    "verifies": "第 2 步方法论（命令与判据本身与内存无关，24GB 可完整演示）",
+    "title": "量基线：vm_stat + 压力等级 + 日常 App 常驻",
+    "verifies": "预算公式的左半边（系统 + 日常 App）来自真机读数，不是拍脑袋",
     "commands": [
+     "python3 plan_16gb_sim.py collect --out evidence/16gb_sim/baseline.json",
      "vm_stat | head -12",
-     "memory_pressure | tail -3",
-     "ps -axo rss=,comm= | awk '$2 ~ /Google Chrome|WeChat|Code Helper|Docker/ {s+=$1} END {printf \"%.1f GiB\\n\", s/1048576}'"
+     "sysctl -n kern.memorystatus_vm_pressure_level",
+     "ps -axo rss=,comm= | awk '$2 ~ /Google Chrome|WeChat|Code Helper/ {s+=$1} END {printf \"%.1f GiB\\n\", s/1048576}'"
     ],
-    "capture": "活动监视器内存页 20s 录屏 + 终端三条命令；再故意加压（多开标签/再加载模型）录到压力变黄与 swap 上升的全过程",
+    "capture": "终端三条命令 + 活动监视器内存页 20s 录屏（压力条颜色、swap 用量可见）",
     "accept": [
-     "压力条颜色变化可见",
-     "交换使用量从 0 起涨可见"
+     "baseline.json 里 host.os 是 Darwin、os_gib 与 daily_apps_gib 都非 null",
+     "同一负载下量两次，数值差 <0.5GiB",
+     "画面能看到压力条颜色与 swap 数值"
     ],
-    "expected": "24GB 上更不容易黄，这本身也是「多 8GB 值不值」的直观材料",
-    "evidence": "E1（本机 24GB）"
+    "expected": "heavy 负载（Chrome 多标签 + 微信 + 编辑器）下量；量到 <6GiB → light，6–9 → heavy，>9 → 先减负",
+    "evidence": "E1（本机基线）"
    },
    {
-    "id": "A6",
-    "scene": "s12_step5_verify",
+    "id": "G1-3",
+    "scene": "s09_demo_intro",
     "type": "screenshot",
-    "title": "三条验证命令的真实输出（24GB 版）",
-    "verifies": "第 5 步可复现性",
+    "title": "16GB 预算表（一行公式算给你看）",
+    "verifies": "「16 − 系统 − 日常App − 杂项 − 运行时 − 安全 = 权重上限」的过程可暂停核对",
     "commands": [
-     "vm_stat | grep -E \"Page size|Swapins|Swapouts\"",
-     "memory_pressure | grep \"System-wide memory free percentage\"",
-     "ps -axo pid,rss,comm | grep -iE \"llama|LM Studio\" | sort -k2 -nr | head -3"
+     "python3 budget_gate.py Qwen/Qwen3-4B-GGUF --baseline evidence/16gb_sim/baseline.json --ctx 8192",
+     "python3 plan_16gb_sim.py gate --baseline evidence/16gb_sim/baseline.json"
     ],
     "accept": [
-     "三条命令与其输出同屏",
-     "关键数值可读"
+     "每一项扣减数字可见",
+     "权重上限（如 6.7GiB）与 Metal wired 12.0GiB 同时可见",
+     "基线来源标明 measured_baseline 还是 design_baseline"
     ],
-    "evidence": "E1（本机 24GB）；口播需注明这是 24GB 机器"
+    "expected": "8K / 32K 两档预算各一行；wired 闸门明确写 0.75×16=12.0（不是 0.75×24）",
+    "evidence": "E2（预算账）+ E1（基线部分）"
+   },
+   {
+    "id": "G1-4",
+    "scene": "s10_demo_table / s11_demo_reject",
+    "type": "screen_recording",
+    "title": "【名场面】超预算模型被闸门拒绝加载",
+    "verifies": "「超限直接不加载」不是口号：屏幕上真的没加载，并给出拒绝原因",
+    "commands": [
+     "python3 plan_16gb_sim.py run --model unsloth/Qwen3.8-27B-GGUF --ctx 8192,32768",
+     "python3 plan_16gb_sim.py run --file ./models/Qwen3-14B-Q3_K_M.gguf --kv-kib 160 --ctx 8192"
+    ],
+    "capture": "终端拒绝原因全屏 + 活动监视器（该进程确实没起来）+ runs.jsonl 里 status=refused_by_budget_gate",
+    "accept": [
+     "拒绝原因含「超 16GB 预算上限 X GiB（多了 Y）」",
+     "画面能看到权重+KV 合计 vs 上限",
+     "进程列表里查不到该模型进程"
+    ],
+    "expected": "27B / 14B Q3 / Coder7B Q4 在 8K 下都会被拒；这就是「16GB 装不下」的实证，而不是嘴巴说",
+    "evidence": "E1_limited_budget_sim（闸门执行记录）"
+   },
+   {
+    "id": "G1-5",
+    "scene": "s12_step5_verify",
+    "type": "screenshot",
+    "title": "预算内的加载现场：RSS / swap / 压力三条读数",
+    "verifies": "放行之后到底有没有换页 —— 闸门守住了没有，用读数说话",
+    "commands": [
+     "python3 plan_16gb_sim.py run --file ./models/Qwen3-4B-Q4_K_M.gguf --kv-kib 144 --ctx 8192,32768 --baseline evidence/16gb_sim/baseline.json",
+     "vm_stat | grep -E \"Swapins|Swapouts\"",
+     "sysctl -n kern.memorystatus_vm_pressure_level"
+    ],
+    "accept": [
+     "记录里 judgement.label 是 gate_held / gate_too_loose 之一",
+     "swap_delta_gib 与 max_pressure_level 都有值",
+     "画面同时出现进程 RSS 与 swap 面板"
+    ],
+    "expected": "4B@8K 应 gate_held（swap 增量 ~0、压力 1）；若出现 gate_too_loose，说明预算参数偏松，要调紧而不是嘴硬",
+    "evidence": "E1_limited_budget_sim"
    }
   ]
  },
- "group_b_16gb_gaps": {
-  "label": "B 组｜16GB 待补 / 用户视角数据（**不可伪造**）",
-  "note": "本期重点档位。没有 16GB 真机就**不能称 16GB 实测**，只能用 E2 实算卡片 + 社区 C 级数据，并在画面明确标注。",
+ "group_g2_measured_in_budget": {
+  "label": "G2 组｜预算内跑通 + 速度读数（E1_limited_budget_sim）",
+  "note": "只有 G1 闸门放行的模型才进这组。每个模型必须 8K / 32K 各一条记录。",
+  "status": "TO_SHOOT",
+  "items": [
+   {
+    "id": "G2-1",
+    "scene": "s10_demo_table / s13_speed_evidence",
+    "type": "bench_log",
+    "title": "Qwen3 4B Q4_K_M @ 8K / 32K（主力档）",
+    "verifies": "「4B 是 16GB 日常主力」：预算内 + 不换页 + 有速度",
+    "commands": [
+     "python3 plan_16gb_sim.py run --file ./models/Qwen3-4B-Q4_K_M.gguf --kv-kib 144 --ctx 8192,32768 --baseline evidence/16gb_sim/baseline.json"
+    ],
+    "record_fields": [
+     "tok_s",
+     "prompt_tok_s",
+     "first_token_ms",
+     "peak_rss_gib",
+     "swap_delta_gib",
+     "max_pressure_level"
+    ],
+    "accept": [
+     "8K 与 32K 两条记录",
+     "32K 如果被闸门拒绝，要保留拒绝记录并口播"
+    ],
+    "expected": "4B@8K 放行且 gate_held；4B@32K 合计 6.83GiB > 上限 6.70GiB → 预计被拒（这就是「上下文是最大杀手」的实证）",
+    "evidence": "E1_limited_budget_sim"
+   },
+   {
+    "id": "G2-2",
+    "scene": "s10_demo_table / s13_speed_evidence",
+    "type": "bench_log",
+    "title": "Qwen3 8B Q4_K_M @ 8K（上限档）",
+    "verifies": "「8B 能跑但没余量」：预算内但余量薄，看 swap 会不会涨",
+    "commands": [
+     "python3 plan_16gb_sim.py run --file ./models/Qwen3-8B-Q4_K_M.gguf --kv-kib 144 --ctx 8192 --baseline evidence/16gb_sim/baseline.json"
+    ],
+    "accept": [
+     "余量 <2.5GiB 仍放行 → 必须能解释为什么（预算口径 vs 日常 App 轻重）",
+     "记录里 swap_delta 与压力等级可见"
+    ],
+    "expected": "8K 下合计 5.80GiB < 6.70GiB 放行；32K 合计 9.18GiB → 被拒",
+    "evidence": "E1_limited_budget_sim"
+   },
+   {
+    "id": "G2-3",
+    "scene": "s06_step3_usecase",
+    "type": "bench_log",
+    "title": "轻档：1.5B / 0.6B @ 32K（长上下文的替代答案）",
+    "verifies": "32K 场景下 4B 装不下时，预算内的答案是什么",
+    "commands": [
+     "python3 plan_16gb_sim.py run --file ./models/Qwen2.5-1.5B-Q4_K_M.gguf --kv-kib 56 --ctx 32768 --baseline evidence/16gb_sim/baseline.json"
+    ],
+    "accept": [
+     "32K 放行 + 记录完整"
+    ],
+    "expected": "1.5B@32K 合计 1.92GiB，余量最大；这就是「长文档场景降档」的实证",
+    "evidence": "E1_limited_budget_sim"
+   },
+   {
+    "id": "G2-4",
+    "scene": "s07_step4_backend",
+    "type": "screen_recording",
+    "title": "同一模型 llama.cpp vs LM Studio，在 16GB 预算下谁放行",
+    "verifies": "「换后端 = 预算少 1.6–2.4GiB」，在 16GB 预算下会直接改变放行结果",
+    "capture": "同一模型同上下文，分别用 budget_gate.py --backend llama.cpp / lmstudio 过闸，再各加载一次看 RSS 差",
+    "accept": [
+     "两次预算表同屏",
+     "LM Studio 那次若被拒，要保留拒绝原因"
+    ],
+    "expected": "LM Studio 权重上限 5.1GiB，比 llama.cpp 的 6.7GiB 少 1.6GiB；8B@8K 在 LM Studio 下刚好卡线",
+    "evidence": "E2（预算差）+ E1_limited_budget_sim（实测 RSS）"
+   }
+  ]
+ },
+ "group_g3_24gb_full_headroom": {
+  "label": "G3 组｜24GB 全余量对照（**不是 16GB 结论**）",
+  "note": "只有在讲「多 8GB 买到什么」时拍。画面必须写「24GB 全余量」，并且不与 16GB 段落混剪。",
+  "items": [
+   {
+    "id": "G3-1",
+    "scene": "s14b_24gb_reference",
+    "type": "screen_recording",
+    "title": "24GB 全余量跑 14B Q3_K_M / 27B UD-IQ3_XXS",
+    "verifies": "同一台机器多 8GB 之后，哪些模型从「被闸门拒绝」变成「能跑」",
+    "commands": [
+     "llama-server -m ./models/Qwen3-14B-Q3_K_M.gguf -c 8192 -ngl 99 -fa on",
+     "llama-server -m ./models/Qwen3.8-27B-UD-IQ3_XXS.gguf -c 8192 -ngl 99 -fa on"
+    ],
+    "capture": "加载日志（model size / KV cache 行）+ 活动监视器（压力、swap）+ 一次长回答",
+    "accept": [
+     "画面角标写「24GB 全余量」",
+     "swap 数值可见"
+    ],
+    "expected": "hwfit 24GB 档：14B@8K 余量 +6.03、27B@8K 余量 +2.24（均为 🟢/🟡 可跑）",
+    "evidence": "E1（24GB 全余量，**只能标 24GB**）"
+   },
+   {
+    "id": "G3-2",
+    "scene": "s14b_24gb_reference",
+    "type": "screenshot",
+    "title": "同模型两种跑法的闸门结果并排",
+    "verifies": "「同样模型，16GB 预算拒绝 vs 24GB 全余量放行」的对照卡",
+    "capture": "左：plan_16gb_sim.py 的拒绝记录；右：24GB 全余量实跑记录。两张都是终端截图，可暂停核对",
+    "accept": [
+     "左右两侧的证据等级标签清晰（受限实测 / 24GB 实测）"
+    ],
+    "expected": "观众能一眼看出「这不是 16GB 能做的事」",
+    "evidence": "E1_limited_budget_sim vs E1(24GB)"
+   }
+  ]
+ },
+ "group_d_16gb_physical_gaps": {
+  "label": "D 组｜16GB 物理机待补（**不可伪造**）",
+  "note": "受限实测永远代替不了真 16GB 机器：内存池大小、压缩器行为、系统基线都不同。这组补齐后才可以改口「16GB 真机实测」。",
   "status": "MISSING",
   "items": [
    {
-    "id": "B1",
-    "scene": "s04_step1_machine / s09_demo_intro",
+    "id": "D1",
+    "scene": "s04_step1_machine",
     "type": "screenshot",
     "title": "16GB Mac mini 关于本机 + sysctl",
-    "verifies": "16GB 段的机型锚点",
-    "blocking": "缺此素材 → 16GB 示范段（s09/s10）只能做文字卡",
-    "evidence": "缺 → 无法升 E1；当前 16GB 一律 E2"
+    "blocking": "缺此素材 → 全片只能叫「受限实测」，不能叫「16GB 实测」",
+    "evidence": "缺 → E1_measured 不成立"
    },
    {
-    "id": "B2",
+    "id": "D2",
     "scene": "s10_demo_table",
-    "type": "screen_recording",
-    "title": "16GB 上 4B / 8B 的真实加载与运行",
-    "verifies": "「4B +4.75 🟢 / 8B +2.39 🟡」",
-    "capture": "有 16GB 机器时：LM Studio 与 llama.cpp 各跑一次 4B@8K、8B@8K，录活动监视器 + swap",
-    "evidence": "缺 → E2 估算；不得表述为实测"
+    "type": "bench_log",
+    "title": "16GB 真机上同一组 run 记录",
+    "verifies": "受限实测与真 16GB 的差值（这是我们最想知道的：预算口径准不准）",
+    "evidence": "缺 → 当前最高 E1_limited_budget_sim"
    },
    {
-    "id": "B3",
-    "scene": "s10_demo_table",
-    "type": "screen_recording",
-    "title": "16GB 上 8K → 32K 的换页现场",
-    "verifies": "「4B 从 +4.75🟢 掉到 +1.37🟠」",
-    "evidence": "缺 → E2 估算"
-   },
-   {
-    "id": "B4",
-    "scene": "s05_step2_baseline",
-    "type": "screenshot",
-    "title": "16GB 用户真实桌面内存基线（Chrome 多标签 + 微信）",
-    "verifies": "heavy 负载下预算再扣 1.5GiB 的那条修正",
-    "workaround": "暂用社区 C 级数据 Z2（16GB 上 8B：已用 13.2GB / swap 1.1GB / 压力变黄），画面标注「社区实测·他人机器」",
-    "evidence": "C 级（Z2）；非本机"
-   },
-   {
-    "id": "B5",
+    "id": "D3",
     "scene": "s13_speed_evidence",
     "type": "bench_log",
     "title": "16GB 真机 tok/s（把社区数字换成 E1）",
-    "verifies": "4B ≈ 33 tok/s、8B ≈ 16–21 tok/s 在 16GB 上是否成立",
-    "evidence": "当前只有 C 级社区数据（C1/C2/C5）；E1 = 0 条"
-   },
-   {
-    "id": "B6",
-    "scene": "s06_step3_usecase",
-    "type": "screenshot",
-    "title": "视觉档（Gemma 3 4B）实占内存",
-    "verifies": "把视觉档从 E3 升到 E2",
-    "note": "此项在 24GB 上也能测，但结论只能标「24GB」",
-    "evidence": "当前 E3"
+    "evidence": "当前只有 C 级社区数据（C1/C2/C5）；E1_measured = 0 条"
    }
   ]
  },
  "release_gate": {
   "_doc": "发布前必须满足；任一条不满足就只能发「方法版」，不能发「实测版」",
   "conditions": [
-   "A 组全部拍完 → 24GB 对照段可用，且能验证 hwfit 模型",
-   "B 组全缺时：16GB 段只能用 E2 卡片，片尾声明「16GB 为内存账估算，非本机实测」",
-   "B5 补齐 → 速度数字可从「社区实测」升级为「本机实测」，需同步改口播"
+   "G1 全部拍完 → 画面能证明「按 16GB 预算守门」，包括至少 1 条闸门拒绝记录",
+   "G2 每个放行模型都有 8K 记录；32K 被拒的要保留拒绝记录",
+   "plan_16gb_sim.py check 输出 usable 清单无缺列",
+   "D 组全缺时：片尾必须声明「16GB 数据来自 24GB 机器按 16GB 预算守门的受限实测，非 16GB 真机实测」",
+   "D2 补齐 → 才能把表述升级为「16GB 真机实测」"
   ],
   "forbidden": [
-   "拿 24GB 实测画面充当 16GB 实测",
-   "标题/封面写 16GB 但画面是 24GB 机器且无标注",
-   "16GB 段引用任何 tok/s 却不念出处"
+   "把 24GB 物理机说成 / 暗示成 16GB 机器",
+   "把 24GB 全余量跑出来的读数标成 16GB 结论",
+   "把 memory_pressure -S 压力模拟说成「模拟出了 16GB 缺内存」",
+   "预算闸门已拒绝还加载（等于回到用 24GB 余量跑）",
+   "标题/封面写「实测」而没有 G1 拒绝记录 + G2 完整读数",
+   "16GB 段落引用任何 tok/s 却不念出处"
   ]
  }
 }

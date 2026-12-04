@@ -1,12 +1,13 @@
 {
- "_doc": "EP01 竖屏（1080x1920）选型教程分镜。主线：我的 Mac 能不能跑 → 该装哪个 → 怎么验证它真的适合我。",
+ "_doc": "EP01 竖屏（1080x1920）选型教程分镜。主线：我的 Mac 能不能跑 → 该装哪个 → 怎么验证它真的适合我。口径：视频服务 16GB 用户，所以 24GB 拍摄机一律按 16GB 预算守门来测。",
  "_rules": [
-  "所有内存数字来自 evidence/decision_tree.json（hwfit 实算），禁止手填余量。",
-  "所有 tok/s 必须标「社区实测 · 出处 Cxx」；本机 E1 实测 0 条，不得称「我实测」。",
+  "所有内存数字来自 evidence/decision_tree.json（hwfit 实算）与 budget_gate.py（16GB 预算闸门），禁止手填余量。",
+  "所有 tok/s 必须标「社区实测 · 出处 Cxx」；24GB 机按 16GB 预算跑出来的读数标「受限实测 · E1_limited_budget_sim」；**任何地方都不得出现「16GB 真机实测」**。",
   "shots 里标 needs_live 的画面必须真机录制，未录到就换占位卡，**不许伪造截图或数字**。",
-  "前 15 秒必须给出方法与结论（结论先行），中段用 16GB Mac mini 做完整示范，结尾给可复制清单。"
+  "前 15 秒必须给出方法与结论（结论先行），中段用 16GB 预算 + 闸门演示，结尾给可复制清单。",
+  "每个真机画面顶部信息条必须同时出现「物理内存（24GB）」与「预算档（16GB）」两个数。"
  ],
- "title": "你的 Mac 到底能跑哪个本地模型？5 步选出来（16GB 实算示范）",
+ "title": "你的 Mac 到底能跑哪个本地模型？5 步选出来（16GB 预算实测）",
  "orientation": "vertical",
  "width": 1080,
  "height": 1920,
@@ -20,77 +21,77 @@
  "chapters": [
   {
    "t": 0.0,
-   "name": "开场：方法比清单重要"
+   "name": "开场"
   },
   {
-   "t": 20.7,
-   "name": "结论先行：五步法"
+   "t": 20.0,
+   "name": "结论先行"
   },
   {
-   "t": 40.8,
-   "name": "破除误解：参数量≠内存"
+   "t": 40.1,
+   "name": "破除误解"
   },
   {
-   "t": 62.1,
-   "name": "第1步 看机器"
+   "t": 59.0,
+   "name": "第1步"
   },
   {
-   "t": 82.8,
-   "name": "第2步 量内存基线"
+   "t": 80.0,
+   "name": "第2步"
   },
   {
-   "t": 108.0,
-   "name": "第3步 定用途"
+   "t": 105.2,
+   "name": "第3步"
   },
   {
-   "t": 127.5,
-   "name": "第4步 选后端"
+   "t": 124.7,
+   "name": "第4步"
   },
   {
-   "t": 148.8,
-   "name": "第4步 选量化与上下文"
+   "t": 166.2,
+   "name": "16GB 预算闸门"
   },
   {
-   "t": 171.1,
-   "name": "16GB 完整示范"
+   "t": 247.9,
+   "name": "第5步"
   },
   {
-   "t": 224.2,
-   "name": "第5步 自己验证"
+   "t": 292.9,
+   "name": "24GB 全余量对照"
   },
   {
-   "t": 268.5,
-   "name": "24GB 对照机"
+   "t": 314.5,
+   "name": "套用到你的机器"
   },
   {
-   "t": 288.4,
-   "name": "套用到其他档位"
+   "t": 329.7,
+   "name": "检查清单"
   },
   {
-   "t": 303.6,
-   "name": "检查清单 + CTA"
+   "t": 346.6,
+   "name": "CTA"
   }
  ],
  "info_bar": {
-  "always_on": "机型 / 内存 / 量化 / 上下文 / 后端 / 证据等级",
-  "example": "M4 Mac mini · 16GB · Q4_K_M · 8K · llama.cpp · E2"
+  "always_on": "物理内存 / 预算档 / 量化 / 上下文 / 后端 / 证据等级",
+  "example": "M4 Mac mini · 物理 24GB · 预算 16GB · Q4_K_M · 8K · llama.cpp · E1_limited_budget_sim",
+  "rule": "任何真机画面都不许只写一个内存数字；「物理 24GB」与「预算 16GB」必须同时出现"
  },
  "scenes": [
   {
    "id": "s01_hook",
    "chapter": "开场",
-   "narration": "Hugging Face 上的模型有几万个，问得最多的一句话是：你到底推荐我装哪个？这个问题没有统一答案，因为它取决于你的机器。我手上这台是二十四 G 的，但这期我按十六 G 讲，因为大多数人的 Mac 就是十六 G。所以我不给清单，我给你一套方法，你自己就能算出该装哪个。",
+   "narration": "Hugging Face 上的模型有几万个，问得最多的一句话是：你到底推荐我装哪个？答案取决于你的机器。我这台是二十四 G 的，但这期我把它当成十六 G 来测：先算出十六 G 能拿出多少内存，再决定装不装。所以我给你一套方法，你自己就能算出该装哪个。",
    "caption": "HF 几万个模型，哪个我的 Mac 真能用？",
    "shot": "cards/ep01_hook.png",
    "shot_status": "to_build",
-   "visual": "HF 搜索结果页真截图（列表滚动）→ 虚化放大搜索框；右上角标注「本期基准：16GB（多数用户）」",
+   "visual": "HF 搜索结果页真截图（列表滚动）→ 虚化放大搜索框；右上角标注「测试口径：24GB 机器 · 16GB 预算」",
    "est_sec": 20,
    "evidence": null,
-   "narration_sec_measured": 20.7,
+   "tier": "chart",
+   "narration_sec_measured": 20.0,
    "t_start": 0.0,
-   "t_end": 20.7,
-   "note": "创作者机器是 24GB，片中会单独标为「24GB 对照机」，不与 16GB 结论混用。",
-   "tier": "chart"
+   "t_end": 20.0
   },
   {
    "id": "s02_conclusion",
@@ -99,58 +100,58 @@
    "caption": "结论：16GB 日常主力是 4B，8B 是上限档",
    "shot": "cards/ep01_five_step.png",
    "shot_status": "to_build",
-   "visual": "五步流程图一次性展开，右侧常驻结论条：4B 主力 / 8B 上限 / 27B 演示",
+   "visual": "五步流程图一次性展开，右侧常驻结论条：4B 主力 / 8B 上限 / 图上拒绝",
    "est_sec": 24,
    "evidence": "decision_tree.json → branches[16g-8k-llama.cpp]，8B 余量 2.39GiB（🟡）",
+   "tier": "chart",
    "narration_sec_measured": 20.1,
-   "t_start": 20.7,
-   "t_end": 40.8,
-   "tier": "chart"
+   "t_start": 20.0,
+   "t_end": 40.1
   },
   {
    "id": "s03_math",
    "chapter": "破除误解",
-   "narration": "为什么不能按参数量算？八 B 模型四比特，真实文件是四点六八 G，这不是估算，是 Hugging Face 上分片字节加起来的。但还没完，每聊一句，上下文都在显存里存一份，八 K 上下文再加一点一二 G。再加上系统、浏览器、和推理框架本身，你的十六 G 就不够了。",
+   "narration": "问题来了：为什么不能按参数量算？八 B 四比特，真实文件四点六八 G，这是 Hugging Face 上分片字节加起来。但还没完：上下文每句都存一份，八 K 再加一点一二 G。再加上系统、浏览器和推理框架，你的十六 G 就不够了。",
    "caption": "参数量 ≠ 内存：权重 + KV + 系统 + 运行时",
    "shot": "cards/ep01_memory_waterfall.png",
    "shot_status": "to_build",
-   "visual": "16.0 → −4.0 系统 → −1.2 杂项 → −1.4 运行时 → −1.2 安全 = 8.2GiB 瀑布图；右侧贴 Qwen3-8B 的 4.68GiB 文件字节截图（HF 文件列表）",
+   "visual": "16.0 → −4.0 系统 → −1.5 日常App → −1.2 杂项 → −1.4 运行时 → −1.2 安全 = 6.7GiB 瀑布图；右侧贴 Qwen3-8B 的 4.68GiB 文件字节截图（HF 文件列表）",
    "est_sec": 26,
-   "evidence": "fit_table.json 权重字节由 HF tree API 实算；hwfit 预算 os=4.0/session=1.2/runtime=0.7-1.4/safety=1.2",
-   "narration_sec_measured": 21.3,
-   "t_start": 40.8,
-   "t_end": 62.1,
-   "tier": "chart"
+   "evidence": "fit_table.json 权重字节由 HF tree API 实算；hwfit 预算 os=4.0/session=1.2/runtime=0.7-1.4/safety=1.2 + budget_gate.py 的日常App 1.5",
+   "tier": "chart",
+   "narration_sec_measured": 18.9,
+   "t_start": 40.1,
+   "t_end": 59.0
   },
   {
    "id": "s04_step1_machine",
    "chapter": "第1步",
-   "narration": "第一步，看机器。终端里跑这一行，memsize 是字节数，除以一零七三七四一八二四，就是 GiB。注意，苹果写的十六 G 和模型文件的 GiB 是同一个单位，不用换算。另外一个事实：统一内存焊死，买定离手，所以十六还是二十四，必须在买之前想清楚。",
-   "caption": "第1步：sysctl -n hw.memsize",
-   "shot": "live/s01_sysctl_memsize.png",
+   "narration": "第一步，看机器。终端里跑这一行，memsize 是字节数，除以一零七三七四一八二四，就是 GiB。注意，苹果写的十六 G 和模型文件的 GiB 是同一个单位，不用换算。我这台显示二十四 G，但接下来所有预算我都按十六 G 算——因为大多数人的 Mac 就是十六 G。",
+   "caption": "第1步：sysctl -n hw.memsize（物理 24GB / 预算 16GB）",
+   "shot": "live/g1_1_sysctl_memsize.png",
    "shot_status": "needs_live",
-   "visual": "【真机】终端执行 sysctl -n hw.memsize hw.model，输出用大字标注 17179869184 = 16GiB；屏幕一角贴「关于本机」窗口（M4 Mac mini / 16GB）",
+   "visual": "【真机】终端执行 sysctl -n hw.memsize hw.model（显示 25769803776 = 24GiB），画面左下角贴「预算档 16GB」角标；再贴「关于本机」（M4 Mac mini / 24GB）",
    "est_sec": 22,
-   "evidence": "needs_live：需 16GB Mac mini 真机录制（见 live_shot_list.json #1）",
-   "narration_sec_measured": 20.6,
-   "t_start": 62.1,
-   "t_end": 82.8,
-   "tier": "16"
+   "evidence": "live_shot_list.json → G1-1（物理机事实）；预算口径见 budget_gate.py",
+   "tier": "16",
+   "narration_sec_measured": 21.0,
+   "t_start": 59.0,
+   "t_end": 80.0
   },
   {
    "id": "s05_step2_baseline",
    "chapter": "第2步",
    "narration": "第二步最容易被跳过，但最要命：量你自己的内存基线。网上的十六 G 能跑八 B，那是裸机口径，机器上什么都没开。你开着浏览器、微信、编辑器。社区有个实测，十六 G 加日常桌面跑八 B，内存已经用到十三点二 G，swap 一点一 G，压力条直接变黄。模型跑得动，但你已经没法用了。",
    "caption": "第2步：先量日常 App 占了多少",
-   "shot": "live/s02_activity_monitor_baseline.png",
+   "shot": "live/g1_2_baseline.png",
    "shot_status": "needs_live",
-   "visual": "【真机】活动监视器内存页截图 + 同一刻 vm_stat 输出；标出 App 常驻合计、swap 用量、内存压力条颜色",
+   "visual": "【真机】plan_16gb_sim.py collect 的输出 + 活动监视器内存页 + 同一刻 vm_stat；标出 App 常驻合计、swap 用量、压力条颜色",
    "est_sec": 26,
-   "evidence": "社区 C 级：Z2 实测 已用 13.2GB / Swap 1.1GB / 压力变黄（zavcloud.com）；真机画面 needs_live",
+   "evidence": "本机基线 = E1（G1-2）；社区对照 Z2：已用 13.2GB / Swap 1.1GB / 压力变黄（zavcloud.com）",
+   "tier": "16",
    "narration_sec_measured": 25.2,
-   "t_start": 82.8,
-   "t_end": 108.0,
-   "tier": "16"
+   "t_start": 80.0,
+   "t_end": 105.2
   },
   {
    "id": "s06_step3_usecase",
@@ -159,163 +160,178 @@
    "caption": "第3步：用途不同，最优档不同",
    "shot": "cards/ep01_usecase_matrix.png",
    "shot_status": "to_build",
-   "visual": "5 类用途卡片 × 16GB 推荐模型（聊天/写作 4B、代码 7B Coder、看图 Gemma3-4B-E3、数学 4B、离线 4B）",
+   "visual": "5 类用途卡片 × 16GB 预算内推荐（聊天/写作 4B、代码 4B、看图 Gemma3-4B-E3、数学 4B、离线 4B）",
    "est_sec": 24,
    "evidence": "decision_tree.json → 16g-8k-llama.cpp.by_use_case",
+   "tier": "chart",
    "narration_sec_measured": 19.5,
-   "t_start": 108.0,
-   "t_end": 127.5,
-   "tier": "chart"
+   "t_start": 105.2,
+   "t_end": 124.7
   },
   {
    "id": "s07_step4_backend",
    "chapter": "第4步",
-   "narration": "第四步，选后端。同一个模型，LM Studio 的运行时开销是一点八到三 G，llama.cpp 只要零点七到一点四。四 G 的差距，在十六 G 机器上刚好是流畅和勉强之间的那条线。所以别人说能跑、你装了就卡，往往不是模型的问题，是你用了更重的后端。",
-   "caption": "第4步：LM Studio 比 llama.cpp 少吃 2.4GiB 余量",
+   "narration": "第四步，选后端。同一个模型，LM Studio 的运行时开销是一点八到三 G，llama.cpp 只要零点七到一点四。一点六 G 的差，在十六 G 的预算下正好能把一个模型从装得下变成装不下。别人说能跑、你装了就卡，往往不是模型的问题，是后端太重。",
+   "caption": "第4步：LM Studio 预算比 llama.cpp 少 1.6GiB",
    "shot": "cards/ep01_backend_budget.png",
    "shot_status": "to_build",
-   "visual": "16GB 预算双柱对比：llama.cpp 可用 8.2GiB vs LM Studio 6.6GiB；Qwen3-4B 的余量 4.75 → 3.15",
+   "visual": "16GB 预算双柱对比：llama.cpp 权重上限 6.7GiB vs LM Studio 5.1GiB；同一模型在两边的放行/拒绝标记",
    "est_sec": 25,
-   "evidence": "hwfit budget(): runtime_range llama.cpp=[0.7,1.4] / lmstudio=[1.8,3.0]",
-   "narration_sec_measured": 21.3,
-   "t_start": 127.5,
-   "t_end": 148.8,
-   "tier": "chart"
+   "evidence": "budget_gate.py：runtime_range llama.cpp=[0.7,1.4] / lmstudio=[1.8,3.0]，取高值计入预算",
+   "tier": "chart",
+   "narration_sec_measured": 21.0,
+   "t_start": 124.7,
+   "t_end": 145.7
   },
   {
    "id": "s08_step4_quant",
    "chapter": "第4步",
-   "narration": "量化档位，默认 Q 四 K M，这是质量和体积的拐点。最需要注意的是上下文：四 B 模型每千 token 吃一百四十四 K，八 K 上下文就是一点一二 G，三十二 K 就是四点五 G。同一个模型，从八 K 升到三十二 K，结论直接从流畅掉到只能演示。先问自己，我真的一次要读三十二 K 吗？",
-   "caption": "上下文是最大的预算杀手：8K→32K，4B 从流畅掉到演示",
+   "narration": "下一句是重点：量化档默认 Q 四 K M。上下文才是最大的预算杀手，四 B 每千 token 吃一百四十四 K，八 K 是一点一二 G，三十二 K 就是四点五 G。同一个模型从八 K 升到三十二 K，就从放行变成超预算。先问自己，我真的一次要读三十二 K 吗？",
+   "caption": "上下文是最大的预算杀手：4B 8K 放行，32K 超预算",
    "shot": "cards/ep01_ctx_killer.png",
    "shot_status": "to_build",
-   "visual": "4B 模型三档上下文柱状图：4K/8K/32K 的 KV 与余量，32K 柱变橙",
+   "visual": "4B 模型三档上下文柱状图：4K/8K/32K 的 KV 与余量，32K 柱变橙并打上「⛔ 超预算」",
    "est_sec": 26,
-   "evidence": "decision_tree.json：4B@8K 余量 4.75（smooth）/ 4B@32K 余量 1.37（demo）",
-   "narration_sec_measured": 22.4,
-   "t_start": 148.8,
-   "t_end": 171.1,
-   "tier": "chart"
+   "evidence": "decision_tree.json + budget_gate.py：4B@8K 合计 3.45GiB 放行；4B@32K 合计 6.83GiB > 上限 6.70GiB 拒绝",
+   "tier": "chart",
+   "narration_sec_measured": 20.5,
+   "t_start": 145.7,
+   "t_end": 166.2
   },
   {
    "id": "s09_demo_intro",
-   "chapter": "16GB 示范",
-   "narration": "现在用一台十六 G 的 Mac mini，走一遍完整流程。输入是：十六 G，日常开着一堆 App，主用途聊天写作，八 K 上下文，llama.cpp。",
-   "caption": "示范：16GB Mac mini / heavy / 聊天写作 / 8K / llama.cpp",
-   "shot": "live/s03_about_this_mac.png",
+   "chapter": "16GB 预算闸门",
+   "narration": "现在用我这台二十四 G 的 Mac mini，按十六 G 的预算跑一遍。输入是：预算十六 G，日常开一堆 App，聊天写作，八 K 上下文，llama.cpp。先算账：十六减系统和日常 App 六点七，再减运行时、KV 和安全余量，能留给权重的只有六点七 G。",
+   "caption": "示范：预算 16GB / heavy / 聊天写作 / 8K / llama.cpp → 权重上限 6.70GiB",
+   "shot": "live/g1_3_budget_table.png",
    "shot_status": "needs_live",
-   "visual": "【真机】关于本机截图（机型与内存），下面压一行输入参数；后续所有画面顶部常驻信息条",
-   "est_sec": 12,
-   "evidence": "needs_live #2",
-   "narration_sec_measured": 11.6,
-   "t_start": 171.1,
-   "t_end": 182.7,
-   "tier": "16"
+   "visual": "【真机】budget_gate.py 输出的一行公式逐项高亮，最后落到 6.70GiB；右侧同时显示 Metal wired 12GiB（0.75×16）；顶部信息条「物理 24GB · 预算 16GB」",
+   "est_sec": 24,
+   "evidence": "budget_gate.py compute()：16.0 − 系统 4.0 − 日常App 1.5 − 杂项 1.2 − 运行时 1.4 − 安全 1.2 = 6.70GiB",
+   "tier": "16",
+   "narration_sec_measured": 20.2,
+   "t_start": 166.2,
+   "t_end": 186.4
   },
   {
    "id": "s10_demo_table",
-   "chapter": "16GB 示范",
-   "narration": "真实内存账是这样。四 B，权重二点三三 G，八 K 的 KV 一点一二，余量四点七五，能当主力。八 B，权重四点六八，余量只剩二点三九，能跑但慢。十四 B 只有三比特的档能挤进来，余量三点三八，质量存疑。二十七 B，最小档余量只有零点二六 G，只能演示。",
-   "caption": "16GB 逐模型账：4B 余量 4.75 / 8B 2.39 / 27B 0.26",
-   "shot": "cards/ep01_16gb_ledger.png",
+   "chapter": "16GB 预算闸门",
+   "narration": "真实内存账是这样。四 B，权重二点三三 G，八 K 的 KV 一点一二，合计三点四五，放行。八 B，权重四点六八，合计五点八，也放行，但只剩不到一个 G 的余量。十四 B 的三比特档合计八点零七，超了，拒绝加载。二十七 B 合计十一点九，直接拒绝。这里没有勉强，超预算就是不装。",
+   "caption": "16GB 预算逐模型：4B ✅ / 8B ✅ / 14B ⛔ / 27B ⛔",
+   "shot": "cards/ep01_16gb_gate_table.png",
    "shot_status": "to_build",
-   "visual": "表格逐行高亮：权重 / KV@8K / 余量 / 判定，判定色块直接用 hwfit 的 🟢🟡🟠",
+   "visual": "表格逐行高亮：权重 / KV@8K / 合计 / 闸门结论 / 判定；放行用绿勾，拒绝用红叉并把拒绝原因缩成一行",
    "est_sec": 27,
-   "evidence": "decision_tree.json → 16g-8k-llama.cpp.all_models（E2，全部 needs_verify）",
-   "narration_sec_measured": 23.9,
-   "t_start": 182.7,
-   "t_end": 206.6,
-   "tier": "chart"
+   "evidence": "decision_tree.md → 16GB/llama.cpp/8K 预算闸门结果（E2）；拒绝记录见 G1-4",
+   "tier": "chart",
+   "narration_sec_measured": 26.5,
+   "t_start": 186.4,
+   "t_end": 212.9
   },
   {
-   "id": "s11_demo_27b",
-   "chapter": "16GB 示范",
-   "narration": "顺便说二十七 B。网上有人说十六 G 能跑，技术上能加载，但这是能跑不等于能用。社区口径是在十六 G 上跑二十七 B 二比特，只有九 token 每秒，而且说多了就爆内存。你要拿它干活，还是换个档吧。",
-   "caption": "27B 在 16GB：能加载 ≠ 能用（社区 9 tok/s）",
+   "id": "s11_demo_reject",
+   "chapter": "16GB 预算闸门",
+   "narration": "顺便说二十七 B。网上有人说十六 G 能跑，我们这台物理二十四 G 的机器当然也跑得动，但那不算数。按十六 G 的预算，它的最小档要十点一八 G 权重，加上 KV 十一点九，超了五个多 G，闸门直接拒绝。能加载不等于能用，更不等于该装。",
+   "caption": "27B 在 16GB 预算下：闸门拒绝加载",
+   "shot": "live/g1_4_reject_27b.png",
+   "shot_status": "needs_live",
+   "visual": "【真机】plan_16gb_sim.py run 的拒绝输出全屏（红色 ⛔ + 拒绝原因）+ 活动监视器证明进程没起来",
+   "est_sec": 17,
+   "evidence": "live_shot_list.json → G1-4（E1_limited_budget_sim 闸门记录）",
+   "tier": "16",
+   "narration_sec_measured": 19.6,
+   "t_start": 212.9,
+   "t_end": 232.5
+  },
+  {
+   "id": "s11b_reject_reality",
+   "chapter": "16GB 预算闸门",
+   "narration": "社区口径里，十六 G 跑二十七 B 二比特只有九 token 每秒，说多了就爆内存。所以我们宁可直接拒绝，也不让它慢慢换页把整台机器拖死。装不下的模型，最省事的状态就是不加载。",
+   "caption": "能加载 ≠ 能用：社区 9 tok/s + 说多就爆内存",
    "shot": "cards/ep01_27b_reality.png",
    "shot_status": "to_build",
-   "visual": "对比条：余量 0.26GiB（我们实算）+ 社区 9 tok/s 折线；红字「能跑 ≠ 能用」",
-   "est_sec": 20,
-   "evidence": "社区 Z1（thinking.vip 实测 18 个模型）：27B-2bit 9 tok/s、说多就爆内存；本机 E2 余量 0.26GiB",
-   "narration_sec_measured": 17.6,
-   "t_start": 206.6,
-   "t_end": 224.2,
-   "tier": "chart"
+   "visual": "对比条：社区 9 tok/s 折线 + 红字「能跑 ≠ 能用」+ 一行「我们的处理：直接不加载」",
+   "est_sec": 16,
+   "evidence": "社区 Z1（thinking.vip，实测 18 个模型，16GB Mac mini）：27B-2bit 9 tok/s、说多了就爆内存",
+   "tier": "chart",
+   "narration_sec_measured": 15.4,
+   "t_start": 232.5,
+   "t_end": 247.9
   },
   {
    "id": "s12_step5_verify",
    "chapter": "第5步",
-   "narration": "第五步，验证。装完别急着夸它快，先跑三条命令。第一，vm stat 看 swapins 和 swapouts 有没有持续上涨，涨了就是已经在拿硬盘当内存。第二，memory pressure 看空闲百分比，低于二十就要收手。第三，看进程实际吃了多少。三条都过，再看速度。",
-   "caption": "第5步：vm_stat / memory_pressure / ps 三条命令",
-   "shot": "live/s04_verify_commands.png",
+   "narration": "第五步，验证。装完别急着夸它快，先跑三条命令。第一，vm stat 看 swapins 和 swapouts 有没有持续上涨，涨了就是已经在拿硬盘当内存。第二，看内存压力等级，二就是黄，四就是红。第三，看进程实际吃了多少。三条都过，再看速度。",
+   "caption": "第5步：vm_stat / 压力等级 / RSS 三条命令",
+   "shot": "live/g1_5_verify.png",
    "shot_status": "needs_live",
-   "visual": "【真机】三块终端输出并排/依次高亮，关键行用框圈出：Swapouts、free percentage、RSS",
+   "visual": "【真机】三块终端输出依次高亮：Swapouts 增量、kern.memorystatus_vm_pressure_level、进程 RSS；再叠一条 runs.jsonl 的 judgement（gate_held）",
    "est_sec": 25,
-   "evidence": "needs_live #5",
-   "narration_sec_measured": 22.7,
-   "t_start": 224.2,
-   "t_end": 246.9,
-   "tier": "16"
+   "evidence": "live_shot_list.json → G1-5（E1_limited_budget_sim）",
+   "tier": "16",
+   "narration_sec_measured": 22.8,
+   "t_start": 247.9,
+   "t_end": 270.7
   },
   {
    "id": "s13_speed_evidence",
    "chapter": "第5步",
-   "narration": "速度这一块我必须说清楚。目前给出的速度数字，全部是社区的，不是我在这台机器上测的。四 B 在十六 G M4 上，社区报告三十三 token 每秒；八 B 大约是十六到二十一之间。出处我都标在画面里。等我在这台机器上跑完基准，我会补上本机实测，到时候再更新。",
-   "caption": "速度=社区实测（C 级），本机实测待补",
+   "narration": "速度这块我必须说清楚。目前的速度数字全部是社区的，不是在十六 G 真机上测的。四 B 在十六 G M4 上，社区报告三十三 token 每秒；八 B 大约是十六到二十一之间。等我按十六 G 预算跑完基准，会补上受限实测的数字，并明确写：这是预算守门的实测，不是十六 G 真机实测。",
+   "caption": "速度=社区实测（C 级）；物理机 E1 = 0 条",
    "shot": "cards/ep01_speed_sources.png",
    "shot_status": "to_build",
-   "visual": "速度对照卡：每行带机型 + 出处 URL + 「社区实测」标签；底部注明 E1=0 条",
+   "visual": "速度对照卡：每行带机型 + 出处 URL + 「社区实测」标签；底部注明「16GB 物理机 E1 = 0 条；预算守门实测 = E1_limited_budget_sim」",
    "est_sec": 24,
    "evidence": "C5 llamaperf（33.4 tok/s）; C5 Qwen3-8B 中位 16.6; C2 picklog 8B 20.95",
-   "narration_sec_measured": 21.6,
-   "t_start": 246.9,
-   "t_end": 268.5,
-   "tier": "chart"
+   "tier": "chart",
+   "narration_sec_measured": 22.2,
+   "t_start": 270.7,
+   "t_end": 292.9
   },
   {
    "id": "s14b_24gb_reference",
-   "chapter": "24GB 对照机",
-   "narration": "我自己这台是二十四 G，正好做对照。同样八 K，只多八 G，八 B 和十四 B 都从吃紧变成舒适，二十七 B 从只能演示变成能当主力。所以那八 G 买的不是速度，是让更大的模型从边缘变成可用。但这是二十四 G 的数，十六 G 别照抄。",
-   "caption": "24GB 对照：8B/14B/27B 从吃紧变可用",
-   "shot": "live/s09_24gb_compare.png",
+   "chapter": "24GB 全余量对照",
+   "narration": "最后说一句我这台机器本身。如果我不管十六 G 的预算、直接把它当二十四 G 用，八 K 上下文下八 B、十四 B 都宽松，二十七 B 也能跑。所以那多出来的八 G，买的不是速度，是让更大的模型从「被闸门拒绝」变成「能装」。但那是二十四 G 的全余量，和你十六 G 的机器无关，别照抄。",
+   "caption": "24GB 全余量对照：14B/27B 才进得来（不属于 16GB 结论）",
+   "shot": "live/g3_1_24gb_full_headroom.png",
    "shot_status": "needs_live",
-   "visual": "【真机·24GB】同一模型 16GB 预测 vs 24GB 实测 左右对照条；顶部信息条明确写「24GB 对照机」，16GB 一栏标「E2 估算」",
-   "evidence": "decision_tree.json → upgrade_delta_16_vs_24；16GB 列 E2 估算，24GB 列待真机 E1",
-   "note": "**此场景所有数字必须标「24GB」，不得混入 16GB 段**；未拍到 24GB 真机时用纯数据卡（E2）并口播说明。",
+   "visual": "【真机·24GB 全余量】左右对照：左 = 16GB 预算闸门拒绝记录；右 = 24GB 全余量实跑。顶部信息条必须写「24GB 全余量 · 不属于 16GB 结论」",
+   "evidence": "decision_tree.json → upgrade_delta_16_vs_24；左侧 E1_limited_budget_sim，右侧 E1（仅 24GB）",
+   "note": "**此场景所有数字必须标「24GB 全余量」**；未拍到真机时用纯数据卡（E2）并口播说明。",
    "tier": "24",
-   "narration_sec_measured": 19.9,
-   "t_start": 268.5,
-   "t_end": 288.4
+   "narration_sec_measured": 21.6,
+   "t_start": 292.9,
+   "t_end": 314.5
   },
   {
    "id": "s14_other_macs",
    "chapter": "套用到你的机器",
    "narration": "方法和内存无关。三十二 G，二十七 B 的三比特档能进主力；四十八 G 就随便了。你只要把第一步的内存数字换掉，其他四步照做。完整决策树在简介里，三十六个分支都算好了。",
-   "caption": "同一套方法：24G→8B 舒适，32G→27B 可用",
+   "caption": "同一套方法：24G→14B 可跑，32G→27B 可用",
    "shot": "cards/ep01_other_rams.png",
    "shot_status": "to_build",
    "visual": "4 内存 × 3 上下文网格热力图（余量数字），16GB 行高亮",
    "est_sec": 24,
    "evidence": "decision_tree.json 全 36 分支",
+   "tier": "chart",
    "narration_sec_measured": 15.2,
-   "t_start": 288.4,
-   "t_end": 303.6,
-   "tier": "chart"
+   "t_start": 314.5,
+   "t_end": 329.7
   },
   {
    "id": "s15_checklist",
    "chapter": "检查清单",
-   "narration": "最后，把这张清单抄走。确认内存档位，量日常 App 常驻，只选一个主用途，定上下文长度，选后端，选量化档。装完看 swap、看内存压力、跑一次基准，连着聊二十轮再判断。三步不过就降一个档，不要硬撑。",
-   "caption": "抄走这张清单：6 步选型 + 4 项验证",
+   "narration": "最后这张清单抄走：确认内存档位，量日常 App 常驻，选一个主用途，定上下文，选后端和量化档，算出权重上限。装完看 swap、看压力、跑一次基准，聊二十轮再判断。不过就降档，别硬撑。",
+   "caption": "抄走这张清单：7 步选型 + 4 项验证",
    "shot": "cards/ep01_checklist.png",
    "shot_status": "to_build",
-   "visual": "竖屏清单卡片，6+4 项，可截图保存",
+   "visual": "竖屏清单卡片，7+4 项，可截图保存（比上一版多一条「算出权重上限」）",
    "est_sec": 23,
    "evidence": "model_picker_guide.md §8",
-   "narration_sec_measured": 17.8,
-   "t_start": 303.6,
-   "t_end": 321.4,
-   "tier": "chart"
+   "tier": "chart",
+   "narration_sec_measured": 16.9,
+   "t_start": 329.7,
+   "t_end": 346.6
   },
   {
    "id": "s16_cta",
@@ -327,12 +343,12 @@
    "visual": "CTA 卡片：三行填空 + 简介链接占位",
    "est_sec": 15,
    "evidence": null,
+   "tier": "chart",
    "narration_sec_measured": 12.1,
-   "t_start": 321.4,
-   "t_end": 333.5,
-   "tier": "chart"
+   "t_start": 346.6,
+   "t_end": 358.7
   }
  ],
- "total_sec_measured": 333.5,
- "_tier_policy": "16GB = 目标观众/决策基准（E2 实算，无 16GB 真机）；24GB = 创作者对照机（可 E1 实测，引用必须标 24GB）；同一结论不得跨档位外推。"
+ "total_sec_measured": 358.7,
+ "_tier_policy": "16GB = 目标观众/决策基准：结论来自 E2 内存账或 24GB 机按 16GB 预算守门的受限实测（E1_limited_budget_sim），**永不称 16GB 真机实测**；24GB 全余量只用于「多 8GB 买到什么」，必须显式标 24GB。"
 }

@@ -6,7 +6,7 @@
   {
    "model_id": "Qwen/Qwen3-0.6B-GGUF",
    "tier": "0.6B",
-   "label": "Qwen3 0.6B Q8_0",
+   "label": "0.6B Q8_0",
    "use_case": "分类/打标/极速补全",
    "note": "小到没脾气，但别指望它写文章",
    "license": null,
@@ -30,17 +30,31 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 0.6,
+   "display_quant": "Q8_0",
+   "display_weight_gib": 0.596,
+   "min_complete_quant": "Q8_0",
+   "min_complete_weight_gib": 0.596,
+   "weight_basis": "display_quant",
+   "quant_note": "该仓没有 Q4_K_M/UD-Q4 档，展示的是它最高可用档 Q8_0；模型能力会比同参数量 Q4 更弱",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "Q8_0",
+     "gib": 0.596
+    }
+   ]
   },
   {
    "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
    "tier": "1.5B",
-   "label": "Qwen2.5 1.5B Q4_K_M",
+   "label": "1.5B Q4_K_M",
    "use_case": "翻译/改写/离线助手",
    "note": "老架构，胜在便宜",
    "license": null,
-   "weight_gib": 0.701,
-   "quant": "Q2_K",
+   "weight_gib": 1.041,
+   "quant": "Q4_K_M",
    "quant_gib": 0.701,
    "parts": 1,
    "kv_kib_per_tok": 28.0,
@@ -59,12 +73,57 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 1.5,
+   "display_quant": "Q4_K_M",
+   "display_weight_gib": 1.041,
+   "min_complete_quant": "Q2_K",
+   "min_complete_weight_gib": 0.701,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "Q2_K",
+     "gib": 0.701
+    },
+    {
+     "quant": "Q3_K_M",
+     "gib": 0.861
+    },
+    {
+     "quant": "Q4_0",
+     "gib": 0.993
+    },
+    {
+     "quant": "Q4_K_M",
+     "gib": 1.041
+    },
+    {
+     "quant": "Q5_0",
+     "gib": 1.173
+    },
+    {
+     "quant": "Q5_K_M",
+     "gib": 1.197
+    },
+    {
+     "quant": "Q6_K",
+     "gib": 1.364
+    },
+    {
+     "quant": "Q8_0",
+     "gib": 1.764
+    },
+    {
+     "quant": "UNKNOWN",
+     "gib": 3.316
+    }
+   ]
   },
   {
    "model_id": "Qwen/Qwen3-4B-GGUF",
    "tier": "4B",
-   "label": "Qwen3 4B Q4_K_M",
+   "label": "4B Q4_K_M",
    "use_case": "日常聊天 + 轻代码（主推）",
    "note": "本期最优解",
    "license": null,
@@ -88,17 +147,46 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 4.0,
+   "display_quant": "Q4_K_M",
+   "display_weight_gib": 2.326,
+   "min_complete_quant": "Q4_K_M",
+   "min_complete_weight_gib": 2.326,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "Q4_K_M",
+     "gib": 2.326
+    },
+    {
+     "quant": "Q5_0",
+     "gib": 2.63
+    },
+    {
+     "quant": "Q5_K_M",
+     "gib": 2.691
+    },
+    {
+     "quant": "Q6_K",
+     "gib": 3.079
+    },
+    {
+     "quant": "Q8_0",
+     "gib": 3.986
+    }
+   ]
   },
   {
    "model_id": "unsloth/gemma-3-4b-it-GGUF",
    "tier": "4B",
-   "label": "Gemma 3 4B UD-Q4_K_XL",
+   "label": "4B Q3_K_M",
    "use_case": "聊天/写作/看图（带视觉塔）",
    "note": "对标 Qwen3 4B 的另一个选择",
    "license": null,
-   "weight_gib": 1.099,
-   "quant": "UD-IQ1_S",
+   "weight_gib": 1.954,
+   "quant": "Q3_K_M",
    "quant_gib": 1.099,
    "parts": 1,
    "kv_kib_per_tok": 136.0,
@@ -117,17 +205,66 @@
    "evidence": "E3_partial",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 4.0,
+   "display_quant": "Q3_K_M",
+   "display_weight_gib": 1.954,
+   "min_complete_quant": "UD-IQ1_S",
+   "min_complete_weight_gib": 1.099,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "UD-IQ1_S",
+     "gib": 1.099
+    },
+    {
+     "quant": "UD-IQ1_M",
+     "gib": 1.155
+    },
+    {
+     "quant": "UD-IQ2_XXS",
+     "gib": 1.25
+    },
+    {
+     "quant": "UD-IQ2_M",
+     "gib": 1.458
+    },
+    {
+     "quant": "UD-IQ3_XXS",
+     "gib": 1.593
+    },
+    {
+     "quant": "Q2_K",
+     "gib": 1.61
+    },
+    {
+     "quant": "Q2_K_L",
+     "gib": 1.61
+    },
+    {
+     "quant": "UD-Q2_K_XL",
+     "gib": 1.648
+    },
+    {
+     "quant": "Q3_K_S",
+     "gib": 1.804
+    },
+    {
+     "quant": "Q3_K_M",
+     "gib": 1.954
+    }
+   ]
   },
   {
    "model_id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
    "tier": "3.8B",
-   "label": "Phi-4-mini IQ4_XS",
+   "label": "3.8B Q3_K_M",
    "use_case": "推理/数学/结构化输出",
    "note": "小模型里的理科生",
    "license": null,
-   "weight_gib": 1.404,
-   "quant": "IQ2_M",
+   "weight_gib": 1.972,
+   "quant": "Q3_K_M",
    "quant_gib": 1.404,
    "parts": 1,
    "kv_kib_per_tok": 128.0,
@@ -146,17 +283,66 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 3.8,
+   "display_quant": "Q3_K_M",
+   "display_weight_gib": 1.972,
+   "min_complete_quant": "IQ2_M",
+   "min_complete_weight_gib": 1.404,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "IQ2_M",
+     "gib": 1.404
+    },
+    {
+     "quant": "IQ3_XXS",
+     "gib": 1.564
+    },
+    {
+     "quant": "Q2_K",
+     "gib": 1.567
+    },
+    {
+     "quant": "Q2_K_L",
+     "gib": 1.706
+    },
+    {
+     "quant": "IQ3_XS",
+     "gib": 1.714
+    },
+    {
+     "quant": "Q3_K_S",
+     "gib": 1.767
+    },
+    {
+     "quant": "IQ3_M",
+     "gib": 1.879
+    },
+    {
+     "quant": "Q3_K_M",
+     "gib": 1.972
+    },
+    {
+     "quant": "IQ4_XS",
+     "gib": 2.072
+    },
+    {
+     "quant": "Q3_K_L",
+     "gib": 2.095
+    }
+   ]
   },
   {
    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
    "tier": "7B",
-   "label": "Qwen2.5-Coder 7B Q3_K_M",
+   "label": "7B Q4_K_M",
    "use_case": "代码补全/写脚本",
    "note": "7B 代码档，但只能吃 Q3",
    "license": null,
-   "weight_gib": 3.547,
-   "quant": "Q3_K_M",
+   "weight_gib": 8.722,
+   "quant": "Q4_K_M",
    "quant_gib": 3.547,
    "parts": 1,
    "kv_kib_per_tok": 56.0,
@@ -175,12 +361,53 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 7.0,
+   "display_quant": "Q4_K_M",
+   "display_weight_gib": 8.722,
+   "min_complete_quant": "Q3_K_M",
+   "min_complete_weight_gib": 3.547,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "Q3_K_M",
+     "gib": 3.547
+    },
+    {
+     "quant": "Q5_0",
+     "gib": 4.95
+    },
+    {
+     "quant": "Q4_0",
+     "gib": 8.254
+    },
+    {
+     "quant": "Q4_K_M",
+     "gib": 8.722
+    },
+    {
+     "quant": "Q5_K_M",
+     "gib": 10.142
+    },
+    {
+     "quant": "Q6_K",
+     "gib": 11.649
+    },
+    {
+     "quant": "Q8_0",
+     "gib": 15.084
+    },
+    {
+     "quant": "UNKNOWN",
+     "gib": 28.381
+    }
+   ]
   },
   {
    "model_id": "Qwen/Qwen3-8B-GGUF",
    "tier": "8B",
-   "label": "Qwen3 8B Q4_K_M",
+   "label": "8B Q4_K_M",
    "use_case": "全能力（但内存吃紧）",
    "note": "网上最常推荐，实际是��限档",
    "license": null,
@@ -204,17 +431,46 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 8.0,
+   "display_quant": "Q4_K_M",
+   "display_weight_gib": 4.682,
+   "min_complete_quant": "Q4_K_M",
+   "min_complete_weight_gib": 4.682,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "Q4_K_M",
+     "gib": 4.682
+    },
+    {
+     "quant": "Q5_0",
+     "gib": 5.328
+    },
+    {
+     "quant": "Q5_K_M",
+     "gib": 5.449
+    },
+    {
+     "quant": "Q6_K",
+     "gib": 6.264
+    },
+    {
+     "quant": "Q8_0",
+     "gib": 8.111
+    }
+   ]
   },
   {
    "model_id": "unsloth/Qwen3-14B-GGUF",
    "tier": "14B",
-   "label": "Qwen3 14B UD-IQ2_M",
+   "label": "14B Q3_K_M",
    "use_case": "想要更大脑容量",
    "note": "全靠 2bit 量化挤进来，质量存疑",
    "license": null,
-   "weight_gib": 3.565,
-   "quant": "UD-IQ1_S",
+   "weight_gib": 6.819,
+   "quant": "Q3_K_M",
    "quant_gib": 3.565,
    "parts": 1,
    "kv_kib_per_tok": 160.0,
@@ -233,17 +489,66 @@
    "evidence": "E2_config_file",
    "min_tier": 16,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 14.0,
+   "display_quant": "Q3_K_M",
+   "display_weight_gib": 6.819,
+   "min_complete_quant": "UD-IQ1_S",
+   "min_complete_weight_gib": 3.565,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "UD-IQ1_S",
+     "gib": 3.565
+    },
+    {
+     "quant": "UD-IQ1_M",
+     "gib": 3.786
+    },
+    {
+     "quant": "UD-IQ2_XXS",
+     "gib": 4.163
+    },
+    {
+     "quant": "UD-IQ2_M",
+     "gib": 5.053
+    },
+    {
+     "quant": "Q2_K",
+     "gib": 5.359
+    },
+    {
+     "quant": "Q2_K_L",
+     "gib": 5.529
+    },
+    {
+     "quant": "UD-IQ3_XXS",
+     "gib": 5.601
+    },
+    {
+     "quant": "UD-Q2_K_XL",
+     "gib": 5.651
+    },
+    {
+     "quant": "Q3_K_S",
+     "gib": 6.2
+    },
+    {
+     "quant": "Q3_K_M",
+     "gib": 6.819
+    }
+   ]
   },
   {
    "model_id": "unsloth/Qwen3.8-27B-GGUF",
    "tier": "27B",
-   "label": "Qwen3.8 27B UD-IQ1_M",
+   "label": "27B UD-IQ3_XXS",
    "use_case": "想一步到位",
    "note": "16GB 上的反面案例",
    "license": null,
-   "weight_gib": 6.267,
-   "quant": "UD-IQ1_M",
+   "weight_gib": 10.184,
+   "quant": "UD-IQ3_XXS",
    "quant_gib": 6.267,
    "parts": 1,
    "kv_kib_per_tok": 64.0,
@@ -262,7 +567,56 @@
    "evidence": "E2_config_file",
    "min_tier": 24,
    "needs_verify": true,
-   "error": null
+   "error": null,
+   "tier_gib": 27.0,
+   "display_quant": "UD-IQ3_XXS",
+   "display_weight_gib": 10.184,
+   "min_complete_quant": "UD-IQ1_M",
+   "min_complete_weight_gib": 6.267,
+   "weight_basis": "display_quant",
+   "quant_exists": true,
+   "all_tiers": [
+    {
+     "quant": "UD-IQ1_M",
+     "gib": 6.267
+    },
+    {
+     "quant": "UD-IQ2_XXS",
+     "gib": 6.711
+    },
+    {
+     "quant": "UD-IQ2_XS",
+     "gib": 7.102
+    },
+    {
+     "quant": "UD-IQ2_S",
+     "gib": 7.844
+    },
+    {
+     "quant": "UD-Q2_K_XL",
+     "gib": 9.265
+    },
+    {
+     "quant": "UD-IQ3_XXS",
+     "gib": 10.184
+    },
+    {
+     "quant": "UD-IQ3_S",
+     "gib": 11.214
+    },
+    {
+     "quant": "UD-Q3_K_XL",
+     "gib": 12.244
+    },
+    {
+     "quant": "UD-IQ4_XS",
+     "gib": 13.367
+    },
+    {
+     "quant": "UD-Q4_K_S",
+     "gib": 14.303
+    }
+   ]
   }
  ],
  "raw": [

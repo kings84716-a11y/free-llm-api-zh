@@ -2,13 +2,13 @@
  "generated_at": null,
  "voice": "zh-CN-YunxiNeural",
  "rate": "+12%",
- "total_sec": 333.53,
+ "total_sec": 358.61,
  "scenes": [
   {
    "index": 0,
    "id": "s01_hook",
-   "est_sec": 20.736,
-   "chars": 137
+   "est_sec": 19.968,
+   "chars": 125
   },
   {
    "index": 1,
@@ -19,14 +19,14 @@
   {
    "index": 2,
    "id": "s03_math",
-   "est_sec": 21.288,
-   "chars": 132
+   "est_sec": 18.888,
+   "chars": 115
   },
   {
    "index": 3,
    "id": "s04_step1_machine",
-   "est_sec": 20.616,
-   "chars": 123
+   "est_sec": 21.0,
+   "chars": 133
   },
   {
    "index": 4,
@@ -43,65 +43,71 @@
   {
    "index": 6,
    "id": "s07_step4_backend",
-   "est_sec": 21.264,
-   "chars": 125
+   "est_sec": 20.976,
+   "chars": 124
   },
   {
    "index": 7,
    "id": "s08_step4_quant",
-   "est_sec": 22.368,
-   "chars": 145
+   "est_sec": 20.496,
+   "chars": 130
   },
   {
    "index": 8,
    "id": "s09_demo_intro",
-   "est_sec": 11.568,
-   "chars": 75
+   "est_sec": 20.184,
+   "chars": 130
   },
   {
    "index": 9,
    "id": "s10_demo_table",
-   "est_sec": 23.88,
-   "chars": 127
+   "est_sec": 26.544,
+   "chars": 139
   },
   {
    "index": 10,
-   "id": "s11_demo_27b",
-   "est_sec": 17.616,
-   "chars": 100
+   "id": "s11_demo_reject",
+   "est_sec": 19.56,
+   "chars": 118
   },
   {
    "index": 11,
-   "id": "s12_step5_verify",
-   "est_sec": 22.68,
-   "chars": 135
+   "id": "s11b_reject_reality",
+   "est_sec": 15.36,
+   "chars": 88
   },
   {
    "index": 12,
-   "id": "s13_speed_evidence",
-   "est_sec": 21.6,
-   "chars": 128
+   "id": "s12_step5_verify",
+   "est_sec": 22.776,
+   "chars": 121
   },
   {
    "index": 13,
-   "id": "s14b_24gb_reference",
-   "est_sec": 19.944,
-   "chars": 117
+   "id": "s13_speed_evidence",
+   "est_sec": 22.176,
+   "chars": 140
   },
   {
    "index": 14,
+   "id": "s14b_24gb_reference",
+   "est_sec": 21.576,
+   "chars": 142
+  },
+  {
+   "index": 15,
    "id": "s14_other_macs",
    "est_sec": 15.168,
    "chars": 84
   },
   {
-   "index": 15,
+   "index": 16,
    "id": "s15_checklist",
-   "est_sec": 17.808,
-   "chars": 99
+   "est_sec": 16.944,
+   "chars": 91
   },
   {
-   "index": 16,
+   "index": 17,
    "id": "s16_cta",
    "est_sec": 12.12,
    "chars": 61

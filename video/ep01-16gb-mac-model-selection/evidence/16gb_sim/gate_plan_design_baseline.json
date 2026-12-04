@@ -1,0 +1,214 @@
+{
+ "backend": "llama.cpp",
+ "budget_8192": {
+  "ram_gb_assumed": 16,
+  "backend": "llama.cpp",
+  "ctx": 8192,
+  "total_gib": 16.0,
+  "deductions": {
+   "os_gib": 4.0,
+   "daily_apps_gib": 1.5,
+   "session_gib": 1.2,
+   "runtime_gib": 1.4,
+   "runtime_range": [
+    0.7,
+    1.4
+   ],
+   "safety_gib": 1.2
+  },
+  "weight_cap_gib": 6.7,
+  "metal_wired_gib": 12.0,
+  "weight_cap_check": "min(总可用, wired)",
+  "baseline_source": "design_baseline",
+  "baseline_measured": false,
+  "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+ },
+ "budget_32768": {
+  "ram_gb_assumed": 16,
+  "backend": "llama.cpp",
+  "ctx": 32768,
+  "total_gib": 16.0,
+  "deductions": {
+   "os_gib": 4.0,
+   "daily_apps_gib": 1.5,
+   "session_gib": 1.2,
+   "runtime_gib": 1.4,
+   "runtime_range": [
+    0.7,
+    1.4
+   ],
+   "safety_gib": 1.2
+  },
+  "weight_cap_gib": 6.7,
+  "metal_wired_gib": 12.0,
+  "weight_cap_check": "min(总可用, wired)",
+  "baseline_source": "design_baseline",
+  "baseline_measured": false,
+  "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+ },
+ "rows": [
+  {
+   "model_id": "Qwen/Qwen3-0.6B-GGUF",
+   "label": "0.6B Q8_0",
+   "quant": "Q8_0",
+   "weight_gib": 0.596,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 0.875
+   },
+   "ctx_32768": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 3.5
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "label": "1.5B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 1.041,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 0.219
+   },
+   "ctx_32768": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 0.875
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen3-4B-GGUF",
+   "label": "4B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 2.326,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 1.125
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 6.83GiB，超 16GB 预算上限 6.70GiB（多了 0.13GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 4.5
+   }
+  },
+  {
+   "model_id": "unsloth/gemma-3-4b-it-GGUF",
+   "label": "4B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 1.954,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 1.062
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 6.97GiB，超 16GB 预算上限 6.70GiB（多了 0.27GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 4.25
+   }
+  },
+  {
+   "model_id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+   "label": "3.8B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 1.972,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 1.0
+   },
+   "ctx_32768": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 4.0
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "label": "7B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 8.722,
+   "ctx_8192": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 9.16GiB，超 16GB 预算上限 6.70GiB（多了 2.46GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 0.438
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 10.47GiB，超 16GB 预算上限 6.70GiB（多了 3.77GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 1.75
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen3-8B-GGUF",
+   "label": "8B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 4.682,
+   "ctx_8192": {
+    "admit": true,
+    "code": "ok",
+    "reason": null,
+    "kv_gib": 1.125
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 9.18GiB，超 16GB 预算上限 6.70GiB（多了 2.48GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 4.5
+   }
+  },
+  {
+   "model_id": "unsloth/Qwen3-14B-GGUF",
+   "label": "14B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 6.819,
+   "ctx_8192": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 8.07GiB，超 16GB 预算上限 6.70GiB（多了 1.37GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 1.25
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 11.82GiB，超 16GB 预算上限 6.70GiB（多了 5.12GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 5.0
+   }
+  },
+  {
+   "model_id": "unsloth/Qwen3.8-27B-GGUF",
+   "label": "27B UD-IQ3_XXS",
+   "quant": "UD-IQ3_XXS",
+   "weight_gib": 10.184,
+   "ctx_8192": {
+    "admit": false,
+    "code": "over_budget",
+    "reason": "权重+KV 共 11.86GiB，超 16GB 预算上限 6.70GiB（多了 5.16GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+    "kv_gib": 0.5
+   },
+   "ctx_32768": {
+    "admit": false,
+    "code": "over_metal_wired",
+    "reason": "权重+KV 共 13.36GiB，超 16GB 的 Metal wired 上限 12.0GiB（多了 1.36GiB）。不是慢，是压缩/swap 或直接 OOM —— 不加载。",
+    "kv_gib": 2.0
+   }
+  }
+ ],
+ "note": "预算闸门=E2 估算；放行后仍需 run 记录真机读数才是 E1_limited_budget_sim"
+}

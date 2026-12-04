@@ -29,6 +29,11 @@
    - `E3_partial`       缺量化档位或 KV 参数不全，只能用体积/经验档位
    - `E4_unknown`       连权重字节都拿不到 → 不允许给任何 ✅
    `needs_verify` 只有 E1 才是 False。
+   - `E1_limited_budget_sim`  **有预算守门的实测**：在更大内存的机器上（如 24GB Mac mini）
+     按 16GB 预算建账、只在预算内加载并记录真机读数。它比纯估算强（有真实 tok/s、
+     真实 swap、真实内存压力），但**不等于 16GB 物理机**：分配器/压缩器看到的内存池
+     仍是 24GB，所以不能标成 `E1_measured`，也不能说「16GB 真机实测」。
+     需要 `budget_gate.py` 的闸门记录 + 真机读数同时存在。
 
 用法（命令行）:
   python3 model_lib/hwfit.py Qwen/Qwen4-35B-A3B
@@ -86,6 +91,11 @@ CTX_LADDER = (4096, 8192, 16384, 32768, 65536)
 
 # 结论标签（顺序即严重度，从好到坏）
 VERDICTS = ("smooth", "ok_slow", "demo", "offload_only", "no", "unknown")
+EVIDENCE_LEVELS = ("E1_measured", "E1_limited_budget_sim", "E2_config_file",
+                   "E3_partial", "E4_unknown")
+# 可信度排序（越高越硬）；limited_budget_sim 夹在测量与估算之间
+EVIDENCE_RANK = {"E4_unknown": 0, "E3_partial": 1, "E2_config_file": 2,
+                 "E1_limited_budget_sim": 3, "E1_measured": 4}
 VERDICT_ICON = {
     "smooth": "🟢 流畅干活",
     "ok_slow": "🟡 能跑但慢",
@@ -97,6 +107,7 @@ VERDICT_ICON = {
 
 EVIDENCE_LABEL = {
     "E1_measured": "实测",
+    "E1_limited_budget_sim": "受限实测（大内存机按小预算守门，≠ 小内存物理机）",
     "E2_config_file": "估算（读真实文件字节 + 原仓 config）",
     "E3_partial": "估算（缺量化档位或 KV 参数，可信度低）",
     "E4_unknown": "不可用（拿不到权重字节）",
@@ -517,7 +528,8 @@ def fit_one(ram_gb: int, backend: str, weights_gib: float | None,
 def analyze_model(mid: str, model_json: dict | None = None, config: dict | None = None,
                   base_config: dict | None = None, ctx: int = 8192,
                   tok_s: float | None = None, peak_rss_gib: float | None = None,
-                  measured_backend: str | None = None) -> dict:
+                  measured_backend: str | None = None,
+                  budget_limited_sim: dict | None = None) -> dict:
     """完整判定：一个模型 → 各内存档 × 各后端的结论 + 完整预算明细。
 
     参数
@@ -527,6 +539,10 @@ def analyze_model(mid: str, model_json: dict | None = None, config: dict | None 
     config       : 该仓自己的 config.json（可能被量化工具删字段，仅作补充）
     base_config  : base_model 原仓的 config.json（**结构超参的唯一可信来源**）
     tok_s / peak_rss_gib : 有真机实测才传；传了证据等级才可能升到 E1
+    budget_limited_sim  : 有实测读数、但**是在更大内存的机器上按小预算守门**跑的时候传
+                          `{"gate": {...}, "host_ram_gb": 24, "budget_ram_gb": 16}`。
+                          证据等级记 `E1_limited_budget_sim`（比估算强，但不是小内存物理机）。
+                          同时传 tok_s/peak_rss 和本参数时，以本参数为准（更保守）。
     """
     cfg_self = config or {}
     cfg_base = base_config if isinstance(base_config, dict) and base_config else {}
@@ -678,7 +694,10 @@ def analyze_model(mid: str, model_json: dict | None = None, config: dict | None 
     # ---- 证据等级
     weights_known = bool(routes) and all(r.get("gib") for r in routes.values() if r.get("gib"))
     have_weights = any(r.get("gib") for r in routes.values())
-    if tok_s is not None or peak_rss_gib is not None:
+    if budget_limited_sim and (tok_s is not None or peak_rss_gib is not None
+                               or budget_limited_sim.get("tok_s") is not None):
+        evidence = "E1_limited_budget_sim"
+    elif tok_s is not None or peak_rss_gib is not None:
         evidence = "E1_measured"
     elif not have_weights:
         evidence = "E4_unknown"
@@ -707,6 +726,7 @@ def analyze_model(mid: str, model_json: dict | None = None, config: dict | None 
         "summary": summary,
         "measured": {"tok_s": tok_s, "peak_rss_gib": peak_rss_gib,
                      "backend": measured_backend} if (tok_s or peak_rss_gib) else None,
+        "budget_limited_sim": budget_limited_sim or None,
     }
 
 
@@ -785,6 +805,10 @@ def fmt_push_line(res: dict, max_tiers=3) -> list:
         lines.append("  Mac结论：" + " · ".join(parts))
     lines.append(f"  证据等级：{ev}（{EVIDENCE_LABEL[ev]}）"
                  + ("，⚠️未真机实测" if res.get("needs_verify") else ""))
+    if ev == "E1_limited_budget_sim":
+        lines.append("  ⚠️ 受限实测：读数来自大内存机上的预算守门，不等于小内存物理机")
+    elif res.get("needs_verify"):
+        lines.append("  ⚠️ 未真机实测：本条只有内存账，没有本机读数")
     if s.get("bottleneck"):
         lines.append(f"  关键瓶颈：{s['bottleneck']}")
     if s.get("min_usable_tier"):
