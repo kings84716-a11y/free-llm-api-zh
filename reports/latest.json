@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 19:18",
+ "date": "2026-12-04 17:00",
  "openrouter_free_models": [
   "baidu/ernie-5.5-flash-preview:free",
   "google/gemma-4-26b-a4b-it:free",
@@ -24,11 +24,11 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-03T03:31:36.145Z",
+  "updated": "2026-12-04T05:01:24.825Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -36,7 +36,7 @@
    },
    {
     "id": "google/gemma-4-26b-a4b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -68,7 +68,7 @@
    },
    {
     "id": "recursive/flint-v1.1:free",
-    "health": "",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -83,8 +83,16 @@
     "mod": "text"
    },
    {
-    "id": "scaledown/toolcall:free",
+    "id": "particle-ai/particle-1:free",
     "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text,image"
+   },
+   {
+    "id": "scaledown/toolcall:free",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 1000000,
@@ -92,7 +100,7 @@
    },
    {
     "id": "~recursive/flint-latest:free",
-    "health": "",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 262144,
