@@ -1,0 +1,736 @@
+{
+ "backend": "llama.cpp",
+ "baseline": {
+  "source": "design_baseline",
+  "measured": false,
+  "os_gib": 4.0,
+  "daily_apps_gib": 1.5,
+  "session_gib": 1.2,
+  "note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+ },
+ "ctx": {
+  "8192": {
+   "ram_gb_assumed": 16,
+   "backend": "llama.cpp",
+   "ctx": 8192,
+   "total_gib": 16.0,
+   "deductions": {
+    "os_gib": 4.0,
+    "daily_apps_gib": 1.5,
+    "session_gib": 1.2,
+    "runtime_gib": 1.4,
+    "runtime_range": [
+     0.7,
+     1.4
+    ],
+    "safety_gib": 1.2
+   },
+   "weight_cap_gib": 6.7,
+   "metal_wired_gib": 12.0,
+   "weight_cap_check": "min(总可用, wired)",
+   "baseline_source": "design_baseline",
+   "baseline_measured": false,
+   "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+  },
+  "32768": {
+   "ram_gb_assumed": 16,
+   "backend": "llama.cpp",
+   "ctx": 32768,
+   "total_gib": 16.0,
+   "deductions": {
+    "os_gib": 4.0,
+    "daily_apps_gib": 1.5,
+    "session_gib": 1.2,
+    "runtime_gib": 1.4,
+    "runtime_range": [
+     0.7,
+     1.4
+    ],
+    "safety_gib": 1.2
+   },
+   "weight_cap_gib": 6.7,
+   "metal_wired_gib": 12.0,
+   "weight_cap_check": "min(总可用, wired)",
+   "baseline_source": "design_baseline",
+   "baseline_measured": false,
+   "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+  }
+ },
+ "models": [
+  {
+   "model_id": "Qwen/Qwen3-0.6B-GGUF",
+   "label": "0.6B Q8_0",
+   "quant": "Q8_0",
+   "weight_gib": 0.596,
+   "kv_kib_per_tok": 112.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 1.47,
+     "headroom_gib": 5.23,
+     "wired_headroom_gib": 10.53,
+     "kv_gib": 0.875,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 4.1,
+     "headroom_gib": 2.6,
+     "wired_headroom_gib": 7.9,
+     "kv_gib": 3.5,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "label": "1.5B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 1.041,
+   "kv_kib_per_tok": 28.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 1.26,
+     "headroom_gib": 5.44,
+     "wired_headroom_gib": 10.74,
+     "kv_gib": 0.219,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 1.92,
+     "headroom_gib": 4.78,
+     "wired_headroom_gib": 10.08,
+     "kv_gib": 0.875,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen3-4B-GGUF",
+   "label": "4B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 2.326,
+   "kv_kib_per_tok": 144.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 3.45,
+     "headroom_gib": 3.25,
+     "wired_headroom_gib": 8.55,
+     "kv_gib": 1.125,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 0.13,
+     "reason": "权重+KV 共 6.83GiB，超 16GB 预算上限 6.70GiB（多了 0.13GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 4.5,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "unsloth/gemma-3-4b-it-GGUF",
+   "label": "4B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 1.954,
+   "kv_kib_per_tok": 136.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.77,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 3.79,
+     "headroom_gib": 2.91,
+     "wired_headroom_gib": 8.21,
+     "kv_gib": 1.062,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 0.27,
+     "reason": "权重+KV 共 6.97GiB，超 16GB 预算上限 6.70GiB（多了 0.27GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 4.25,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+   "label": "3.8B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 1.972,
+   "kv_kib_per_tok": 128.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 2.97,
+     "headroom_gib": 3.73,
+     "wired_headroom_gib": 9.03,
+     "kv_gib": 1.0,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 5.97,
+     "headroom_gib": 0.73,
+     "wired_headroom_gib": 6.03,
+     "kv_gib": 4.0,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "label": "7B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 8.722,
+   "kv_kib_per_tok": 56.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 2.46,
+     "reason": "权重+KV 共 9.16GiB，超 16GB 预算上限 6.70GiB（多了 2.46GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 0.438,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 3.77,
+     "reason": "权重+KV 共 10.47GiB，超 16GB 预算上限 6.70GiB（多了 3.77GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 1.75,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "Qwen/Qwen3-8B-GGUF",
+   "label": "8B Q4_K_M",
+   "quant": "Q4_K_M",
+   "weight_gib": 4.682,
+   "kv_kib_per_tok": 144.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "admitted",
+     "admit": true,
+     "code": "ok",
+     "must_resident_gib": 5.81,
+     "headroom_gib": 0.89,
+     "wired_headroom_gib": 6.19,
+     "kv_gib": 1.125,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 2.48,
+     "reason": "权重+KV 共 9.18GiB，超 16GB 预算上限 6.70GiB（多了 2.48GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 4.5,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "unsloth/Qwen3-14B-GGUF",
+   "label": "14B Q3_K_M",
+   "quant": "Q3_K_M",
+   "weight_gib": 6.819,
+   "kv_kib_per_tok": 160.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "gates": {
+    "8192": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 1.37,
+     "reason": "权重+KV 共 8.07GiB，超 16GB 预算上限 6.70GiB（多了 1.37GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 1.25,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 5.12,
+     "reason": "权重+KV 共 11.82GiB，超 16GB 预算上限 6.70GiB（多了 5.12GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 5.0,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  },
+  {
+   "model_id": "unsloth/Qwen3.8-27B-GGUF",
+   "label": "27B UD-IQ3_XXS",
+   "quant": "UD-IQ3_XXS",
+   "weight_gib": 10.184,
+   "kv_kib_per_tok": 64.0,
+   "state_gib": 0.404,
+   "vision_gib": 0.77,
+   "gates": {
+    "8192": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_budget",
+     "over_gib": 5.16,
+     "reason": "权重+KV 共 11.86GiB，超 16GB 预算上限 6.70GiB（多了 5.16GiB）。预算里已经扣掉系统/日常 App/运行时/KV/安全余量 —— 不加载。",
+     "hint": "降低上下文、换更小量化、或先关掉日常 App 再量一次基线",
+     "kv_gib": 0.5,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 8192,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    },
+    "32768": {
+     "gate": "denied",
+     "admit": false,
+     "code": "over_metal_wired",
+     "over_gib": 1.36,
+     "reason": "权重+KV 共 13.36GiB，超 16GB 的 Metal wired 上限 12.0GiB（多了 1.36GiB）。不是慢，是压缩/swap 或直接 OOM —— 不加载。",
+     "hint": "换更小的量化档，或把上下文降到 8K 以下",
+     "kv_gib": 2.0,
+     "budget": {
+      "ram_gb_assumed": 16,
+      "backend": "llama.cpp",
+      "ctx": 32768,
+      "total_gib": 16.0,
+      "deductions": {
+       "os_gib": 4.0,
+       "daily_apps_gib": 1.5,
+       "session_gib": 1.2,
+       "runtime_gib": 1.4,
+       "runtime_range": [
+        0.7,
+        1.4
+       ],
+       "safety_gib": 1.2
+      },
+      "weight_cap_gib": 6.7,
+      "metal_wired_gib": 12.0,
+      "weight_cap_check": "min(总可用, wired)",
+      "baseline_source": "design_baseline",
+      "baseline_measured": false,
+      "baseline_note": "设计假设 + 日常 App heavy(+1.5GiB)；跑 plan_16gb_sim.py collect 换成实测更可信"
+     }
+    }
+   }
+  }
+ ]
+}

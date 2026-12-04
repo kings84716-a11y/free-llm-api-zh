@@ -33,3 +33,8 @@ video/*.mp4
 
 # 数据库/备份快照（可重生成）
 model_lib/*.bak-*
+
+# 视频产物的中间文件（音频/分段/抽帧），只留成片+卡片+字幕
+video/**/rough_cut_v1/audio/
+video/**/rough_cut_v1/segments/
+video/**/rough_cut_v1/frames/

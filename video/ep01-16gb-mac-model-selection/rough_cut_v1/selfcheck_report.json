@@ -1,0 +1,194 @@
+{
+ "results": [
+  [
+   "PASS",
+   "A1 时长",
+   "246.30s (4:06) vs 目标 250s，偏差 -3.70s"
+  ],
+  [
+   "PASS",
+   "A2 分辨率",
+   "1080x1920"
+  ],
+  [
+   "PASS",
+   "A3 帧率",
+   "30/1"
+  ],
+  [
+   "PASS",
+   "A4 视频编码",
+   "h264"
+  ],
+  [
+   "PASS",
+   "A5 音频",
+   "aac 48000Hz 2ch"
+  ],
+  [
+   "PASS",
+   "A6 音画时长对齐",
+   "视频帧数折算 246.23s / 音轨 246.30s，差 0.06s"
+  ],
+  [
+   "PASS",
+   "A7 体积",
+   "8.15 MB，278 kbps"
+  ],
+  [
+   "PASS",
+   "B1 九段结构",
+   "11 镜（hook/gate/结论/账/五步/首选/可试/避雷/demo/验证/CTA）"
+  ],
+  [
+   "PASS",
+   "B2 钩子位置",
+   "27B 拒绝镜头起始 8.09s（要求第 9 秒左右）"
+  ],
+  [
+   "PASS",
+   "B3 钩子首句",
+   "结果很干脆：不让进。"
+  ],
+  [
+   "PASS",
+   "B4 镜间衔接",
+   "最大接缝 0.000s"
+  ],
+  [
+   "PASS",
+   "C1 小数白名单",
+   "47 个小数，未知 0 个"
+  ],
+  [
+   "PASS",
+   "C2 禁用数字",
+   "无旧口径数字"
+  ],
+  [
+   "PASS",
+   "C3 27B 合计可追",
+   "11.858 GiB = 10.184+0.5+0.404+0.77"
+  ],
+  [
+   "PASS",
+   "C4 27B 超支",
+   "11.858 − 6.7 = 5.16（片中说 5.16）"
+  ],
+  [
+   "PASS",
+   "C5 4B 余量",
+   "3.25"
+  ],
+  [
+   "PASS",
+   "C6 8B 余量",
+   "0.89"
+  ],
+  [
+   "PASS",
+   "C7 速度数字",
+   "片中 0 个 tok/s 数字（只出现「待真机测量」）"
+  ],
+  [
+   "PASS",
+   "C8 无伪实测表述",
+   "口播无「我实测」类表述"
+  ],
+  [
+   "WARN",
+   "D1 字幕长度",
+   "65 条，最长 38 字；其中 21 条自动降字号到 fs44，估算最宽 1672px（可用 ~960px）"
+  ],
+  [
+   "PASS",
+   "D2 时间码",
+   "非法区间 0 条"
+  ],
+  [
+   "PASS",
+   "D3 不跨镜",
+   "越界 0 条"
+  ],
+  [
+   "PASS",
+   "D4 最短停留",
+   "1.07s"
+  ],
+  [
+   "PASS",
+   "E1 角标全覆盖",
+   "11 镜全部检测到「物理24GB·预算16GB」"
+  ],
+  [
+   "PASS",
+   "F1 联系表",
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/contact_sheet/rough_cut_v1_contact.png"
+  ],
+  [
+   "PASS",
+   "G1 占位标注",
+   "2 个待真机镜头均带「待真机替换」角标：s2_gate_reject, s9_demo_placeholder"
+  ]
+ ],
+ "duration": 246.3,
+ "size_mb": 8.154053688049316,
+ "frames": [
+  [
+   "s1_hook",
+   4.5,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_00_s1_hook.png"
+  ],
+  [
+   "s2_gate_reject",
+   19.3,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_01_s2_gate_reject.png"
+  ],
+  [
+   "s3_verdict",
+   36.2,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_02_s3_verdict.png"
+  ],
+  [
+   "s4_waterfall",
+   55.3,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_03_s4_waterfall.png"
+  ],
+  [
+   "s5_steps",
+   81.0,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_04_s5_steps.png"
+  ],
+  [
+   "s6_choice_4b",
+   109.1,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_05_s6_choice_4b.png"
+  ],
+  [
+   "s7_try_two",
+   141.9,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_06_s7_try_two.png"
+  ],
+  [
+   "s8_avoid",
+   168.5,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_07_s8_avoid.png"
+  ],
+  [
+   "s9_demo_placeholder",
+   185.8,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_08_s9_demo_placeholder.png"
+  ],
+  [
+   "s10_verify",
+   209.9,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_09_s10_verify.png"
+  ],
+  [
+   "s11_cta",
+   236.0,
+   "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/frames/chk_10_s11_cta.png"
+  ]
+ ],
+ "contact_sheet": "/home/ubuntu/free-api-hub/video/ep01-16gb-mac-model-selection/rough_cut_v1/contact_sheet/rough_cut_v1_contact.png"
+}

@@ -1,0 +1,320 @@
+{
+ "version": "rough-cut-v1",
+ "label": "受限预算方法演示版 · rough cut（非发布版）",
+ "voice": "zh-CN-YunxiNeural",
+ "rate": "+12%",
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "target_total_sec": 250.0,
+ "number_source": "rough_cut_v1/numbers.json (build_numbers.py ← budget_gate.py 现算)",
+ "values": {
+  "phy": 24,
+  "bud": 16,
+  "os": 4.0,
+  "apps": 1.5,
+  "sess": 1.2,
+  "rt": 1.4,
+  "safe": 1.2,
+  "cap": 6.7,
+  "wired": 12.0,
+  "cap_lms": 5.1,
+  "w4b": 2.326,
+  "kv4b": 1.125,
+  "hr4b": 3.25,
+  "w8b": 4.682,
+  "kv8b": 1.125,
+  "hr8b": 0.89,
+  "w27": 10.184,
+  "over27": 5.16,
+  "v27": 0.77,
+  "over14": 1.37,
+  "kv4b32": 4.5,
+  "over4b32": 0.13,
+  "w38": 1.972,
+  "hr38": 3.73,
+  "hr38_32k": 0.73,
+  "w06": 0.596,
+  "hr06_32k": 2.6,
+  "over7b": 2.46
+ },
+ "scenes": [
+  {
+   "id": "s1_hook",
+   "title": "钩子｜闸门拒绝 27B",
+   "t_start_s": 0.0,
+   "target_sec": 8.0,
+   "age": "开场即结果，不铺垫",
+   "narration": "网上都在说，十六 G 能跑二十七 B。那今天就先把它拦在门外。",
+   "caption": "网上都说 16G 能跑 27B。今天我们把它拦在门外。",
+   "visual": "static/mem_bar.png",
+   "visual_kind": "card",
+   "motion": "punch_in",
+   "needs_live": false,
+   "on_screen": [
+    "16GB 能跑 27B？",
+    "预算闸门：⛔ 拒绝"
+   ],
+   "evidence": "E2 预算账",
+   "numbers_used": [
+    "27B"
+   ],
+   "note": "第 9 秒进第 2 镜：拒绝原文上屏（模拟终端样式，标注「待真机替换」）"
+  },
+  {
+   "id": "s2_gate_reject",
+   "title": "钩子②｜27B 拒绝原文 + 口径一句话",
+   "t_start_s": 8.0,
+   "target_sec": 16.0,
+   "age": "全片最强画面前移；口径压成一句",
+   "narration": "结果很干脆：不让进。权重加八 K 上下文的 KV，一共十一点八六 G，超了预算上限 6.7 G，多了 5.16 G。为什么是 6.7？因为机器物理 24 G，但这期我只花 16 G 的钱。物理 24，预算 16，这一句就够，后面不再解释。",
+   "caption": "27B 权重 10.18 + KV 0.50 = 11.86G，超上限 6.7G 共 5.16G",
+   "visual": "term/gate_reject_27b.png",
+   "visual_kind": "terminal_mock",
+   "motion": "slide_up",
+   "needs_live": true,
+   "live_shot_id": "G1-4",
+   "placeholder_label": "占位 · 模拟终端 · 待真机替换",
+   "on_screen": [
+    "物理 24GB · 预算 16GB",
+    "⛔ over_budget"
+   ],
+   "evidence": "E2 预算闸门实算",
+   "numbers_used": [
+    "11.86",
+    "5.16",
+    "6.70",
+    "10.18",
+    "0.50"
+   ],
+   "note": "真机替换 = plan_16gb_sim.py run --budget 16 的原始输出；本版是同样格式的模拟终端"
+  },
+  {
+   "id": "s3_verdict",
+   "title": "结论先行｜一句话三档",
+   "t_start_s": 24.0,
+   "target_sec": 14.0,
+   "age": "装之前先知道答案（收藏动机）",
+   "narration": "结论先给你：十六 G 的 Mac，八 K 上下文、llama.cpp，主力四 B；八 B 是上限，只剩 0.89 G；十四 B 往上别装。",
+   "caption": "16GB 结论：4B 主力 / 8B 上限 / 14B+ 别装",
+   "visual": "static/verdict_3tier.png",
+   "visual_kind": "card",
+   "motion": "none",
+   "needs_live": false,
+   "on_screen": [
+    "4B 主力",
+    "8B 上限（余 0.89G）",
+    "14B+ 别装"
+   ],
+   "evidence": "E2 预算账",
+   "numbers_used": [
+    "4B",
+    "8B",
+    "0.89"
+   ],
+   "note": "三档卡逐条点亮，不做大段声明"
+  },
+  {
+   "id": "s4_waterfall",
+   "title": "16GB 内存瀑布账",
+   "t_start_s": 38.0,
+   "target_sec": 20.0,
+   "age": "结论的依据；六项减法，一屏讲完",
+   "narration": "十六 G 不是全给模型的。系统先吃 4.0 G，你的日常 App 常驻 1.5，会话缓存 1.2，推理运行时最坏 1.4，再留 1.2 的安全余量。十六减完，只剩 6.7 G 能放权重。另外，Metal 能锁住的内存是零点七五乘十六，也就是 12.0 G，按十六算，不是按二十四算。",
+   "caption": "16 − 4.0 − 1.5 − 1.2 − 1.4 − 1.2 = 6.7GiB",
+   "visual": "static/waterfall.png",
+   "visual_kind": "card",
+   "motion": "waterfall",
+   "needs_live": false,
+   "on_screen": [
+    "16.0 − 4.0 − 1.5 − 1.2 − 1.4 − 1.2 = 6.7 GiB",
+    "Metal wired = 0.75×16 = 12.0 GiB"
+   ],
+   "evidence": "E2（基线为 design_baseline 设计值，真机基线待量）",
+   "numbers_used": [
+    "16.0",
+    "4.0",
+    "1.5",
+    "1.2",
+    "1.4",
+    "6.70",
+    "12.0"
+   ],
+   "note": "系统占用 4.0 是设计值 → 角标必须写「设计值」，不许说成实测"
+  },
+  {
+   "id": "s5_steps",
+   "title": "五步法｜可照着做的流程",
+   "t_start_s": 58.0,
+   "target_sec": 24.0,
+   "age": "从审计转成方法；五步各一句，不展开",
+   "narration": "方法就五步。第一步，看机器：sysctl 查内存和型号。第二步，量基线：你平时开着多少 App。第三步，定用途：聊天、写代码、看图，只选一个。第四步，选后端和量化：LM Studio 运行时更重，上限只有 5.1 G，比 llama.cpp 少一点六 G。第五步，装完自己验：看吞吐、看内存压力、看 swap。",
+   "caption": "①看机器 ②量基线 ③定用途 ④选后端量化 ⑤验证",
+   "visual": "static/five_steps.png",
+   "visual_kind": "card",
+   "motion": "step_reveal",
+   "needs_live": false,
+   "on_screen": [
+    "①看机器 ②量基线 ③定用途 ④选后端+量化 ⑤验证",
+    "llama.cpp 上限 6.7 / LM Studio 上限 5.1"
+   ],
+   "evidence": "E2 + 方法定义（model_picker_guide §1）",
+   "numbers_used": [
+    "6.70",
+    "5.1",
+    "1.6"
+   ],
+   "note": "每一步给一条命令，第 8 镜汇总，不在这里展开"
+  },
+  {
+   "id": "s6_choice_4b",
+   "title": "首选 4B｜账 + 8K vs 32K",
+   "t_start_s": 82.0,
+   "target_sec": 32.0,
+   "age": "唯一正解，给余量和边界",
+   "narration": "首选说一下四 B。Q 四 K M 的权重 2.326 G，八 K 上下文再加 1.125 G，合计三点四五，离上限还剩 3.25 G。这 3.25 就是你能开浏览器、开编辑器的空间。但上下文别贪：同样一个模型，上下文拉到三十二 K，KV 就涨到 4.5 G，合计六点八三，超了 0.13 G，直接不放行。",
+   "caption": "4B Q4_K_M：2.33 + 1.125 = 3.45G，余 3.25G；32K 超 0.13G",
+   "visual": "static/choice_4b.png",
+   "visual_kind": "card",
+   "motion": "two_state",
+   "needs_live": false,
+   "on_screen": [
+    "4B Q4_K_M @8K ✅ 余量 3.25 GiB",
+    "4B Q4_K_M @32K ⛔ 超 0.13 GiB"
+   ],
+   "evidence": "E2 预算账",
+   "numbers_used": [
+    "2.33",
+    "1.12",
+    "3.45",
+    "3.25",
+    "4.50",
+    "6.83",
+    "0.13"
+   ],
+   "note": "这是全片第一次出现「装完有多少余量」，是观众最想要的那句"
+  },
+  {
+   "id": "s7_try_two",
+   "title": "两个可试｜8B 上限 + 3.8B 长上下文",
+   "t_start_s": 114.0,
+   "target_sec": 40.0,
+   "age": "给「想再往上一步」的人一个诚实选择",
+   "narration": "想再往上，两个可以试，而且各有各的用处。选型其实就一句话：谁的余量，还不够你日常开着的那堆 App 吃。一个是八 B：权重 4.682 G，加 KV 合计五点八一，放行，剩 0.89 G，文案能写得更长一点，代价是开多一点就压不动。另一个是三点八 B：十六 G 里最宽敞的一个，八 K 余 3.73 G，上下文开到三十二 K 还在预算里，余 0.73 G。代价是它更小，复杂任务别指望它。",
+   "caption": "8B 余 0.89G（贴边）｜3.8B 余 3.73G（最宽敞）",
+   "visual": "static/try_two.png",
+   "visual_kind": "card",
+   "motion": "split",
+   "needs_live": false,
+   "on_screen": [
+    "8B Q4_K_M @8K ✅ 余量 0.89 GiB — 贴边",
+    "3.8B Q3_K_M @8K ✅ 余量 3.73 GiB — 宽敞"
+   ],
+   "evidence": "E2 预算账",
+   "numbers_used": [
+    "4.68",
+    "5.81",
+    "0.89",
+    "1.97",
+    "2.97",
+    "3.73"
+   ],
+   "note": "速度不报数（待真机测量），只说代价"
+  },
+  {
+   "id": "s8_avoid",
+   "title": "两个避雷｜14B / 27B / 7B",
+   "t_start_s": 154.0,
+   "target_sec": 21.0,
+   "age": "观众最爱看的「别买/别装」；12 秒快打",
+   "narration": "要避开的是十四 B 和更大的。十四 B 三点量化超 1.37 G，二十七 B 超 5.16 G，七 B 的 Q 四都超 2.46 G。看到有人推荐十六 G 装这些，先让他报上下文和量化档。",
+   "caption": "⛔ 14B 超 1.37G｜27B 超 5.16G｜7B Q4 超 2.46G",
+   "visual": "static/avoid.png",
+   "visual_kind": "card",
+   "motion": "stamp",
+   "needs_live": false,
+   "on_screen": [
+    "14B Q3_K_M ⛔ 超 1.37 GiB",
+    "27B UD-IQ3_XXS ⛔ 超 5.16 GiB",
+    "7B Q4_K_M ⛔ 超 2.46 GiB"
+   ],
+   "evidence": "E2 预算闸门",
+   "numbers_used": [
+    "1.37",
+    "5.16",
+    "2.46"
+   ],
+   "note": "与第 1/2 镜呼应：这就是开场那台被拦在门外的机器"
+  },
+  {
+   "id": "s9_demo_placeholder",
+   "title": "装完能干嘛｜demo 占位",
+   "t_start_s": 175.0,
+   "target_sec": 17.0,
+   "age": "补 round3 指出的最大缺口：使用类内容",
+   "narration": "装完能干什么？这一段本来要给你看三个真实任务：改邮件、读长文、写脚本。但这版还没有真机，所以这里先留白，等真机录完补上，速度数字到时候一起给。",
+   "caption": "【待真机替换】4B 三个真实任务 demo：改邮件 / 读长文 / 写脚本",
+   "visual": "static/demo_slot.png",
+   "visual_kind": "placeholder",
+   "motion": "none",
+   "needs_live": true,
+   "live_shot_id": "G2-6",
+   "placeholder_label": "占位 · 待真机拍摄 · 不含任何实测画面",
+   "on_screen": [
+    "DEMO 占位 · 待真机",
+    "改邮件 / 读长文 / 写脚本",
+    "速度：待真机测量"
+   ],
+   "evidence": "—",
+   "numbers_used": [],
+   "note": "round3 新增的唯一一段，本版只能用占位卡；不假装有 demo"
+  },
+  {
+   "id": "s10_verify",
+   "title": "四步验证｜命令 + 边界",
+   "t_start_s": 192.0,
+   "target_sec": 30.0,
+   "age": "唯一可照做的东西，必须留够读题时间",
+   "narration": "装完别只看能不能聊。跑这几步：先 load，看权重真读进来了没；再 bench，看提示处理和生成两个吞吐；然后 vm_stat 看 swap 有没有从零起涨；最后 memory_pressure，看压力是不是从绿变黄。变了，就降一档上下文。记住一句话：闸门放行，不等于你的十六 G 一定不换页。",
+   "caption": "load / bench / vm_stat / memory_pressure —— 放行 ≠ 不换页",
+   "visual": "static/verify_cmds.png",
+   "visual_kind": "card",
+   "motion": "none",
+   "needs_live": false,
+   "on_screen": [
+    "sysctl -n hw.memsize hw.model",
+    "llama-server -m … -c 8192",
+    "llama-bench -m … -p 512 -n 128",
+    "vm_stat | head -8 · memory_pressure | tail -3",
+    "⚠ 放行 ≠ 不换页"
+   ],
+   "evidence": "方法定义",
+   "numbers_used": [],
+   "note": "命令是通用 llama.cpp 命令，不冒充本机输出"
+  },
+  {
+   "id": "s11_cta",
+   "title": "CTA + 证据边界声明",
+   "t_start_s": 222.0,
+   "target_sec": 24.0,
+   "age": "最后一句是 CTA 和出处，不是免责",
+   "narration": "最后给你一个最省事的判断法：你的十六 G 要是还剩六点七 G 以上能给模型，就按这档选；不够，就往下让一档。你的机型、内存、用途打在评论区，我按这本账帮你算。方法和复现命令在简介里。",
+   "caption": "报：机型 + 内存 + 用途 → 我按这本账帮你算",
+   "visual": "static/cta_boundary.png",
+   "visual_kind": "card",
+   "motion": "none",
+   "needs_live": false,
+   "on_screen": [
+    "报机型 + 内存 + 用途",
+    "测试方法 / 复现命令 → 简介",
+    "预算账（E2）· 0 条真机实测 · 非 16GB 真机实测",
+    "系统占用为设计值，真机基线待量"
+   ],
+   "evidence": "证据边界",
+   "numbers_used": [],
+   "note": "声明放片尾小字，不做独立声明镜；顺序=先 CTA 后出处"
+  }
+ ]
+}

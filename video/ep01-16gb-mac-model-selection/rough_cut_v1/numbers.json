@@ -1,0 +1,241 @@
+{
+ "version": "rough-cut-v1",
+ "generated_at_note": "由 rough_cut_v1/build_numbers.py 调 budget_gate.py 现算",
+ "label": "受限预算方法演示版 · 预算账(E2) · 无真机实测",
+ "physical_ram_gb": 24,
+ "budget_ram_gb": 16,
+ "baseline": {
+  "source": "design_baseline",
+  "measured": false,
+  "os_gib": 4.0,
+  "daily_apps_gib": 1.5,
+  "session_gib": 1.2,
+  "runtime_gib": 1.4,
+  "runtime_range": [
+   0.7,
+   1.4
+  ],
+  "safety_gib": 1.2
+ },
+ "weight_cap_gib": 6.7,
+ "metal_wired_gib_16": 12.0,
+ "metal_wired_gib_24_wrong": 18.0,
+ "lms_weight_cap_gib": 5.1,
+ "models": {
+  "0.6B Q8_0": {
+   "weight_gib": 0.596,
+   "kv_kib_per_tok": 112.0,
+   "kv_8k_gib": 0.875,
+   "kv_32k_gib": 3.5,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 1.47,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 5.23,
+   "over_8k_gib": null,
+   "verdict_32k": "admit",
+   "code_32k": "ok",
+   "headroom_32k_gib": 2.6,
+   "over_32k_gib": null
+  },
+  "1.5B Q4_K_M": {
+   "weight_gib": 1.041,
+   "kv_kib_per_tok": 28.0,
+   "kv_8k_gib": 0.219,
+   "kv_32k_gib": 0.875,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 1.26,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 5.44,
+   "over_8k_gib": null,
+   "verdict_32k": "admit",
+   "code_32k": "ok",
+   "headroom_32k_gib": 4.78,
+   "over_32k_gib": null
+  },
+  "3.8B Q3_K_M": {
+   "weight_gib": 1.972,
+   "kv_kib_per_tok": 128.0,
+   "kv_8k_gib": 1.0,
+   "kv_32k_gib": 4.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 2.97,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 3.73,
+   "over_8k_gib": null,
+   "verdict_32k": "admit",
+   "code_32k": "ok",
+   "headroom_32k_gib": 0.73,
+   "over_32k_gib": null
+  },
+  "4B Q3_K_M": {
+   "weight_gib": 1.954,
+   "kv_kib_per_tok": 136.0,
+   "kv_8k_gib": 1.062,
+   "kv_32k_gib": 4.25,
+   "state_gib": 0.0,
+   "vision_gib": 0.77,
+   "must_8k_gib": 3.79,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 2.91,
+   "over_8k_gib": null,
+   "verdict_32k": "denied",
+   "code_32k": "over_budget",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 0.27
+  },
+  "4B Q4_K_M": {
+   "weight_gib": 2.326,
+   "kv_kib_per_tok": 144.0,
+   "kv_8k_gib": 1.125,
+   "kv_32k_gib": 4.5,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 3.45,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 3.25,
+   "over_8k_gib": null,
+   "verdict_32k": "denied",
+   "code_32k": "over_budget",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 0.13
+  },
+  "7B Q4_K_M": {
+   "weight_gib": 8.722,
+   "kv_kib_per_tok": 56.0,
+   "kv_8k_gib": 0.438,
+   "kv_32k_gib": 1.75,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 9.159,
+   "verdict_8k": "denied",
+   "code_8k": "over_budget",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 2.46,
+   "verdict_32k": "denied",
+   "code_32k": "over_budget",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 3.77
+  },
+  "8B Q4_K_M": {
+   "weight_gib": 4.682,
+   "kv_kib_per_tok": 144.0,
+   "kv_8k_gib": 1.125,
+   "kv_32k_gib": 4.5,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 5.81,
+   "verdict_8k": "admit",
+   "code_8k": "ok",
+   "headroom_8k_gib": 0.89,
+   "over_8k_gib": null,
+   "verdict_32k": "denied",
+   "code_32k": "over_budget",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 2.48
+  },
+  "14B Q3_K_M": {
+   "weight_gib": 6.819,
+   "kv_kib_per_tok": 160.0,
+   "kv_8k_gib": 1.25,
+   "kv_32k_gib": 5.0,
+   "state_gib": 0.0,
+   "vision_gib": 0.0,
+   "must_8k_gib": 8.069,
+   "verdict_8k": "denied",
+   "code_8k": "over_budget",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 1.37,
+   "verdict_32k": "denied",
+   "code_32k": "over_budget",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 5.12
+  },
+  "27B UD-IQ3_XXS": {
+   "weight_gib": 10.184,
+   "kv_kib_per_tok": 64.0,
+   "kv_8k_gib": 0.5,
+   "kv_32k_gib": 2.0,
+   "state_gib": 0.404,
+   "vision_gib": 0.77,
+   "must_8k_gib": 11.858,
+   "verdict_8k": "denied",
+   "code_8k": "over_budget",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 5.16,
+   "verdict_32k": "denied",
+   "code_32k": "over_metal_wired",
+   "headroom_32k_gib": null,
+   "over_32k_gib": 1.36
+  }
+ },
+ "models_lmstudio_8k": {
+  "0.6B Q8_0": {
+   "verdict_8k": "admit",
+   "headroom_8k_gib": 3.63,
+   "over_8k_gib": null,
+   "code_8k": "ok"
+  },
+  "1.5B Q4_K_M": {
+   "verdict_8k": "admit",
+   "headroom_8k_gib": 3.84,
+   "over_8k_gib": null,
+   "code_8k": "ok"
+  },
+  "3.8B Q3_K_M": {
+   "verdict_8k": "admit",
+   "headroom_8k_gib": 2.13,
+   "over_8k_gib": null,
+   "code_8k": "ok"
+  },
+  "4B Q3_K_M": {
+   "verdict_8k": "admit",
+   "headroom_8k_gib": 1.31,
+   "over_8k_gib": null,
+   "code_8k": "ok"
+  },
+  "4B Q4_K_M": {
+   "verdict_8k": "admit",
+   "headroom_8k_gib": 1.65,
+   "over_8k_gib": null,
+   "code_8k": "ok"
+  },
+  "7B Q4_K_M": {
+   "verdict_8k": "denied",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 4.06,
+   "code_8k": "over_budget"
+  },
+  "8B Q4_K_M": {
+   "verdict_8k": "denied",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 0.71,
+   "code_8k": "over_budget"
+  },
+  "14B Q3_K_M": {
+   "verdict_8k": "denied",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 2.97,
+   "code_8k": "over_budget"
+  },
+  "27B UD-IQ3_XXS": {
+   "verdict_8k": "denied",
+   "headroom_8k_gib": null,
+   "over_8k_gib": 6.76,
+   "code_8k": "over_budget"
+  }
+ },
+ "speed_evidence": {
+  "status": "none_own",
+  "own_16gb_measurements": 0,
+  "on_screen_text": "待真机测量",
+  "rule": "本期不放任何 tok/s 数字：无同模型同量化同机型数据，禁止跨模型借用"
+ }
+}
