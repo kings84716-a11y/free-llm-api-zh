@@ -1,0 +1,39 @@
+{
+  "id": "long_03",
+  "category": "long",
+  "difficulty": "hard",
+  "max_tokens": 1024,
+  "reply_rule": "只回答两个用逗号分隔的数字，格式如 1,2。",
+  "ask": "第 3 节和第 7 节，哪一节的字符数更多？先把较大的那个字符数写在前面、较小的写在后面，用逗号分隔，只输出这两个数字。",
+  "doc": "needle.txt",
+  "facts": {
+    "needle_phrase": "风险：内存余量不足，KV 先占满，须提级处理。",
+    "actual_bytes": 8272,
+    "sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answer": "341,310",
+    "answer_note": "题面问「哪一节的字符数更多」，答案固定写成「大者,小者」；评分器按 (max(c3,c7), min(c3,c7)) 比对，节切片同算法"
+  },
+  "checks": {
+    "exact": true,
+    "max_answer_bytes": 160,
+    "doc_sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "answer_alt": [],
+    "doc_bytes": 8272,
+    "min_checks": 1,
+    "doc_in_user_message": true,
+    "doc_source": "bench/tasks/needle.txt"
+  },
+  "prompt": "阅读我下一条消息里的完整资料（共 8272 字节），然后回答问题。第 3 节和第 7 节，哪一节的字符数更多？先把较大的那个字符数写在前面、较小的写在后面，用逗号分隔，只输出这两个数字。只回答两个用逗号分隔的数字，格式如 1,2。",
+  "taskset_version": "ep02.2026.12.1"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "json_03",
+  "category": "json",
+  "difficulty": "medium",
+  "max_tokens": 600,
+  "prompt": "从下面这封邮件里抽出：sender（邮箱字符串）、deadline（YYYY-MM-DD 字符串）、items（字符串数组，每项是一个要办的事）、urgent（布尔）。只输出 JSON，不要围栏。\n\n发件人 li@example.com：请在 2026-01-15 前完成两件事——更新部署文档、给测试环境补一台机器。时间很紧，请优先处理。",
+  "checks": {
+    "schema": {
+      "type": "object",
+      "required": [
+        "sender",
+        "deadline",
+        "items",
+        "urgent"
+      ],
+      "properties": {
+        "sender": {
+          "type": "string"
+        },
+        "deadline": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "urgent": {
+          "type": "boolean"
+        }
+      }
+    },
+    "expect": {
+      "sender": "li@example.com",
+      "deadline": "2026-01-15",
+      "urgent": true
+    },
+    "expect_items_any": [
+      [
+        "部署文档"
+      ],
+      [
+        "机器"
+      ]
+    ],
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

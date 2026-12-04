@@ -1,0 +1,416 @@
+{
+  "_generated_by": "bench/build_scorecard.py",
+  "generated_at": "2026-12-04T14:06:15Z",
+  "budget": {
+    "id": "oMLX-heavy",
+    "gib": 7.3,
+    "formula": "16 − 系统 4.0 − 杂项 1.2 − 运行时 2.3 − 安全 1.2 = 7.30"
+  },
+  "disclaimer": "本文件只能由脚本生成，禁止手填。status=pending 的格子在视频里必须写「待测」，不许念数字。任何 synthetic/dry-run 结果都被拒收，见 rejected。",
+  "measured": false,
+  "slots_done": "0/5",
+  "rejected": [
+    {
+      "file": "dryrun.jsonl",
+      "why": "synthetic / dry-run 产物，禁止进评分卡"
+    },
+    {
+      "file": "dryrun_allfail.jsonl",
+      "why": "synthetic / dry-run 产物，禁止进评分卡"
+    },
+    {
+      "file": "dryrun_fake.jsonl",
+      "why": "synthetic / dry-run 产物，禁止进评分卡"
+    }
+  ],
+  "missing": [
+    "M1：0/30 题",
+    "M2：0/30 题",
+    "M3：0/30 题",
+    "M4：0/30 题",
+    "M5：0/30 题"
+  ],
+  "rows": [
+    {
+      "slot": "M1",
+      "role": "通用 / 中文",
+      "repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+      "weight_gib": 2.83,
+      "kv_gib_8k": 0.25,
+      "resident_gib": 3.08,
+      "headroom_gib": 4.22,
+      "budget_gib": 7.3,
+      "evidence_level": "E2_budget_estimate",
+      "n_tasks": 0,
+      "pass": null,
+      "rate": null,
+      "errors": 0,
+      "quality_avg": null,
+      "ttft_ms_med": null,
+      "tok_s_med": null,
+      "latency_ms_med": null,
+      "mem": {
+        "peak_rss_gib": null,
+        "swap_delta_gib": null,
+        "pressure": null,
+        "_note": "内存/swap 由 plan_16gb_sim 同口径采样，本脚本不采集、不估"
+      },
+      "categories": {
+        "zh_mail": {
+          "zh": "中文邮件/总结",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "code": {
+          "zh": "代码+修bug",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "json": {
+          "zh": "JSON结构化",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "long": {
+          "zh": "8K 长上下文",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "chat": {
+          "zh": "多轮指令",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "tool": {
+          "zh": "工具调用",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        }
+      },
+      "status": "pending"
+    },
+    {
+      "slot": "M2",
+      "role": "轻量高速 / 后台摘要",
+      "repo": "mlx-community/Qwen3.5-2B-MLX-4bit",
+      "weight_gib": 1.6,
+      "kv_gib_8k": 0.09,
+      "resident_gib": 1.7,
+      "headroom_gib": 5.6,
+      "budget_gib": 7.3,
+      "evidence_level": "E2_budget_estimate",
+      "n_tasks": 0,
+      "pass": null,
+      "rate": null,
+      "errors": 0,
+      "quality_avg": null,
+      "ttft_ms_med": null,
+      "tok_s_med": null,
+      "latency_ms_med": null,
+      "mem": {
+        "peak_rss_gib": null,
+        "swap_delta_gib": null,
+        "pressure": null,
+        "_note": "内存/swap 由 plan_16gb_sim 同口径采样，本脚本不采集、不估"
+      },
+      "categories": {
+        "zh_mail": {
+          "zh": "中文邮件/总结",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "code": {
+          "zh": "代码+修bug",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "json": {
+          "zh": "JSON结构化",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "long": {
+          "zh": "8K 长上下文",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "chat": {
+          "zh": "多轮指令",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "tool": {
+          "zh": "工具调用",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        }
+      },
+      "status": "pending"
+    },
+    {
+      "slot": "M3",
+      "role": "代码",
+      "repo": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit",
+      "weight_gib": 3.99,
+      "kv_gib_8k": 0.44,
+      "resident_gib": 4.43,
+      "headroom_gib": 2.87,
+      "budget_gib": 7.3,
+      "evidence_level": "E2_budget_estimate",
+      "n_tasks": 0,
+      "pass": null,
+      "rate": null,
+      "errors": 0,
+      "quality_avg": null,
+      "ttft_ms_med": null,
+      "tok_s_med": null,
+      "latency_ms_med": null,
+      "mem": {
+        "peak_rss_gib": null,
+        "swap_delta_gib": null,
+        "pressure": null,
+        "_note": "内存/swap 由 plan_16gb_sim 同口径采样，本脚本不采集、不估"
+      },
+      "categories": {
+        "zh_mail": {
+          "zh": "中文邮件/总结",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "code": {
+          "zh": "代码+修bug",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "json": {
+          "zh": "JSON结构化",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "long": {
+          "zh": "8K 长上下文",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "chat": {
+          "zh": "多轮指令",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "tool": {
+          "zh": "工具调用",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        }
+      },
+      "status": "pending"
+    },
+    {
+      "slot": "M4",
+      "role": "Agent / 工具调用",
+      "repo": "mlx-community/Spark-X2.6-4B-OptiQ-4bit",
+      "weight_gib": 2.83,
+      "kv_gib_8k": 1.12,
+      "resident_gib": 3.96,
+      "headroom_gib": 3.34,
+      "budget_gib": 7.3,
+      "evidence_level": "E2_budget_estimate",
+      "n_tasks": 0,
+      "pass": null,
+      "rate": null,
+      "errors": 0,
+      "quality_avg": null,
+      "ttft_ms_med": null,
+      "tok_s_med": null,
+      "latency_ms_med": null,
+      "mem": {
+        "peak_rss_gib": null,
+        "swap_delta_gib": null,
+        "pressure": null,
+        "_note": "内存/swap 由 plan_16gb_sim 同口径采样，本脚本不采集、不估"
+      },
+      "categories": {
+        "zh_mail": {
+          "zh": "中文邮件/总结",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "code": {
+          "zh": "代码+修bug",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "json": {
+          "zh": "JSON结构化",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "long": {
+          "zh": "8K 长上下文",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "chat": {
+          "zh": "多轮指令",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "tool": {
+          "zh": "工具调用",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        }
+      },
+      "status": "pending"
+    },
+    {
+      "slot": "M5",
+      "role": "结构化 / 推理",
+      "repo": "rapid-mlx/Ling-3.0-tiny-MLX-4bit",
+      "weight_gib": 4.14,
+      "kv_gib_8k": 0.21,
+      "resident_gib": 4.35,
+      "headroom_gib": 2.95,
+      "budget_gib": 7.3,
+      "evidence_level": "E2_budget_estimate",
+      "n_tasks": 0,
+      "pass": null,
+      "rate": null,
+      "errors": 0,
+      "quality_avg": null,
+      "ttft_ms_med": null,
+      "tok_s_med": null,
+      "latency_ms_med": null,
+      "mem": {
+        "peak_rss_gib": null,
+        "swap_delta_gib": null,
+        "pressure": null,
+        "_note": "内存/swap 由 plan_16gb_sim 同口径采样，本脚本不采集、不估"
+      },
+      "categories": {
+        "zh_mail": {
+          "zh": "中文邮件/总结",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "code": {
+          "zh": "代码+修bug",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "json": {
+          "zh": "JSON结构化",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "long": {
+          "zh": "8K 长上下文",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "chat": {
+          "zh": "多轮指令",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        },
+        "tool": {
+          "zh": "工具调用",
+          "n": 0,
+          "pass": null,
+          "errors": 0,
+          "rate": null,
+          "status": "pending"
+        }
+      },
+      "status": "pending"
+    }
+  ],
+  "notes": "证据等级说明：E2 = 预算账（HF 字节 + config 实算），不是本机实测。bench 真实读数必须来自 live 模式 + 结果文件含 E1 标记。"
+}

@@ -1,0 +1,326 @@
+{
+  "_doc": "EP02 最终五模型名单（oMLX / 16GB Mac 按分工推荐）。数字全部是 E2 预算账（HF 权重字节 + 原仓 config 实算 KV），不是本机实测；bench 字段一律 null。",
+  "_version": "2026.12.4",
+  "_generated_by": "hand-written (EP02 round4), validated by check_round4.py",
+  "backend": {
+    "name": "oMLX",
+    "runtime_key": "omlx",
+    "runtime_fixed_gib_range": [
+      1.3,
+      2.3
+    ],
+    "runtime_fixed_gib_used": 2.3,
+    "note": "hwfit.RUNTIME_FIXED['omlx'] 上限；取上限=保守口径"
+  },
+  "budgets": {
+    "primary": {
+      "id": "oMLX-heavy",
+      "gib": 7.3,
+      "formula": "16 − 系统 4.0 − 杂项 1.2 − 运行时 2.3 − 安全 1.2 = 7.30",
+      "usage": "EP02 全部判定（推荐名单 / 反例 / 评分卡）只用这一档"
+    },
+    "legacy": {
+      "id": "llama.cpp-heavy",
+      "gib": 6.7,
+      "formula": "16 − 系统 4.0 − 日常App 1.5 − 杂项 1.2 − 运行时 1.4 − 安全 1.2 = 6.70",
+      "usage": "旧视频 EP01 口径，等价于 budget_gate.py load_baseline(None,'heavy') + llama.cpp；EP02 只在「与旧视频对账」时引用",
+      "delta_gib": 0.6,
+      "delta_reason": "oMLX 运行时固定开销 2.3 vs llama.cpp 1.4（+0.9），系统/杂项/安全不变；旧口径多了日常App 1.5 单列。两者不可混用，任何一张表同屏只能出现一套数。"
+    }
+  },
+  "common_gate": {
+    "ctx": 8192,
+    "ctx_note": "8K 是常驻舒适下限；超过 8K 的 KV 增长未计入本表",
+    "co_resident": false,
+    "co_resident_note": "每格按「单独常驻」计算；同时装两个模型会让余量相加后为负（如 M1+M3 = 3.08+4.43 = 7.51 > 7.30），切换靠卸载，不靠共驻"
+  },
+  "evidence_levels": {
+    "E1_measured": {
+      "zh": "16GB 物理机实测",
+      "count_this_round": 0
+    },
+    "E1_limited_budget_sim": {
+      "zh": "24GB 机按 16GB 预算守门后实测",
+      "count_this_round": 0
+    },
+    "E2_budget_estimate": {
+      "zh": "HF 真实字节 + config 实算（只有账，没有本机读数）",
+      "count_this_round": 5
+    },
+    "E3_partial": {
+      "zh": "缺 license / config / 量化档等结构信息",
+      "count_this_round": 2
+    }
+  },
+  "models": [
+    {
+      "slot": "M1",
+      "role": "通用 / 中文",
+      "role_tags": [
+        "通用",
+        "中文",
+        "写作",
+        "日常常驻"
+      ],
+      "repo": "mlx-community/Qwen3.5-4B-MLX-4bit",
+      "family": "Qwen3.5-4B",
+      "params_b": 4.0,
+      "format": "MLX 4bit",
+      "license": "Apache-2.0",
+      "weight_gib": 2.83,
+      "kv_gib_8k": 0.25,
+      "resident_gib": 3.08,
+      "headroom_gib": 4.22,
+      "budget_gib": 7.3,
+      "gate": "admit",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "role_note": "余量最大的主模型；只装一个时默认推荐它。",
+      "evidence_source": "Eric 2026-12-04 oMLX 选型结果（权重 2.83G / KV@8K 0.25G），本轮未在 US 侧独立重拉 HF API",
+      "probe_pending": [
+        "HF 仓 license 标签与权重文件总字节（独立复核 2.83G）",
+        "config.json 实算 KV@8K（复核 0.25G）",
+        "oMLX 加载后峰值 RSS 是否 ≤ 3.08G",
+        "30 题同卷 bench 全量（pass/质量/耗时/TTFT/tok-s）"
+      ],
+      "bench": {
+        "status": "pending",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "mlx-community/Qwen3.5-4B-MLX-4bit"
+    },
+    {
+      "slot": "M2",
+      "role": "轻量高速 / 后台摘要",
+      "role_tags": [
+        "轻量",
+        "高速",
+        "后台摘要",
+        "批量过滤"
+      ],
+      "repo": "mlx-community/Qwen3.5-2B-MLX-4bit",
+      "family": "Qwen3.5-2B",
+      "params_b": 2.0,
+      "format": "MLX 4bit",
+      "license": "Apache-2.0",
+      "weight_gib": 1.6,
+      "kv_gib_8k": 0.09,
+      "resident_gib": 1.7,
+      "headroom_gib": 5.6,
+      "budget_gib": 7.3,
+      "gate": "admit",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "role_note": "余量最大但能力最弱：定位后台摘要/分类/草稿，不做主力写作与代码。",
+      "evidence_source": "Eric 2026-12-04 oMLX 选型结果，本轮未独立复核",
+      "probe_pending": [
+        "HF 仓 license 与字节复核（1.60G）",
+        "config 实算 KV@8K（复核 0.09G）",
+        "2B 在中文邮件与 JSON 题上的通过率是否可接受（这是它能否上台的关键）",
+        "与 M1 同题对照（避免「都差不多」的空结论）"
+      ],
+      "bench": {
+        "status": "pending",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "mlx-community/Qwen3.5-2B-MLX-4bit"
+    },
+    {
+      "slot": "M3",
+      "role": "代码",
+      "role_tags": [
+        "代码生成",
+        "修 bug",
+        "单测"
+      ],
+      "repo": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit",
+      "family": "Qwen2.5-Coder-7B",
+      "params_b": 7.0,
+      "format": "MLX 4bit",
+      "license": "Apache-2.0",
+      "weight_gib": 3.99,
+      "kv_gib_8k": 0.44,
+      "resident_gib": 4.43,
+      "headroom_gib": 2.87,
+      "budget_gib": 7.3,
+      "gate": "admit",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "role_note": "余量 2.87G，跑代码时其它 App 要收敛；单轮依赖库版本要注意。",
+      "evidence_source": "Eric 2026-12-04 oMLX 选型结果，本轮未独立复核",
+      "probe_pending": [
+        "HF 仓 license 与字节复核（3.99G）",
+        "config 实算 KV@8K（复核 0.44G）",
+        "oMLX 下 7B 的 TTFT（是否足以交互式写码）",
+        "code 类 5 题 pytest 通过率"
+      ],
+      "bench": {
+        "status": "pending",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit"
+    },
+    {
+      "slot": "M4",
+      "role": "Agent / 工具调用",
+      "role_tags": [
+        "Agent",
+        "tool_call",
+        "多轮编排"
+      ],
+      "repo": "mlx-community/Spark-X2.6-4B-OptiQ-4bit",
+      "family": "Spark-X2.6-4B",
+      "params_b": 4.0,
+      "format": "MLX 4bit (OptiQ)",
+      "license": "Apache-2.0",
+      "weight_gib": 2.83,
+      "kv_gib_8k": 1.12,
+      "resident_gib": 3.96,
+      "headroom_gib": 3.34,
+      "budget_gib": 7.3,
+      "gate": "admit",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "role_note": "KV 是五格最大（1.12G，同 4B 的 M1 只有 0.25G）：上下文一拉长，账会最先动。",
+      "evidence_source": "Eric 2026-12-04 oMLX 选型结果，本轮未独立复核",
+      "probe_pending": [
+        "HF 仓 license 与字节复核（2.83G）",
+        "config 实算 KV@8K（复核 1.12G；同参数不同 KV 说明架构差异，要写进画面）",
+        "tool 类 5 题：finish_reason=tool_calls 率 + 参数 schema 合法率",
+        "多轮 tool result 回灌后是否还能继续"
+      ],
+      "bench": {
+        "status": "pending",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "mlx-community/Spark-X2.6-4B-OptiQ-4bit"
+    },
+    {
+      "slot": "M5",
+      "role": "结构化 / 推理",
+      "role_tags": [
+        "JSON schema",
+        "结构化输出",
+        "推理"
+      ],
+      "repo": "rapid-mlx/Ling-3.0-tiny-MLX-4bit",
+      "family": "Ling-3.0-tiny",
+      "params_b": null,
+      "format": "MLX 4bit",
+      "license": "MIT",
+      "weight_gib": 4.14,
+      "kv_gib_8k": 0.21,
+      "resident_gib": 4.35,
+      "headroom_gib": 2.95,
+      "budget_gib": 7.3,
+      "gate": "admit",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "role_note": "五格里权重最大的一格，余量 2.95G；参数规模未在名单里确认（params_b=null），只按字节说话。",
+      "evidence_source": "Eric 2026-12-04 oMLX 选型结果，本轮未独立复核",
+      "probe_pending": [
+        "HF 仓 license 与字节复核（4.14G，MIT）",
+        "params_b 待确认（不在名单字段里，禁止猜）",
+        "config 实算 KV@8K（复核 0.21G）",
+        "json 类 5 题：严格 JSON 解析 + schema 合法率"
+      ],
+      "bench": {
+        "status": "pending",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "rapid-mlx/Ling-3.0-tiny-MLX-4bit"
+    }
+  ],
+  "counter_examples": [
+    {
+      "slot": "X1",
+      "role": "反例：超预算",
+      "repo": "mlx-community/Qwen3-14B-4bit",
+      "format": "MLX 4bit",
+      "license": "Apache-2.0",
+      "weight_gib": 8.09,
+      "kv_gib_8k": 0.9,
+      "resident_gib": 8.99,
+      "budget_gib": 7.3,
+      "headroom_gib": -1.69,
+      "gate": "refused_by_budget",
+      "evidence_level": "E2_budget_estimate",
+      "measured": false,
+      "verdict": "超预算 1.69G，按闸门不加载。它不是「推荐」，是本轮不能用大模型换能力的证据。",
+      "detail": "粗拆：权重 8.99 − KV 0.90 = 8.09（8B 级 4bit 的字节量级），KV 0.90 按 14B dense 粗估，两项都不是 HF 实拉读数 → 这条只证明「明显超 7.30」，精确超限数待复核。",
+      "role_tags": [],
+      "bench": {
+        "status": "not_run_by_design",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "mlx-community/Qwen3-14B-4bit"
+    },
+    {
+      "slot": "X2",
+      "role": "反例：证据不足（非超预算）",
+      "repo": "ornith-ai/Ornith-1.5-9B-MLX-4bit",
+      "format": "MLX 4bit",
+      "license": null,
+      "license_note": "HF 仓无 license 字段 → 商用/分发口径不明",
+      "weight_gib": 4.73,
+      "kv_gib_8k": 0.21,
+      "resident_gib": 4.94,
+      "budget_gib": 7.3,
+      "headroom_gib": 2.36,
+      "gate": "admit_but_unlicensed",
+      "evidence_level": "E3_partial",
+      "measured": false,
+      "verdict": "预算上能装（余量 2.36G），但缺 license 字段、仓为个人组织、无独立验证 → 不进推荐名单，不是因为它装不下。",
+      "detail": "权重 4.94 − KV 0.21 = 4.73，两项为粗拆而非 HF 实拉读数；事实依据只有「无 license 字段」。禁止在视频里说它「跑不动」或「超预算」。",
+      "role_tags": [],
+      "bench": {
+        "status": "not_run_by_design",
+        "pass": null,
+        "total": null,
+        "quality_avg": null,
+        "ttft_ms": null,
+        "tok_s": null,
+        "categories": null
+      },
+      "model_id": "ornith-ai/Ornith-1.5-9B-MLX-4bit"
+    }
+  ],
+  "recommendation_order": {
+    "one_only": "M1",
+    "code": "M3",
+    "light_background": "M2",
+    "agent_tools": "M4",
+    "structured": "M5",
+    "basis": "只按预算账 + 分工标签排序；能力排序待 bench 落盘后由 build_scorecard.py 给出，禁止现在写「最好用」"
+  }
+}

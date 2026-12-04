@@ -1,0 +1,20 @@
+{
+  "id": "code_02",
+  "category": "code",
+  "difficulty": "medium",
+  "max_tokens": 1024,
+  "prompt": "修复下面的 bug，只输出修好的完整代码块（保留函数名与签名）。\n\n```python\ndef count_words(s):\n    n = 0\n    for i in range(len(s)):\n        if i == len(s) - 1 or s[i] == ' ':\n            if s[i - 1] != ' ':\n                n += 1\n    return n\n```\n已知 bug：当 s 以空格结尾或为单个字符时，结果差 1。",
+  "checks": {
+    "strip_fences": true,
+    "entry": "count_words",
+    "tests": [
+      "assert count_words('hello world') == 2",
+      "assert count_words('hello world ') == 2",
+      "assert count_words('a') == 1",
+      "assert count_words('  a  b ') == 2",
+      "assert count_words('') == 0"
+    ],
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zh_mail_04",
+  "category": "zh_mail",
+  "difficulty": "medium",
+  "max_tokens": 512,
+  "prompt": "写一封给客户的致歉邮件：我们上周四的交付晚了两天。要求：全文不超过 200 字；不能出现「非常抱歉」「深感歉意」这类空话；必须包含三件事——原因（写明是物流延误）、补救动作（下一个工作日免费补发配件）、后续承诺（交付节点提前一天确认）。",
+  "checks": {
+    "max_cjk_chars": 200,
+    "must_contain": [
+      "物流",
+      "补发",
+      "提前"
+    ],
+    "must_not_contain": [
+      "非常抱歉",
+      "深感歉意"
+    ],
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

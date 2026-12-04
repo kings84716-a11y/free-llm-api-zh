@@ -1,0 +1,22 @@
+{
+  "id": "tool_05",
+  "category": "tool",
+  "difficulty": "hard",
+  "max_tokens": 1024,
+  "tools": "write_file",
+  "prompt": "把内容「周一 10:00 复盘会」写入 notes/meeting.txt。",
+  "checks": {
+    "must_call": "write_file",
+    "arg_equals": {
+      "path": "notes/meeting.txt"
+    },
+    "arg_contains": {
+      "content": [
+        "10:00",
+        "复盘"
+      ]
+    },
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "long_01",
+  "category": "long",
+  "difficulty": "medium",
+  "max_tokens": 1024,
+  "reply_rule": "只输出数字，不要单位，不要解释。",
+  "ask": "统计这份周报里「提级」这个词一共出现多少次（整词计数）。如果说出现 0 次也请直接回答 0。",
+  "doc": "needle.txt",
+  "facts": {
+    "needle_phrase": "风险：内存余量不足，KV 先占满，须提级处理。",
+    "actual_bytes": 8272,
+    "sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answer": "6"
+  },
+  "checks": {
+    "exact": true,
+    "max_answer_bytes": 160,
+    "doc_sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "answer_alt": [
+      "6 次",
+      "6次"
+    ],
+    "doc_bytes": 8272,
+    "min_checks": 1,
+    "doc_in_user_message": true,
+    "doc_source": "bench/tasks/needle.txt"
+  },
+  "prompt": "阅读我下一条消息里的完整资料（共 8272 字节），然后回答问题。统计这份周报里「提级」这个词一共出现多少次（整词计数）。如果说出现 0 次也请直接回答 0。只输出数字，不要单位，不要解释。",
+  "taskset_version": "ep02.2026.12.1"
+}

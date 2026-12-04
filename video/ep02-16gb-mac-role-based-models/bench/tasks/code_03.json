@@ -1,0 +1,18 @@
+{
+  "id": "code_03",
+  "category": "code",
+  "difficulty": "medium",
+  "max_tokens": 1024,
+  "prompt": "用 Python 实现 lru_count(capacity) 返回一个带 get/put 的对象（可以返回 dict，键为 'get' 和 'put' 两个函数，闭包共享状态即可）。要求 get 不存在时返回 -1。只输出一个 ```python 代码块。",
+  "checks": {
+    "strip_fences": true,
+    "entry": "lru_count",
+    "tests": [
+      "c = lru_count(2); c['put'](1,1); c['put'](2,2); assert c['get'](1) == 1",
+      "c = lru_count(2); c['put'](1,1); c['put'](2,2); c['put'](3,3); assert c['get'](1) == -1",
+      "c = lru_count(1); c['put'](1,1); c['put'](2,2); assert c['get'](2) == 2 and c['get'](1) == -1"
+    ],
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

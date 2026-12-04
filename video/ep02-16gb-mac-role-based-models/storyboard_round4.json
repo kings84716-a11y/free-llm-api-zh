@@ -1,0 +1,181 @@
+{
+  "_doc": "EP02 round4 分镜（竖屏 1080x1920，主版约 6:00）。主线：16GB Mac 的真实常驻模型按分工推荐。所有实测字段为 pending：pass/质量/TTFT/tok-s 一律 null，口播留句式模板，bench 落盘后由 build_storyboard_round4.py（待建）填入。",
+  "_supersedes": "（新建）不复用 EP01 round3；EP01 横屏 6:34 是『五模型横评』，本集是『按分工推荐 + oMLX 7.30 口径』",
+  "_lineage": "结构沿用 EP01 round3 的「分工分章」结论，但名单、预算口径、证据等级全部换新（oMLX 7.30 / 五个 MLX 仓 / 两个反例性质不同）",
+  "_rules": [
+    "预算口径全片只用 oMLX heavy 7.30 GiB；6.70 只在「与旧视频对账」一句里出现，且必须写明两套口径不可混用。",
+    "16GB 常驻只是入场券：每个模型镜头必须和它的余量同屏出现。",
+    "pass / 质量分 / TTFT / tok-s 在 bench 未落盘前一律写「待测」，画面显示 pending。",
+    "全片证据等级为 E2（预算账），不得出现「实测」「跑过」「测过」等结果性动词。",
+    "X1（Qwen3-14B-4bit）说「超预算 1.69 G」；X2（Ornith-1.5-9B）必须同时说「余量 +2.36 G，装得下，但缺 license」——禁止把 X2 包装成装不下。",
+    "不得出现「16GB 真机实测」「全部测过」「最好用」等无据表述。"
+  ],
+  "title": "16GB Mac 到底该常驻哪个模型：五个按分工推荐，两个别踩",
+  "orientation": "portrait",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+12%",
+  "taskset_version": "ep02.2026.12.1",
+  "budget": {
+    "id": "oMLX-heavy",
+    "gib": 7.30,
+    "formula": "16 − 系统 4.0 − 杂项 1.2 − 运行时 2.3 − 安全 1.2",
+    "legacy": {"id": "llama.cpp-heavy", "gib": 6.70, "delta_gib": 0.60,
+               "note": "旧视频口径；与 7.30 不可混用"}
+  },
+  "evidence_level": "E2_budget_estimate",
+  "slots": {
+    "M1": {"role": "通用 / 中文", "model_id": "mlx-community/Qwen3.5-4B-MLX-4bit", "license": "Apache-2.0",
+           "weight_gib": 2.83, "kv_gib_8k": 0.25, "resident_gib": 3.08, "headroom_gib": 4.22,
+           "gate": "admit", "evidence_level": "E2_budget_estimate", "measured": false},
+    "M2": {"role": "轻量高速 / 后台摘要", "model_id": "mlx-community/Qwen3.5-2B-MLX-4bit", "license": "Apache-2.0",
+           "weight_gib": 1.60, "kv_gib_8k": 0.09, "resident_gib": 1.70, "headroom_gib": 5.60,
+           "gate": "admit", "evidence_level": "E2_budget_estimate", "measured": false},
+    "M3": {"role": "代码", "model_id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit", "license": "Apache-2.0",
+           "weight_gib": 3.99, "kv_gib_8k": 0.44, "resident_gib": 4.43, "headroom_gib": 2.87,
+           "gate": "admit", "evidence_level": "E2_budget_estimate", "measured": false},
+    "M4": {"role": "Agent / 工具调用", "model_id": "mlx-community/Spark-X2.6-4B-OptiQ-4bit", "license": "Apache-2.0",
+           "weight_gib": 2.83, "kv_gib_8k": 1.12, "resident_gib": 3.96, "headroom_gib": 3.34,
+           "gate": "admit", "evidence_level": "E2_budget_estimate", "measured": false},
+    "M5": {"role": "结构化 / 推理", "model_id": "rapid-mlx/Ling-3.0-tiny-MLX-4bit", "license": "MIT",
+           "weight_gib": 4.14, "kv_gib_8k": 0.21, "resident_gib": 4.35, "headroom_gib": 2.95,
+           "gate": "admit", "evidence_level": "E2_budget_estimate", "measured": false}
+  },
+  "counter_examples": {
+    "X1": {"role": "反例：超预算", "model_id": "mlx-community/Qwen3-14B-4bit", "license": "Apache-2.0",
+           "weight_gib": 8.09, "kv_gib_8k": 0.90, "resident_gib": 8.99, "headroom_gib": -1.69,
+           "gate": "refused_by_budget", "evidence_level": "E2_budget_estimate", "measured": false,
+           "on_screen_verb": "超预算 1.69 G，按闸门不加载"},
+    "X2": {"role": "反例：证据不足", "model_id": "ornith-ai/Ornith-1.5-9B-MLX-4bit", "license": null,
+           "weight_gib": 4.73, "kv_gib_8k": 0.21, "resident_gib": 4.94, "headroom_gib": 2.36,
+           "gate": "admit_but_unlicensed", "evidence_level": "E3_partial", "measured": false,
+           "on_screen_verb": "余量 +2.36 G，装得下；但没有 license 字段 → 不进推荐"}
+  },
+  "categories": [
+    {"code": "zh_mail", "name": "中文邮件/总结", "n": 5},
+    {"code": "code", "name": "代码+修bug", "n": 5},
+    {"code": "json", "name": "JSON/结构化", "n": 5},
+    {"code": "long", "name": "8K 长上下文", "n": 5},
+    {"code": "chat", "name": "多轮指令", "n": 5},
+    {"code": "tool", "name": "工具调用", "n": 5}
+  ],
+  "bench": {
+    "status": "pending",
+    "results_files": [],
+    "scorecard": "evidence/round4/scorecard.json",
+    "scorecard_measured": false,
+    "note": "bench/products/*.jsonl 为空；run_bench.py 只在此 US 主机做 dry-run，真机读数须在 Mac 上以 --mode live 产生"
+  },
+  "scenes": [
+    {
+      "id": "s0_hook", "t_start": 0.0, "t_end": 16.0,
+      "chapter": "钩子", "caption": "16G 的 Mac，别只装一个模型",
+      "narration": "十六 G 的 Mac，最容易犯的错不是选错模型，是想着一个模型干所有活。今天给你五格分工：只装一个装哪个，写代码装哪个，后台摘要、Agent、结构化各自装哪个——另外两个，我劝你别碰。",
+      "visual": "五宫格卡（M1 主格放大）+ 右上角「oMLX · 预算 7.30 G · E2 预算账」角标",
+      "onscreen": ["5 格分工", "预算 7.30 G", "E2 · 无本机实测"],
+      "needs_live": false, "evidence": "models_final.json", "demo": false
+    },
+    {
+      "id": "s1_budget", "t_start": 16.0, "t_end": 46.0,
+      "chapter": "预算账", "caption": "7.30 G 是怎么来的",
+      "narration": "先说账。十六 G 不是全给模型的：系统四点零，杂项一点二，oMLX 运行时二点三，安全余量一点二，减完剩七点三 G。注意，旧视频里用的是 llama 的六点七 G——口径不一样，别拿一套数去对另一套。还有条硬规矩：只算单独常驻，两个一起装会直接破账。",
+      "visual": "瀑布条逐段掉落 16 → 7.30；右下角小字「旧口径 6.70（llama.cpp），差值 0.60，不可混用」",
+      "onscreen": ["16 − 4.0 − 1.2 − 2.3 − 1.2 = 7.30", "旧口径 6.70 ≠ 新口径 7.30", "只算单独常驻"],
+      "needs_live": false, "evidence": "models_final.json › budgets", "demo": false
+    },
+    {
+      "id": "s2_m1", "t_start": 46.0, "t_end": 86.0,
+      "chapter": "主格 M1", "caption": "只装一个，装 M1",
+      "narration": "第一格，通用加中文：Qwen3.5 四 B，四点二二 G 余量，五格里最宽。聊日常、改邮件、润色、中文问答都归它。你只打算装一个的话，就是它。",
+      "visual": "M1 数据条：权重 2.83 / KV 0.25 / 常驻 3.08 / 余量 +4.22；右侧竖条对比其它四格",
+      "onscreen": ["M1 Qwen3.5-4B", "常驻 3.08 G", "余量 +4.22 G", "Apache-2.0"],
+      "needs_live": false, "evidence": "models_final.json › M1", "demo": false
+    },
+    {
+      "id": "s3_m2", "t_start": 86.0, "t_end": 116.0,
+      "chapter": "轻量格 M2", "caption": "余量最大 ≠ 能力最强",
+      "narration": "第二格，二 B，余量五点六 G，五格最大。它干的是后台活：批量摘要、分类、草稿。余量大只是说它占得少，不代表它能顶主力——这点得说清楚。",
+      "visual": "M2 数据条 + 一行「余量 ≠ 能力」红字警示；旁边小卡列后台用途",
+      "onscreen": ["M2 Qwen3.5-2B", "常驻 1.70 G", "余量 +5.60 G", "只做后台活"],
+      "needs_live": false, "evidence": "models_final.json › M2", "demo": false
+    },
+    {
+      "id": "s4_m3", "t_start": 116.0, "t_end": 154.0,
+      "chapter": "代码格 M3", "caption": "写代码：Coder-7B，代价是余量",
+      "narration": "第三格写代码：Qwen2.5 Coder 七 B。三点九九 G 权重，常驻四点四三，余量只剩二点八七 G。它是最能写代码的一格，但代价也摆在这：跑代码的时候，别的软件得收一收。",
+      "visual": "M3 数据条 + 余量条压到黄区；同屏小字「跑代码时关闭 Chrome 以外的大软件」",
+      "onscreen": ["M3 Coder-7B", "常驻 4.43 G", "余量 +2.87 G 🟡", "Apache-2.0"],
+      "needs_live": false, "evidence": "models_final.json › M3", "demo": false
+    },
+    {
+      "id": "s5_m4", "t_start": 154.0, "t_end": 186.0,
+      "chapter": "Agent 格 M4", "caption": "同为 4B，KV 却差四倍",
+      "narration": "第四格管工具调用：Spark，四个 B 的档位。注意看这一条，同样是四 B，它的 KV 是一点一二 G，M1 只有零点二五——差了四倍多。上下文一拉长，它第一个吃紧。",
+      "visual": "M1 与 M4 的 KV 双条对比（0.25 vs 1.12），中间标「×4.5」；下方余量 +3.34",
+      "onscreen": ["M4 Spark-4B", "KV@8K 1.12 G（M1 0.25）", "余量 +3.34 G"],
+      "needs_live": false, "evidence": "models_final.json › M4", "demo": false
+    },
+    {
+      "id": "s6_m5", "t_start": 186.0, "t_end": 216.0,
+      "chapter": "结构化格 M5", "caption": "权重最大的那一格",
+      "narration": "第五格管结构化输出和推理：Ling 三点零 tiny，四点一四 G 权重，是五格里最大的，余量剩下二点九五 G。JSON、填表、按格式吐数据，归它。",
+      "visual": "M5 数据条（权重条最长）+ MIT 角标",
+      "onscreen": ["M5 Ling-3.0-tiny", "权重 4.14 G", "余量 +2.95 G", "MIT"],
+      "needs_live": false, "evidence": "models_final.json › M5", "demo": false
+    },
+    {
+      "id": "s7_x1", "t_start": 216.0, "t_end": 246.0,
+      "chapter": "反例 1", "caption": "14B：不是跑不动，是账不够",
+      "narration": "现在说两个别碰的。第一个，十四 B：常驻算下来约八点九九 G，离七点三零的账差一点六九 G。按闸门直接不加载。注意我的说法——是账不够，不是它坏了。",
+      "visual": "X1 撞红：余量条越过 7.30 红线到 −1.69；右上角「E2 粗拆，待复核」",
+      "onscreen": ["X1 Qwen3-14B-4bit", "常驻 ≈8.99 G", "超 7.30 共 1.69 G ⛔"],
+      "needs_live": false, "evidence": "models_final.json › X1", "demo": false
+    },
+    {
+      "id": "s8_x2", "t_start": 246.0, "t_end": 278.0,
+      "chapter": "反例 2", "caption": "第二个反例，性质完全不同",
+      "narration": "第二个反例不一样：Ornith 一点五 九 B，余量还有二点三六 G，装得下。我把它划掉，是因为仓里没有 license 字段，又是个人组织，没有任何独立的验证。装得下，但不敢让你用。",
+      "visual": "X2 绿条（余量 +2.36）+ 红色「license: 无」标签并列，形成反差",
+      "onscreen": ["X2 Ornith-1.5-9B", "余量 +2.36 G ✅", "无 license 字段 ❌ 不进推荐"],
+      "needs_live": false, "evidence": "models_final.json › X2", "demo": false
+    },
+    {
+      "id": "s9_bench", "t_start": 278.0, "t_end": 322.0,
+      "chapter": "同卷对比", "caption": "这五格谁强，我还没测",
+      "narration": "那这几格谁更强？这集我给不了分数——三十道题的任务集已经写好了，六个方向各五道：中文邮件、代码加修 bug、JSON、八 K 长文本、多轮、工具调用。但真机还没跑，所以这里的每一格都是待测。我不拿估算冒充实测。",
+      "visual": "30 题任务卡矩阵（6 列 × 5 行），每格盖「pending」印章；下方一行「评分卡：0/5 格已跑」",
+      "onscreen": ["30 题 · 6 方向", "pass 待测", "质量 待测", "tok/s 待测"],
+      "needs_live": false, "evidence": "bench/tasks/*.json + evidence/round4/scorecard.json", "demo": false
+    },
+    {
+      "id": "s10_one_only", "t_start": 322.0, "t_end": 345.0,
+      "chapter": "收敛", "caption": "只装一个：M1",
+      "narration": "所以怎么装？只装一个就 M1；写代码加 M3；后台挂 M2；要接工具再上 M4；要严格格式就 M5。一次只常驻一个，换来换去，别指望共驻。",
+      "visual": "决策卡：一列五个场景 → 一个模型名；底部「一次只装一个」",
+      "onscreen": ["只装一个 → M1", "代码 → M3", "后台 → M2", "工具 → M4", "格式 → M5"],
+      "needs_live": false, "evidence": "models_final.json › recommendation_order", "demo": false
+    },
+    {
+      "id": "s11_cta", "t_start": 345.0, "t_end": 360.0,
+      "chapter": "CTA", "caption": "报机型 + 用途，我按分工筛",
+      "narration": "评论区报一句：你的 Mac 多大内存，每天主要拿它干什么。我按你的分工筛。这集所有结论都是按七点三零 G 的预算算出来的，没有一台真机跑过分数。",
+      "visual": "结尾卡 + 底部证据声明条",
+      "onscreen": ["机型 + 内存 + 用途", "E2 预算账 · 0 条真机实测"],
+      "needs_live": false, "evidence": "models_final.json › evidence_levels", "demo": false
+    }
+  ],
+  "total_sec_design": 360.0,
+  "_pending": [
+    "s9 的 pass/质量/tok-s 需 bench live 结果落盘后由 build_scorecard.py 填入，本文件只留 pending",
+    "X1/X2 的权重与 KV 为粗拆（resident − kv），待 HF 实拉复核后更新小数",
+    "M5 的 params_b 未确认，全片只说字节不说几 B",
+    "配音后时长按 measure_narration 实测替换 total_sec_design（当前 6:00 为设计值）"
+  ],
+  "shorts": [
+    {"id": "V1", "title": "只装一个：16G Mac 选哪个", "sec": 45, "source_scenes": ["s0_hook", "s2_m1", "s10_one_only"]},
+    {"id": "V2", "title": "同为 4B，KV 差四倍", "sec": 40, "source_scenes": ["s5_m4"]},
+    {"id": "V3", "title": "两个别碰的模型，性质不一样", "sec": 50, "source_scenes": ["s7_x1", "s8_x2"]}
+  ]
+}

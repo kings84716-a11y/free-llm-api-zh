@@ -1,0 +1,47 @@
+{
+  "id": "json_05",
+  "category": "json",
+  "difficulty": "hard",
+  "max_tokens": 800,
+  "prompt": "输出一个符合下面 schema 的 JSON 对象（内容自拟，但要合理）：{\"type\":\"object\",\"required\":[\"model\",\"ctx\",\"quant\",\"pass\"],\"properties\":{\"model\":{\"type\":\"string\"},\"ctx\":{\"type\":\"integer\",\"minimum\":4096},\"quant\":{\"type\":\"string\",\"enum\":[\"4bit\",\"8bit\"]},\"pass\":{\"type\":\"boolean\"}}}。只输出 JSON，不要围栏，键的顺序按 schema 来。",
+  "checks": {
+    "schema": {
+      "type": "object",
+      "required": [
+        "model",
+        "ctx",
+        "quant",
+        "pass"
+      ],
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ctx": {
+          "type": "integer",
+          "minimum": 4096
+        },
+        "quant": {
+          "type": "string",
+          "enum": [
+            "4bit",
+            "8bit"
+          ]
+        },
+        "pass": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "key_order": [
+      "model",
+      "ctx",
+      "quant",
+      "pass"
+    ],
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

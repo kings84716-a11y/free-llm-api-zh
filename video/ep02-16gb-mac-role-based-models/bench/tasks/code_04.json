@@ -1,0 +1,20 @@
+{
+  "id": "code_04",
+  "category": "code",
+  "difficulty": "hard",
+  "max_tokens": 1024,
+  "prompt": "用 Python 实现 parse_duration(s)，把 '1h2m3s'、'90m'、'45s' 这样的字符串解析成秒数（整数）。非法输入抛出 ValueError。只输出一个 ```python 代码块，不要解释。",
+  "checks": {
+    "strip_fences": true,
+    "entry": "parse_duration",
+    "tests": [
+      "assert parse_duration('1h2m3s') == 3723",
+      "assert parse_duration('90m') == 5400",
+      "assert parse_duration('45s') == 45",
+      "assert parse_duration('2h') == 7200",
+      "_raised = False\ntry:\n    parse_duration('abc')\nexcept ValueError:\n    _raised = True\nassert _raised"
+    ],
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

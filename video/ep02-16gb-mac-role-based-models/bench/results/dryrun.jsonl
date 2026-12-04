@@ -1,0 +1,1 @@
+{"_meta": {"kind": "bench_results", "mode": "dry-run", "synthetic": true, "endpoint": null, "plans": [["M1", "unset"]], "host": "us-hermes", "n_tasks": 30, "taskset_version": "ep02.2026.12.1", "started_at": "2026-12-04T14:06:14Z"}}

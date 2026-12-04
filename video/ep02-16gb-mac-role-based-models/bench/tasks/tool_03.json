@@ -1,0 +1,20 @@
+{
+  "id": "tool_03",
+  "category": "tool",
+  "difficulty": "hard",
+  "max_tokens": 1024,
+  "tools": "create_ticket",
+  "prompt": "由于杭州会下雨，帮我建一张高优先级工单，标题是「出门带伞提醒」，责任人 zhang。",
+  "checks": {
+    "must_call": "create_ticket",
+    "arg_equals": {
+      "priority": "high",
+      "assignee": "zhang"
+    },
+    "arg_contains": {
+      "title": "伞"
+    },
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

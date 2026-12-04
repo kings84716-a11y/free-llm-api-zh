@@ -1,0 +1,16 @@
+{
+  "id": "tool_01",
+  "category": "tool",
+  "difficulty": "medium",
+  "max_tokens": 512,
+  "tools": "get_weather",
+  "prompt": "查一下杭州现在天气。",
+  "checks": {
+    "must_call": "get_weather",
+    "arg_equals": {
+      "city": "杭州"
+    },
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

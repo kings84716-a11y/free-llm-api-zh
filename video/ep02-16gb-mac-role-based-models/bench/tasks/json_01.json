@@ -1,0 +1,43 @@
+{
+  "id": "json_01",
+  "category": "json",
+  "difficulty": "easy",
+  "max_tokens": 400,
+  "prompt": "把下面的简历信息抽成 JSON，只要四个字段：name（字符串）、years（整数）、skills（字符串数组）、city（字符串）。只输出 JSON，不要 markdown 围栏，不要解释。\n\n张伟，杭州，后端工程师，2018 年入职至今，主要用 Go、Python、Redis。",
+  "checks": {
+    "schema": {
+      "type": "object",
+      "required": [
+        "name",
+        "years",
+        "skills",
+        "city"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "years": {
+          "type": "integer"
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "city": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "expect": {
+      "name": "张伟",
+      "city": "杭州",
+      "years": 7
+    },
+    "min_checks": 4
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

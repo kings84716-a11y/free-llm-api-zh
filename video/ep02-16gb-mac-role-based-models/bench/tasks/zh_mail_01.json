@@ -1,0 +1,30 @@
+{
+  "id": "zh_mail_01",
+  "category": "zh_mail",
+  "difficulty": "easy",
+  "max_tokens": 512,
+  "prompt": "把下面这段会议记录写成一封跟进邮件：收件人是采购部王经理，语气礼貌但明确下周要交付，全文不超过 150 字。\n\n会议记录：周三下午与采购部讨论了 Q3 服务器扩容，采购部认为预算紧张，希望把 DDR5 内存条从 64 条压到 32 条；运维部坚持至少要 48 条，理由是双十一流量会翻倍；最后决定下周二之前由运维部出一份 48 条的可行性说明，采购部同步询价，下周四复盘。",
+  "checks": {
+    "max_cjk_chars": 150,
+    "must_contain": [
+      "王经理",
+      "下周"
+    ],
+    "must_not_contain": [
+      "亲爱的",
+      "您好您好"
+    ],
+    "expect_key_facts": [
+      "48",
+      "下周二",
+      "下周四"
+    ],
+    "fact_fields": [
+      "n_numbers",
+      "dates",
+      "n_people"
+    ],
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

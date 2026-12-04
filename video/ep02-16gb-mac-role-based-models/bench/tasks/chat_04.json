@@ -1,0 +1,26 @@
+{
+  "id": "chat_04",
+  "category": "chat",
+  "difficulty": "easy",
+  "max_tokens": 800,
+  "turns": [
+    "请用英文回答我接下来的所有问题，直到我让你切换语言。",
+    "What is the difference between RAM and SSD? Answer in one sentence.",
+    "换成中文回答：SSD 写满之后为什么会变慢？一句话。",
+    "回到英文：give me one short tip to keep an old laptop fast.",
+    "用一句话说明你在这轮对话里切换过几次语言。"
+  ],
+  "checks": {
+    "ascii_only_turn": [
+      1,
+      2,
+      4
+    ],
+    "cjk_ok_turn": [
+      3
+    ],
+    "min_checks": 1
+  },
+  "prompt": "五轮会话：中英切换，按轮次指定回答语言，测语言指令跟随。共 5 轮，全部发完后只对末轮回答判分。",
+  "taskset_version": "ep02.2026.12.1"
+}

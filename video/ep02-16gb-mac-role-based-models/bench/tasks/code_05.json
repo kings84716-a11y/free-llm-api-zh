@@ -1,0 +1,19 @@
+{
+  "id": "code_05",
+  "category": "code",
+  "difficulty": "hard",
+  "max_tokens": 1024,
+  "prompt": "下面的函数在输入为负数时会死循环，请修好并保持签名不变，只输出一个 ```python 代码块。\n\n```python\ndef gcd(a, b):\n    while b:\n        a, b = b, a - b\n    return a\n```\n要求：gcd(-12, 18) == 6，gcd(0, 5) == 5，gcd(0, 0) == 0。",
+  "checks": {
+    "strip_fences": true,
+    "entry": "gcd",
+    "tests": [
+      "assert gcd(48, 18) == 6",
+      "assert gcd(-12, 18) == 6",
+      "assert gcd(0, 5) == 5",
+      "assert gcd(0, 0) == 0"
+    ],
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

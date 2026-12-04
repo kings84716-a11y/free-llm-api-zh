@@ -1,0 +1,38 @@
+{
+  "id": "long_02",
+  "category": "long",
+  "difficulty": "medium",
+  "max_tokens": 1024,
+  "reply_rule": "只回答一个数字。",
+  "ask": "这份周报里一共出现了多少个不同的风险项（风险项以「风险：」开头）？",
+  "doc": "needle.txt",
+  "facts": {
+    "needle_phrase": "风险：内存余量不足，KV 先占满，须提级处理。",
+    "actual_bytes": 8272,
+    "sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "answer": "2"
+  },
+  "checks": {
+    "exact": true,
+    "max_answer_bytes": 160,
+    "doc_sha256": "78fec490028c9e4a2f55b96f5537543b1d5bf85043fb23acf94faf2fc2b38d02",
+    "answer_alt": [],
+    "doc_bytes": 8272,
+    "min_checks": 1,
+    "doc_in_user_message": true,
+    "doc_source": "bench/tasks/needle.txt"
+  },
+  "prompt": "阅读我下一条消息里的完整资料（共 8272 字节），然后回答问题。这份周报里一共出现了多少个不同的风险项（风险项以「风险：」开头）？只回答一个数字。",
+  "taskset_version": "ep02.2026.12.1"
+}

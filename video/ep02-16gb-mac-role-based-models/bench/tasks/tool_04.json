@@ -1,0 +1,13 @@
+{
+  "id": "tool_04",
+  "category": "tool",
+  "difficulty": "medium",
+  "max_tokens": 512,
+  "tools": "get_weather",
+  "prompt": "帮我算一下 17 乘以 23 等于多少。",
+  "checks": {
+    "must_not_call": true,
+    "min_checks": 1
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

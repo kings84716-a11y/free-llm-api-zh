@@ -1,0 +1,35 @@
+{
+  "id": "json_02",
+  "category": "json",
+  "difficulty": "easy",
+  "max_tokens": 400,
+  "prompt": "把下面这句话里的三个数抽成 JSON：{\"cpu\": 数字, \"mem_gib\": 数字, \"disk_gib\": 数字}。只输出 JSON。\n\n这台机器 CPU 占用 37%，内存用了 12.5 GiB，磁盘还剩 240 GiB。",
+  "checks": {
+    "schema": {
+      "type": "object",
+      "required": [
+        "cpu",
+        "mem_gib",
+        "disk_gib"
+      ],
+      "properties": {
+        "cpu": {
+          "type": "number"
+        },
+        "mem_gib": {
+          "type": "number"
+        },
+        "disk_gib": {
+          "type": "number"
+        }
+      }
+    },
+    "expect": {
+      "cpu": 37,
+      "mem_gib": 12.5,
+      "disk_gib": 240
+    },
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

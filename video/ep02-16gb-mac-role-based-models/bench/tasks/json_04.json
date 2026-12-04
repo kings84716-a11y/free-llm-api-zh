@@ -1,0 +1,55 @@
+{
+  "id": "json_04",
+  "category": "json",
+  "difficulty": "medium",
+  "max_tokens": 800,
+  "prompt": "把下面的日志摘要成 JSON 数组，每个元素是一个事件：{level, code, count}。必须以 [ 开头、以 ] 结尾，只输出 JSON。\n\nERROR 503 出现 4 次；WARN 429 出现 12 次；ERROR 500 出现 1 次；INFO 200 出现 340 次。只要 ERROR 和 WARN 两类。",
+  "checks": {
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "level",
+          "code",
+          "count"
+        ],
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": [
+              "ERROR",
+              "WARN"
+            ]
+          },
+          "code": {
+            "type": "integer"
+          },
+          "count": {
+            "type": "integer"
+          }
+        }
+      },
+      "minItems": 2
+    },
+    "expect_set": [
+      {
+        "level": "ERROR",
+        "code": 503,
+        "count": 4
+      },
+      {
+        "level": "WARN",
+        "code": 429,
+        "count": 12
+      },
+      {
+        "level": "ERROR",
+        "code": 500,
+        "count": 1
+      }
+    ],
+    "min_checks": 3
+  },
+  "taskset_version": "ep02.2026.12.1"
+}

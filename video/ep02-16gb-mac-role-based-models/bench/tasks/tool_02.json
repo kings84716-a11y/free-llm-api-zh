@@ -1,0 +1,17 @@
+{
+  "id": "tool_02",
+  "category": "tool",
+  "difficulty": "medium",
+  "max_tokens": 512,
+  "tools": "search_docs",
+  "prompt": "在文档里找一下关于「退款政策」的内容，最多返回 3 条。",
+  "checks": {
+    "must_call": "search_docs",
+    "arg_equals": {
+      "query": "退款政策",
+      "limit": 3
+    },
+    "min_checks": 2
+  },
+  "taskset_version": "ep02.2026.12.1"
+}
