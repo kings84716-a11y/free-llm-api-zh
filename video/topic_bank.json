@@ -1,15 +1,706 @@
 {
- "built_at": "2026-12-04T09:00:34.920916",
- "count": 129,
+ "built_at": "2026-12-05T09:01:09.309933",
+ "count": 37,
+ "stats": {
+  "hf_total": 116,
+  "hf_buckets": {
+   "avoid": 97,
+   "unverified": 13,
+   "tool_secondary": 25,
+   "can_try": 5,
+   "recommend": 1,
+   "hf_secondary": 25,
+   "hf_secondary_kept": 12
+  },
+  "hf_selected": 18,
+  "hf_fallback": 0
+ },
+ "budget_basis": {
+  "ram_tier": 16,
+  "backend": "llama.cpp",
+  "daily_preset": "heavy",
+  "ctx": 8192,
+  "total_gib": 16.0,
+  "deductions": {
+   "os_gib": 4.0,
+   "daily_apps_gib": 1.5,
+   "session_gib": 1.2,
+   "runtime_gib": 1.4,
+   "safety_gib": 1.2
+  },
+  "avail_gib": 6.7,
+  "metal_wired_gib": 12.0,
+  "baseline_source": "design_baseline",
+  "baseline_measured": false,
+  "formula": "16 − 系统 4.0 − 日常App 1.5 − 杂项 1.2 − 运行时 1.4 − 安全 1.2 = 6.70 GiB（权重+KV+状态上限）",
+  "not_bare": "不是 hwfit 裸机 8.20GiB 口径（那是 --daily none：不跑 Chrome/微信）",
+  "thresholds": {
+   "recommend_margin": 3.0,
+   "recommend_wired": 2.0,
+   "can_try_margin": 0.8,
+   "can_try_wired": 1.0,
+   "comfort_ctx": 8192
+  }
+ },
  "topics": [
   {
    "source": "HuggingFace",
+   "name": "mradermacher/Qwen3.5-4B-Hindsight-Unified-v1-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "实测选手",
+   "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 54,
+   "bucket": "recommend",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 2.558,
+    "ctx_comfort": 65536,
+    "peak_gib": 2.834,
+    "avail_gib": 6.7,
+    "margin_gib": 3.87,
+    "wired_headroom_gib": 9.17,
+    "state_gib": 0.026,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 1.8GiB；KV 32.0KiB/tok→@8192 0.25GiB；SSM 状态 0.03GiB(float32)",
+    "pipeline_class": "chat",
+    "reasons": [
+     "Q4_K_M 2.56GiB + KV 0.25G@8K + 状态/附加 0.03G = 2.83GiB → 常驻余量 3.87GiB / wired 余 9.17GiB；预算候选，未实测"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "Q4_K_M 2.56GiB + KV 0.25G@8K + 状态/附加 0.03G = 2.83GiB → 常驻余量 3.87GiB / wired 余 9.17GiB；预算候选，未实测",
+   "next_check": [
+    "decode tok/s ≥20？（512 tok × 3 次取中位）",
+    "4K prompt prefill <60s？",
+    "8K 跑满 + Q4_K_M 档，peak RSS 对照 2.83GiB",
+    "挂机 8h（Chrome 10 tab + 终端）swap 增量 Δ <0.3GiB、memory_pressure 绿"
+   ],
+   "updated": "2026-12-05T08:19",
+   "url": "https://huggingface.co/mradermacher/Qwen3.5-4B-Hindsight-Unified-v1-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q3_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 81,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q3_K_M",
+    "ctx_comfort_text": "16K 上下文",
+    "weight_gib": 3.665,
+    "ctx_comfort": 16384,
+    "peak_gib": 4.665,
+    "avail_gib": 6.7,
+    "margin_gib": 2.04,
+    "wired_headroom_gib": 7.33,
+    "state_gib": 0.0,
+    "verdict": "ok_slow",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 2.9GiB；KV 128.0KiB/tok→@8192 1.00GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "Q3_K_M 档常驻余量只剩 2.04GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "Q3_K_M 档常驻余量只剩 2.04GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+   "next_check": [],
+   "updated": "2026-12-03T17:29",
+   "url": "https://huggingface.co/bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_S",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 0.981,
+    "ctx_comfort": 65536,
+    "peak_gib": 1.153,
+    "avail_gib": 6.7,
+    "margin_gib": 5.55,
+    "wired_headroom_gib": 10.85,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 0.6GiB；KV 22.0KiB/tok→@8192 0.17GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 0.98GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 0.98GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-03T17:02",
+   "url": "https://huggingface.co/bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q3_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q3_K_M",
+    "ctx_comfort_text": "16K 上下文",
+    "weight_gib": 1.853,
+    "ctx_comfort": 16384,
+    "peak_gib": 2.978,
+    "avail_gib": 6.7,
+    "margin_gib": 3.72,
+    "wired_headroom_gib": 9.02,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 1.4GiB；KV 144.0KiB/tok→@8192 1.12GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 1.85GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 1.85GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-03T17:15",
+   "url": "https://huggingface.co/bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/Croissant-1.3B-Math-iter1-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "16K 上下文",
+    "weight_gib": 0.812,
+    "ctx_comfort": 16384,
+    "peak_gib": 2.312,
+    "avail_gib": 6.7,
+    "margin_gib": 4.39,
+    "wired_headroom_gib": 9.69,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 0.5GiB；KV 192.0KiB/tok→@8192 1.50GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 0.81GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 0.81GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-05T07:08",
+   "url": "https://huggingface.co/mradermacher/Croissant-1.3B-Math-iter1-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/Llama-3.2-3B-HTML-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "32K 上下文",
+    "weight_gib": 1.881,
+    "ctx_comfort": 32768,
+    "peak_gib": 2.756,
+    "avail_gib": 6.7,
+    "margin_gib": 3.94,
+    "wired_headroom_gib": 9.24,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 1.3GiB；KV 112.0KiB/tok→@8192 0.88GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 1.88GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 1.88GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-05T07:33",
+   "url": "https://huggingface.co/mradermacher/Llama-3.2-3B-HTML-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "Lightricks/LTX-2.5",
+   "track": "AI视频/生成",
+   "angle": "本地生成视频",
+   "hook": "本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪",
+   "tier": "secondary",
+   "tool_position": "tool:video",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:video",
+    "reasons": [
+     "pipeline=image-to-video → 工具位（视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 14217,
+   "downloads": 3150884,
+   "updated": "",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "facebook/sam3",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=mask-generation → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 7808,
+   "downloads": 1574098,
+   "updated": "",
+   "url": "https://huggingface.co/facebook/sam3"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "MiniMaxAI/MiniMax-H3",
+   "track": "AI视频/生成",
+   "angle": "本地生成视频",
+   "hook": "本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪",
+   "tier": "secondary",
+   "tool_position": "tool:video",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:video",
+    "reasons": [
+     "pipeline=image-text-to-video → 工具位（视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 6856,
+   "downloads": 5536718,
+   "updated": "",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "pyannote/speaker-diarization-community-1",
+   "track": "AI语音/音频",
+   "angle": "本地语音",
+   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "tier": "secondary",
+   "tool_position": "tool:audio",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:audio",
+    "reasons": [
+     "pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 5168,
+   "downloads": 4890431,
+   "updated": "",
+   "url": "https://huggingface.co/pyannote/speaker-diarization-community-1"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "black-forest-labs/flux-3-image-klein-comfy",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=image-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 4101,
+   "downloads": 852381,
+   "updated": "",
+   "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "higurashi-ai/Haru-4B",
+   "track": "AI语音/音频",
+   "angle": "本地语音",
+   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "tier": "secondary",
+   "tool_position": "tool:audio",
+   "bucket": "avoid",
+   "score": 42,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:audio",
+    "reasons": [
+     "pipeline=audio-to-audio → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 1258,
+   "downloads": 15446,
+   "updated": "",
+   "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+  },
+  {
+   "source": "HuggingFace",
    "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 6,
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 40,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=text-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 1030,
+   "downloads": 869712,
    "updated": "",
    "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "llamaindex/OCRia-nano-1",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 35,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=image-to-text → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 506,
+   "downloads": 26021,
+   "updated": "",
+   "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 27,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=image-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 728,
+   "downloads": 8980,
+   "updated": "",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 25,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=text-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 537,
+   "downloads": 4168,
+   "updated": "",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "sand-ai/MAGI-2-preview",
+   "track": "AI视频/生成",
+   "angle": "本地生成视频",
+   "hook": "本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪",
+   "tier": "secondary",
+   "tool_position": "tool:video",
+   "bucket": "avoid",
+   "score": 25,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:video",
+    "reasons": [
+     "pipeline=image-text-to-video → 工具位（视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 527,
+   "downloads": 0,
+   "updated": "",
+   "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mistralai/Mistral-Multimodal-Embed-1B",
+   "track": "AI检索/嵌入",
+   "angle": "本地检索",
+   "hook": "本地嵌入/检索模型：常驻一个召回服务值不值",
+   "tier": "secondary",
+   "tool_position": "tool:embed",
+   "bucket": "avoid",
+   "score": 25,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:embed",
+    "reasons": [
+     "pipeline=feature-extraction → 工具位（嵌入/检索），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐；嵌入模型不产对话，要常驻也得单独算 id 常驻服务"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 509,
+   "downloads": 6338,
+   "updated": "",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
   },
   {
    "source": "GitHub",
@@ -17,37 +708,43 @@
    "track": "无审查模型",
    "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 5,
-   "stars": 1162,
+   "stars": 1237,
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "updated": "2026-12-01",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
   },
   {
-   "source": "HuggingFace",
-   "name": "mradermacher/Flint-v1.1-abliterated-i1-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 4,
-   "updated": "2026-12-04T08:00",
-   "url": "https://huggingface.co/mradermacher/Flint-v1.1-abliterated-i1-GGUF"
+   "source": "GitHub",
+   "name": "seeARMS/keystone",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 5,
+   "stars": 829,
+   "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+   "updated": "2026-12-01",
+   "url": "https://github.com/seeARMS/keystone"
   },
   {
-   "source": "HuggingFace",
-   "name": "mradermacher/Gemma-4-E2B-Uncensored-i1-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 4,
-   "updated": "2026-12-04T07:26",
-   "url": "https://huggingface.co/mradermacher/Gemma-4-E2B-Uncensored-i1-GGUF"
+   "source": "GitHub",
+   "name": "zellige-ai/basinkv",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 5,
+   "stars": 199,
+   "desc": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+   "updated": "2026-12-01",
+   "url": "https://github.com/zellige-ai/basinkv"
   },
   {
-   "source": "HuggingFace",
-   "name": "mradermacher/gemma-4-12B-it-heretic-NSFW-ja-chat-i1-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 4,
-   "updated": "2026-12-04T07:17",
-   "url": "https://huggingface.co/mradermacher/gemma-4-12B-it-heretic-NSFW-ja-chat-i1-GGUF"
+   "source": "GitHub",
+   "name": "PrivateInverter/ComfyUI",
+   "track": "AI视频/数字人",
+   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
+   "score": 5,
+   "stars": 212,
+   "desc": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+   "updated": "2026-12-02",
+   "url": "https://github.com/PrivateInverter/ComfyUI"
   },
   {
    "source": "GitHub",
@@ -55,1135 +752,164 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 4,
-   "stars": 624,
+   "stars": 664,
    "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
    "updated": "2026-11-29",
    "url": "https://github.com/mocasus/unprompted"
   },
   {
-   "source": "HuggingFace",
-   "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
+   "source": "GitHub",
+   "name": "sfumato-ai/tela",
+   "track": "AI图像/老照片修复",
+   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
    "score": 4,
-   "updated": "",
-   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+   "stars": 477,
+   "desc": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+   "updated": "2026-11-29",
+   "url": "https://github.com/sfumato-ai/tela"
   },
   {
-   "source": "HuggingFace",
-   "name": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
+   "source": "GitHub",
+   "name": "sarvarbekabdupattoyev/dictator-win",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 4,
-   "updated": "",
-   "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 4,
-   "updated": "",
-   "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/CodeImageGen_Pictor-27B-GGUF",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 3,
-   "updated": "2026-12-03T11:59",
-   "url": "https://huggingface.co/bartowski/CodeImageGen_Pictor-27B-GGUF"
+   "stars": 754,
+   "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+   "updated": "2026-12-03",
+   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
   },
   {
    "source": "GitHub",
-   "name": "RParagon/Launcher-do-rafa",
+   "name": "xuliang2024/wechat-notify-agent",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 3,
+   "stars": 483,
+   "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+   "updated": "2026-11-30",
+   "url": "https://github.com/xuliang2024/wechat-notify-agent"
+  },
+  {
+   "source": "GitHub",
+   "name": "Donglai-Wang/scholar-board",
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
    "score": 3,
-   "stars": 465,
-   "desc": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/RParagon/Launcher-do-rafa"
+   "stars": 316,
+   "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+   "updated": "2026-11-30",
+   "url": "https://github.com/Donglai-Wang/scholar-board"
   },
   {
    "source": "GitHub",
-   "name": "tobennapavlov73/character-animator-2026",
+   "name": "Steller-Chen/VideoRSI-code",
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 3,
-   "stars": 333,
-   "desc": "Character Animator 2026 for Windows 10/11. Animates 2D characters in real time using your webcam and microphone to capture facial expressions, lip sync and gestures, then exports scenes for livestream",
-   "updated": "2026-11-28",
-   "url": "https://github.com/tobennapavlov73/character-animator-2026"
+   "stars": 307,
+   "desc": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "updated": "2026-11-30",
+   "url": "https://github.com/Steller-Chen/VideoRSI-code"
   },
   {
    "source": "GitHub",
-   "name": "webstudiocode9/pika-art-pro",
-   "track": "AI视频/数字人",
-   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
+   "name": "BarrierPupa58/Upscayl",
+   "track": "AI图像/老照片修复",
+   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
    "score": 3,
-   "stars": 332,
-   "desc": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/webstudiocode9/pika-art-pro"
+   "stars": 212,
+   "desc": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+   "updated": "2026-12-02",
+   "url": "https://github.com/BarrierPupa58/Upscayl"
   },
   {
    "source": "GitHub",
-   "name": "YashRamirez/fakeyou-pro",
-   "track": "AI视频/数字人",
-   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
+   "name": "rinbayconra1977/mit-institute-free-ai-api",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
    "score": 3,
-   "stars": 330,
-   "desc": "Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voic",
-   "updated": "2026-11-28",
-   "url": "https://github.com/YashRamirez/fakeyou-pro"
+   "stars": 514,
+   "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+   "updated": "2026-12-04",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
   },
   {
    "source": "GitHub",
-   "name": "Saxenamadhav72/asana-desktop-advanced",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
+   "name": "Boltdiaqueduct/VoiceStudio-Local",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
    "score": 3,
-   "stars": 330,
-   "desc": "Asana Desktop Advanced for Windows 10/11. Organizes team projects, assigns tasks and tracks deadlines across boards and timelines, giving you a dedicated desktop workspace for planning work and monito",
-   "updated": "2026-11-28",
-   "url": "https://github.com/Saxenamadhav72/asana-desktop-advanced"
+   "stars": 207,
+   "desc": "Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with bund",
+   "updated": "2026-12-04",
+   "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local"
   },
   {
    "source": "GitHub",
-   "name": "Rituwijaya/topaz-video-ai-5",
-   "track": "AI视频/数字人",
-   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
-   "score": 3,
-   "stars": 330,
-   "desc": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/Rituwijaya/topaz-video-ai-5"
-  },
-  {
-   "source": "GitHub",
-   "name": "riverstudio29/freepik-ai-pro-2026",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 3,
-   "stars": 330,
-   "desc": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/riverstudio29/freepik-ai-pro-2026"
-  },
-  {
-   "source": "GitHub",
-   "name": "Tusharh619/advanced-ip-scanner-2",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 3,
-   "stars": 329,
-   "desc": "Advanced IP Scanner 2 for Windows 10/11. Scans local networks to find all connected computers, printers and routers, then shows shared folders and lets you remote control any device directly.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/Tusharh619/advanced-ip-scanner-2"
-  },
-  {
-   "source": "GitHub",
-   "name": "Querycommitbyte/lucidpress-pro",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 3,
-   "stars": 329,
-   "desc": "Lucidpress Pro for Windows 10/11. Designs brochures, flyers, and social posts with drag-and-drop templates and shared brand kits, then exports print-ready PDFs or publishes directly to the web.",
-   "updated": "2026-11-28",
-   "url": "https://github.com/Querycommitbyte/lucidpress-pro"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/MiniMax-H3-Image-GGUF",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 3,
-   "updated": "2026-11-19T06:40",
-   "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "OpenUncensored/Ergo-Uncensored",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 3,
-   "updated": "",
-   "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Ming-Image-0.2-Design-Layer-4bit",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "2026-12-03T18:47",
-   "url": "https://huggingface.co/mlx-community/Ming-Image-0.2-Design-Layer-4bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Ming-Image-0.2-Design-Layer-8bit",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "2026-12-03T18:47",
-   "url": "https://huggingface.co/mlx-community/Ming-Image-0.2-Design-Layer-8bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Ming-Image-0.2-Design-Layer-bf16",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "2026-12-03T18:47",
-   "url": "https://huggingface.co/mlx-community/Ming-Image-0.2-Design-Layer-bf16"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/MiniMax-H3-Image-FP8",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "2026-11-19T06:41",
-   "url": "https://huggingface.co/unsloth/MiniMax-H3-Image-FP8"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "inclusionAI/Ming-Image-0.2-Design",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "inclusionAI/Ming-Image-0.2-Design-Layer",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "black-forest-labs/flux-3-image-klein-comfy",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Ekam/Libra-TTS",
+   "name": "QwenAudio/Qwen-Audio-Jev",
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 2,
-   "updated": "",
-   "url": "https://huggingface.co/Ekam/Libra-TTS"
+   "stars": 245,
+   "desc": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditione",
+   "updated": "2026-11-29",
+   "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
   },
   {
-   "source": "HuggingFace",
-   "name": "mradermacher/WikiMind-4-5B-E2B-Coder-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T08:00",
-   "url": "https://huggingface.co/mradermacher/WikiMind-4-5B-E2B-Coder-GGUF"
+   "source": "GitHub",
+   "name": "yzddmr6/onepluspad-2pro-macos",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 207,
+   "desc": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
+   "updated": "2026-11-29",
+   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos"
   },
   {
-   "source": "HuggingFace",
-   "name": "mradermacher/Cydonian-Gutenberg-22B-bf16-i1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:55",
-   "url": "https://huggingface.co/mradermacher/Cydonian-Gutenberg-22B-bf16-i1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/flint-v1.1-i1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:53",
-   "url": "https://huggingface.co/mradermacher/flint-v1.1-i1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Second-1.1-4B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:50",
-   "url": "https://huggingface.co/mradermacher/Second-1.1-4B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/SleepVLM-3B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:46",
-   "url": "https://huggingface.co/mradermacher/SleepVLM-3B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/SleepVLM-0.8B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:46",
-   "url": "https://huggingface.co/mradermacher/SleepVLM-0.8B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Cydonian-Gutenberg-22B-bf16-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:41",
-   "url": "https://huggingface.co/mradermacher/Cydonian-Gutenberg-22B-bf16-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Second-1.1-2B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:35",
-   "url": "https://huggingface.co/mradermacher/Second-1.1-2B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Cyber-Tiel-Coder-27B-A3B-i1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:31",
-   "url": "https://huggingface.co/mradermacher/Cyber-Tiel-Coder-27B-A3B-i1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:30",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-oQ5e-mtp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:29",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ5e-mtp"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Cyber-Tiel-Coder-27B-A3B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:18",
-   "url": "https://huggingface.co/mradermacher/Cyber-Tiel-Coder-27B-A3B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/InternLM_2_5-7b-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:16",
-   "url": "https://huggingface.co/mradermacher/InternLM_2_5-7b-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/M7Yamshadowexperiment28_CalmeInex12-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T07:15",
-   "url": "https://huggingface.co/mradermacher/M7Yamshadowexperiment28_CalmeInex12-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Qwen4-35B-A3B-MLX-4bit",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T06:32",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-oQ6e-mtp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:10",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ6e-mtp"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:10",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-oQ3e-mtp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:10",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ3e-mtp"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-6bit",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:10",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-6bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-4bit",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:10",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-3bit",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:09",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-3bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-6bit-text",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:09",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-6bit-text"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-4bit-text",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:09",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Qwen4-35B-A3B-3bit-text",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:09",
-   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-3bit-text"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Qwen4-35B-A3B",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-04T02:09",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T17:29",
-   "url": "https://huggingface.co/bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T17:15",
-   "url": "https://huggingface.co/bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/medgemma-2-E4B-it-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T17:12",
-   "url": "https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/medgemma-2-26B-A4B-it-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T17:12",
-   "url": "https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T17:02",
-   "url": "https://huggingface.co/bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T15:27",
-   "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/flint-v1.1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T05:08",
-   "url": "https://huggingface.co/bartowski/flint-v1.1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/j4n4_Vex-35B-A3B-CyberAgent-GGUF",
+   "source": "GitHub",
+   "name": "suki052/unspoken-heart",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 1,
-   "updated": "2026-12-03T04:12",
-   "url": "https://huggingface.co/bartowski/j4n4_Vex-35B-A3B-CyberAgent-GGUF"
+   "score": 2,
+   "stars": 220,
+   "desc": "A lightweight emotion and desire state engine for conversational AI agents.",
+   "updated": "2026-11-30",
+   "url": "https://github.com/suki052/unspoken-heart"
   },
   {
-   "source": "HuggingFace",
-   "name": "bartowski/allenai_molmoweb2_27B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T03:21",
-   "url": "https://huggingface.co/bartowski/allenai_molmoweb2_27B-GGUF"
+   "source": "GitHub",
+   "name": "gee-fox/geefox",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 2,
+   "stars": 196,
+   "desc": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural lan",
+   "updated": "2026-11-30",
+   "url": "https://github.com/gee-fox/geefox"
   },
   {
-   "source": "HuggingFace",
-   "name": "bartowski/allenai_molmoweb2_4B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T02:14",
-   "url": "https://huggingface.co/bartowski/allenai_molmoweb2_4B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/allenai_molmoweb2_9B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-03T02:07",
-   "url": "https://huggingface.co/bartowski/allenai_molmoweb2_9B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/flint-v1.1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-02T17:15",
-   "url": "https://huggingface.co/unsloth/flint-v1.1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/FineEnvs_DesignWorld-35B-RL-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-02T15:15",
-   "url": "https://huggingface.co/bartowski/FineEnvs_DesignWorld-35B-RL-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/Kolibri-1-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-02T07:25",
-   "url": "https://huggingface.co/bartowski/Kolibri-1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/Hy4-flash-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-02T05:12",
-   "url": "https://huggingface.co/bartowski/Hy4-flash-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/allenai_DR-Tulu2-4B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-01T20:33",
-   "url": "https://huggingface.co/bartowski/allenai_DR-Tulu2-4B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/distil-labs_Qwen3.8-27B-flexible-chat-template-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-12-01T19:29",
-   "url": "https://huggingface.co/bartowski/distil-labs_Qwen3.8-27B-flexible-chat-template-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Inkling-2-Small-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-11-20T12:30",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-11-15T03:47",
-   "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-11-13T10:49",
-   "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Qwen3.8-27B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "2026-11-12T02:15",
-   "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Qwen/Qwen4-35B-A3B",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Qwen4-35B-A3B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "google/cellgemma-e4b",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/google/cellgemma-e4b"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Inkling-2-Mini-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Qwen/Qwen3.8-27B",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "sliderforthewin/Looped-Qwen3.8-27B",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Qwen/Qwen4-35B-A3B-FP8",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "google/medgemma-2-26B-A4B-it",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "google/medgemma-2-E4B-it",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/google/medgemma-2-E4B-it"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "llamaindex/OCRia-nano-1",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "tencent/Hy-MT3-30B-A3B-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "meta-llama/Meta-Llama-3-8B-Instruct",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 1,
-   "updated": "",
-   "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mlx-community/Swift-Inkling-2-Mini-oQ4e",
+   "source": "GitHub",
+   "name": "TeacherPinpoint/LocalSend",
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "2026-12-03T15:37",
-   "url": "https://huggingface.co/mlx-community/Swift-Inkling-2-Mini-oQ4e"
+   "score": 2,
+   "stars": 216,
+   "desc": "Open-source AirDrop alternative. Encrypted device-to-device transfers over the local network — no server, no account, no size limit. Windows installer and portable build.",
+   "updated": "2026-12-02",
+   "url": "https://github.com/TeacherPinpoint/LocalSend"
   },
   {
-   "source": "HuggingFace",
-   "name": "unsloth/Inkling-2-Mini-unsloth-bnb-4bit",
+   "source": "GitHub",
+   "name": "brickpigeonport/LocalSend-Connect",
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "2026-11-25T00:37",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-unsloth-bnb-4bit"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "unsloth/Inkling-2-Mini",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "2026-11-25T00:37",
-   "url": "https://huggingface.co/unsloth/Inkling-2-Mini"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Amazon-FMR/Ergo",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "baidu/Unlimited-SVG",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "thinkingmachines/Inkling-2-Mini",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Lightricks/LTX-2.5",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "ibm-granite/granite-docling-v2-2b",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mistralai/Mistral-Multimodal-Embed-1B",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "SulphurAI/Sulphur-3",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "poseljacob/Inkling-2-Mini-tweet-v5",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "LumineResearch/Lumine2",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/LumineResearch/Lumine2"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "facebook/sam-3d-body-dinov3",
-   "track": "AI 3D/动画",
-   "hook": "一句话生成3D/动画，开源新玩家",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "caveman-so/caveling-2-mini",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/caveman-so/caveling-2-mini"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "sand-ai/MAGI-2-preview",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "openbmb/MiniCPM5-15B-A2.5B",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Ashmotv/H3-Style-Transfer-LoRA",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "harness-hub/Inkling-2-Mini-pi-adapted",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "pyannote/speaker-diarization-community-1",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/pyannote/speaker-diarization-community-1"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "RecursiveSI/flint-v1.1",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "higurashi-ai/Haru-4B",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/higurashi-ai/Haru-4B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "MinimaLabs/KLM-1.6-Chat",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/MinimaLabs/KLM-1.6-Chat"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "facebook/sam3",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/facebook/sam3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "PaddlePaddle/PaddleOCR-VL-1.8",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "PramaLLC/BEN3",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/PramaLLC/BEN3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "InfiX-ai/InfiX-V1-base",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "ccore/Inkling-2-Mini-3D-Coder",
-   "track": "AI 3D/动画",
-   "hook": "一句话生成3D/动画，开源新玩家",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "RightNowAI/duplex-v0",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/RightNowAI/duplex-v0"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "strata-engine/Inkling-2-Mini-Strata",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "ai-sage/GigaAM-v4",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/ai-sage/GigaAM-v4"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "MiniMaxAI/MiniMax-H3",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "ibm-granite/granite-docling-v2-500m",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "Amazon-FMR/Ergo-dspark",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 0,
-   "updated": "",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo-dspark"
+   "score": 2,
+   "stars": 209,
+   "desc": "Enhanced community fork of LocalSend — cross-platform AirDrop-style file sharing over the local network, with folders-first transfers, send queues and a rebuilt portable Windows app.",
+   "updated": "2026-12-04",
+   "url": "https://github.com/brickpigeonport/LocalSend-Connect"
   }
  ]
 }

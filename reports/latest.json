@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04 17:00",
+ "date": "2026-12-05 17:00",
  "openrouter_free_models": [
   "baidu/ernie-5.5-flash-preview:free",
   "google/gemma-4-26b-a4b-it:free",
@@ -15,6 +15,7 @@
   "particle-ai/particle-1:free",
   "recursive/flint-v1.1:free",
   "scaledown/toolcall:free",
+  "stealth/tinsel-alpha",
   "~recursive/flint-latest:free"
  ],
  "openrouter_err": null,
@@ -158,8 +159,8 @@
    401
   ],
   "cerebras": [
-   "alive_auth",
-   403
+   "http_err",
+   429
   ],
   "modelscope": [
    "alive",

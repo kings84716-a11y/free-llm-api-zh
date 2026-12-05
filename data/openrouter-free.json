@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-04T17:00:01+08:00",
-  "count": 15,
+  "checked_at": "2026-12-05T17:00:01+08:00",
+  "count": 16,
   "models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -86,6 +86,12 @@
       "name": "ScaleDown: Toolcall (free)",
       "context": 1000000,
       "modality": "text"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context": 1048576,
+      "modality": "text,image,video,file,audio"
     },
     {
       "id": "~recursive/flint-latest:free",
