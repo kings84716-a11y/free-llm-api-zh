@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-05T17:00:23+0800",
+ "checked_at": "2026-12-06T17:00:22+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
    "name": "AMD Token Lab (Global)",
    "free_model_count": 7,
    "sample_models": [
-    "Gemma-4-31B-IT",
+    "DeepSeek-V4.1-Flash",
+    "MiniCPM-V-4.7-35B-A3B",
     "MiniCPM-V-4.7-1B",
     "Qwen3.8-27B",
-    "DeepSeek-V4.1-Flash",
-    "MiniCPM5-2B"
+    "DeepSeek-V4-Flash"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -25,10 +25,10 @@
    "name": "Token Harbor",
    "free_model_count": 4,
    "sample_models": [
-    "mimo-v2.5:free",
     "deepseek-v4.1-flash:free",
-    "deepseek-v4-flash:free",
-    "mimo-v2.6-flash:free"
+    "mimo-v2.6-flash:free",
+    "mimo-v2.5:free",
+    "deepseek-v4-flash:free"
    ],
    "api_base": "https://tokenharbor.ai/v1",
    "env_var": [
@@ -61,8 +61,8 @@
    "name": "Eden AI",
    "free_model_count": 2,
    "sample_models": [
-    "command-a-vision-07-2025",
-    "command-a-translate-08-2025"
+    "command-a-translate-08-2025",
+    "command-a-vision-07-2025"
    ],
    "api_base": "https://api.edenai.run/v3",
    "env_var": [
@@ -110,6 +110,6 @@
   "clawlabs": "ok"
  },
  "openrouter_free_total": 16,
- "clawlabs_total": 15,
- "clawlabs_healthy": 6
+ "clawlabs_total": 16,
+ "clawlabs_healthy": 4
 }

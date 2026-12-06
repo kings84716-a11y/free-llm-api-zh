@@ -1,8 +1,8 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-04T05:01:24.825Z",
-  "checked_at": "2026-12-05T17:00:01+08:00",
-  "count": 15,
+  "source_updated_at": "2026-12-05T13:03:14.504Z",
+  "checked_at": "2026-12-06T17:00:01+08:00",
+  "count": 16,
   "models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -22,7 +22,7 @@
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "health": "ok",
+      "health": "sick",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -110,11 +110,19 @@
     },
     {
       "id": "scaledown/toolcall:free",
-      "health": "ok",
+      "health": "sick",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 1000000,
       "modalities": "text"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text,image,video,file,audio"
     },
     {
       "id": "~recursive/flint-latest:free",
