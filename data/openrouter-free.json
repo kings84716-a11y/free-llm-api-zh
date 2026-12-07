@@ -1,14 +1,8 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-06T17:00:01+08:00",
-  "count": 16,
+  "checked_at": "2026-12-07T17:00:01+08:00",
+  "count": 15,
   "models": [
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "context": 1024000,
-      "modality": "text"
-    },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",

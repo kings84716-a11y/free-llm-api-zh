@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "checked_at": "2026-12-06T17:00:01+08:00",
+  "date": "2026-12-07",
+  "checked_at": "2026-12-07T17:00:01+08:00",
   "providers_total": 17,
   "alive_verified": 4,
   "alive": 3,
@@ -16,6 +16,6 @@
     "NVIDIA_API_KEY",
     "OPENROUTER_API_KEY"
   ],
-  "openrouter_free_count": 16,
+  "openrouter_free_count": 15,
   "clawlabs_count": 16
 }

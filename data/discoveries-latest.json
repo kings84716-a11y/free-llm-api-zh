@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-06T17:00:22+0800",
+ "checked_at": "2026-12-07T17:00:21+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
    "name": "AMD Token Lab (Global)",
    "free_model_count": 7,
    "sample_models": [
-    "DeepSeek-V4.1-Flash",
+    "DeepSeek-V4-Flash",
+    "MiniCPM5-2B",
     "MiniCPM-V-4.7-35B-A3B",
-    "MiniCPM-V-4.7-1B",
-    "Qwen3.8-27B",
-    "DeepSeek-V4-Flash"
+    "DeepSeek-V4.1-Flash",
+    "MiniCPM-V-4.7-1B"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -25,10 +25,10 @@
    "name": "Token Harbor",
    "free_model_count": 4,
    "sample_models": [
-    "deepseek-v4.1-flash:free",
-    "mimo-v2.6-flash:free",
+    "deepseek-v4-flash:free",
     "mimo-v2.5:free",
-    "deepseek-v4-flash:free"
+    "mimo-v2.6-flash:free",
+    "deepseek-v4.1-flash:free"
    ],
    "api_base": "https://tokenharbor.ai/v1",
    "env_var": [
@@ -43,10 +43,10 @@
    "name": "InferAll",
    "free_model_count": 4,
    "sample_models": [
-    "z-ai/glm-5.3-flash",
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "z-ai/glm-5.3-flash"
    ],
    "api_base": "https://api.inferall.ai/v1",
    "env_var": [
@@ -61,27 +61,12 @@
    "name": "Eden AI",
    "free_model_count": 2,
    "sample_models": [
-    "command-a-translate-08-2025",
-    "command-a-vision-07-2025"
+    "command-a-vision-07-2025",
+    "command-a-translate-08-2025"
    ],
    "api_base": "https://api.edenai.run/v3",
    "env_var": [
     "EDENAI_API_KEY"
-   ],
-   "source": "models.dev",
-   "note": "待人工确认注册门槛/是否真免费/是否中转",
-   "first_seen_today": false
-  },
-  {
-   "candidate_id": "cheapllm",
-   "name": "cheapllm.shop",
-   "free_model_count": 1,
-   "sample_models": [
-    "deepseek-v4.1-flash-1017"
-   ],
-   "api_base": "https://cheapllm.shop/v1",
-   "env_var": [
-    "CHEAPLLM_API_KEY"
    ],
    "source": "models.dev",
    "note": "待人工确认注册门槛/是否真免费/是否中转",
@@ -101,6 +86,21 @@
    "source": "models.dev",
    "note": "待人工确认注册门槛/是否真免费/是否中转",
    "first_seen_today": false
+  },
+  {
+   "candidate_id": "cheapllm",
+   "name": "cheapllm.shop",
+   "free_model_count": 1,
+   "sample_models": [
+    "deepseek-v4.1-flash-1017"
+   ],
+   "api_base": "https://cheapllm.shop/v1",
+   "env_var": [
+    "CHEAPLLM_API_KEY"
+   ],
+   "source": "models.dev",
+   "note": "待人工确认注册门槛/是否真免费/是否中转",
+   "first_seen_today": false
   }
  ],
  "new_openrouter_models": [],
@@ -109,7 +109,7 @@
   "openrouter": "ok",
   "clawlabs": "ok"
  },
- "openrouter_free_total": 16,
+ "openrouter_free_total": 15,
  "clawlabs_total": 16,
- "clawlabs_healthy": 4
+ "clawlabs_healthy": 5
 }

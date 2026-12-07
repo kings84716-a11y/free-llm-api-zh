@@ -1,5 +1,7 @@
 {
  "new_or_models": [],
- "gone_or_models": [],
+ "gone_or_models": [
+  "baidu/ernie-5.5-flash-preview:free"
+ ],
  "new_providers": []
 }
