@@ -1,8 +1,8 @@
-# 视频选题库（自动生成 2026-12-07 09:01，共 31 条）
+# 视频选题库（自动生成 2026-12-08 09:01，共 28 条）
 
 > 16GB 常驻口径：16 − 系统 4.0 − 日常App 1.5 − 杂项 1.2 − 运行时 1.4 − 安全 1.2 = 6.70 GiB（权重+KV+状态上限）
 
-> HF 扫描 118 条 → 主选题（常驻）18 条 + 次级选题（工具位）0 条（工位候选 0；全量分桶：can_try 6 / unverified 14 / avoid 98）
+> HF 扫描 118 条 → 主选题（常驻）17 条 + 次级选题（工具位）0 条（工位候选 0；全量分桶：can_try 5 / unverified 14 / avoid 99）
 
 
 ## 次级选题：工具位模型（视频/图像/语音，12 条）
@@ -19,112 +19,101 @@
 - [HuggingFace|评分60|tool:image] black-forest-labs/flux-3-image-klein-comfy
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
     判定：pipeline=image-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
-- [HuggingFace|评分43|tool:audio] higurashi-ai/Haru-4B
+- [HuggingFace|评分44|tool:audio] higurashi-ai/Haru-4B
     钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/higurashi-ai/Haru-4B
     判定：pipeline=audio-to-audio → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
-- [HuggingFace|评分41|tool:image] kandinskylab/Kandinsky-ImageSR-2.0
+- [HuggingFace|评分42|tool:image] kandinskylab/Kandinsky-ImageSR-2.0
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
     判定：pipeline=image-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
 - [HuggingFace|评分41|tool:image] chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
     判定：pipeline=text-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
-- [HuggingFace|评分34|tool:other] facebook/dinov3-vith16plus-pretrain-lvd1689m
-    钩子：工具位模型（不是对话助手）：它的真实用途和部署账 ｜ https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m
-    判定：pipeline=image-feature-extraction → 工具位（其它工具），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
+- [HuggingFace|评分33|tool:video] Ashmotv/H3-Style-Transfer-LoRA
+    钩子：本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪 ｜ https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA
+    判定：pipeline=image-to-video → 工具位（视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
 - [HuggingFace|评分27|tool:embed] mistralai/Mistral-Multimodal-Embed-1B
     钩子：本地嵌入/检索模型：常驻一个召回服务值不值 ｜ https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
     判定：pipeline=feature-extraction → 工具位（嵌入/检索），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐；嵌入模型不产对话，要常驻也得单独算 id 常驻服务（claim_check=pending）
-- [HuggingFace|评分25|tool:image] nvidia/Nemotron-Labs-Image-30B-A3B
-    钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
-    判定：pipeline=text-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
-- [HuggingFace|评分24|tool:audio] RightNowAI/duplex-v0
-    钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/RightNowAI/duplex-v0
-    判定：pipeline=audio-to-audio → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
-- [HuggingFace|评分23|tool:other] google/medgemma-2-E4B-it
+- [HuggingFace|评分24|tool:other] google/medgemma-2-E4B-it
     钩子：工具位模型（不是对话助手）：它的真实用途和部署账 ｜ https://huggingface.co/google/medgemma-2-E4B-it
     判定：pipeline=any-to-any → 工具位（其它工具），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
+- [HuggingFace|评分23|tool:image] PramaLLC/BEN3
+    钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/PramaLLC/BEN3
+    判定：pipeline=image-segmentation → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
+- [HuggingFace|评分23|tool:audio] CohereLabs/cohere-transcribe-2.0
+    钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+    判定：pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐（claim_check=pending）
 
-## 16GB常驻模型（6 条）
-- [HuggingFace|评分81] bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/bartowski/kayrab_Turkish-Llama-8b-Doktor-GGUF
+## 16GB常驻模型（5 条）
+- [HuggingFace|评分87] bartowski/abhisheke203_cadence-9b-GGUF（翻车候选）
+    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/bartowski/abhisheke203_cadence-9b-GGUF
+    硬件账：Q3_K_M 4.153GiB · 32K 上下文 · 常驻余量 2.24G · E2_config_file（claim_check=pending）｜贴边，待真机
+- [HuggingFace|评分81] bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF（翻车候选）
+    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF
     硬件账：Q3_K_M 3.665GiB · 16K 上下文 · 常驻余量 2.04G · E2_config_file（claim_check=pending）｜贴边，待真机
-- [HuggingFace|评分81] mradermacher/Kosmos-EVAA-gamma-alt-8B-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/Kosmos-EVAA-gamma-alt-8B-GGUF
-    硬件账：Q4_K_M 4.583GiB · 8K 上下文 · 常驻余量 1.12G · E2_config_file（claim_check=pending）｜贴边，待真机
-- [HuggingFace|评分81] mradermacher/NeuralGlitch-Yam-Peleg-7B-DT-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/NeuralGlitch-Yam-Peleg-7B-DT-GGUF
-    硬件账：Q4_K_M 4.068GiB · 8K 上下文 · 常驻余量 1.63G · E2_config_file（claim_check=pending）｜贴边，待真机
-- [HuggingFace|评分48] bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/bartowski/srinath-exe_Actuate-LFM3-1.7B-GGUF
-    硬件账：Q4_K_S 0.981GiB · 64K 上下文 · 常驻余量 5.55G · E2_config_file（claim_check=pending）｜贴边，待真机
-- [HuggingFace|评分48] bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/bartowski/srinath-exe_Actuate-Spark-X2.6-4B-GGUF
-    硬件账：Q3_K_M 1.853GiB · 16K 上下文 · 常驻余量 3.72G · E2_config_file（claim_check=pending）｜贴边，待真机
-- [HuggingFace|评分48] mradermacher/ArchyCore-Msirda-1.7B-GGUF（翻车候选）
-    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/ArchyCore-Msirda-1.7B-GGUF
-    硬件账：Q4_K_M 1.024GiB · 64K 上下文 · 常驻余量 5.5G · E2_config_file（claim_check=pending）｜贴边，待真机
+- [HuggingFace|评分48] mradermacher/K2-Horizon-0.9B-Polish-GGUF（翻车候选）
+    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/K2-Horizon-0.9B-Polish-GGUF
+    硬件账：Q4_K_M 0.637GiB · 64K 上下文 · 常驻余量 5.62G · E2_config_file（claim_check=pending）｜贴边，待真机
+- [HuggingFace|评分48] mradermacher/MiDo-70M-v4-GGUF（翻车候选）
+    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/MiDo-70M-v4-GGUF
+    硬件账：Q5_K_M 0.051GiB · 64K 上下文 · 常驻余量 6.59G · E2_config_file（claim_check=pending）｜贴边，待真机
+- [HuggingFace|评分48] mradermacher/NavCoder-0.5B-GGUF（翻车候选）
+    钩子：看着能跑其实挂不住：16GB 上这个模型的真实内存账 ｜ https://huggingface.co/mradermacher/NavCoder-0.5B-GGUF
+    硬件账：Q4_K_M 0.37GiB · 64K 上下文 · 常驻余量 6.24G · E2_config_file（claim_check=pending）｜贴边，待真机
 
 ## AI图像/生成（5 条）
 - [HuggingFace|评分60] facebook/sam3（本地出图）
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/facebook/sam3
 - [HuggingFace|评分60] black-forest-labs/flux-3-image-klein-comfy（本地出图）
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
-- [HuggingFace|评分41] kandinskylab/Kandinsky-ImageSR-2.0（本地出图）
+- [HuggingFace|评分42] kandinskylab/Kandinsky-ImageSR-2.0（本地出图）
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
 - [HuggingFace|评分41] chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized（本地出图）
     钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [HuggingFace|评分25] nvidia/Nemotron-Labs-Image-30B-A3B（本地出图）
-    钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+- [HuggingFace|评分23] PramaLLC/BEN3（本地出图）
+    钩子：本地出图新模型：显存账 + 出图质量一次看清 ｜ https://huggingface.co/PramaLLC/BEN3
+
+## AI Agent（4 条）
+- [GitHub|评分4] sarvarbekabdupattoyev/dictator-win
+    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/sarvarbekabdupattoyev/dictator-win
+- [GitHub|评分4] sai2fast/zword
+    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/sai2fast/zword
+- [GitHub|评分3] ethanplusai/designtaste
+    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/ethanplusai/designtaste
+- [GitHub|评分3] QwinkleTee/fastsh
+    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/QwinkleTee/fastsh
 
 ## 其他AI工具（4 条）
-- [GitHub|评分5] seeARMS/keystone
-    钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/seeARMS/keystone
 - [GitHub|评分2] TeacherPinpoint/LocalSend
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/TeacherPinpoint/LocalSend
 - [GitHub|评分2] brickpigeonport/LocalSend-Connect
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/brickpigeonport/LocalSend-Connect
 - [GitHub|评分2] nazribenla/jastxmarket
     钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/nazribenla/jastxmarket
+- [GitHub|评分2] chengqing198-lang/paper-ai-detector
+    钩子：新出的AI开源项目，值不值得跟 ｜ https://github.com/chengqing198-lang/paper-ai-detector
 
 ## AI语音/音频（3 条）
 - [HuggingFace|评分60] pyannote/speaker-diarization-community-1（本地语音）
     钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/pyannote/speaker-diarization-community-1
-- [HuggingFace|评分43] higurashi-ai/Haru-4B（本地语音）
+- [HuggingFace|评分44] higurashi-ai/Haru-4B（本地语音）
     钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/higurashi-ai/Haru-4B
-- [HuggingFace|评分24] RightNowAI/duplex-v0（本地语音）
-    钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/RightNowAI/duplex-v0
+- [HuggingFace|评分23] CohereLabs/cohere-transcribe-2.0（本地语音）
+    钩子：本地语音/音频新模型：不用付费 API 能做到什么程度 ｜ https://huggingface.co/CohereLabs/cohere-transcribe-2.0
 
-## AI Agent（3 条）
-- [GitHub|评分4] sarvarbekabdupattoyev/dictator-win
-    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/sarvarbekabdupattoyev/dictator-win
-- [GitHub|评分3] sidharthrajaram/walle
-    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/sidharthrajaram/walle
-- [GitHub|评分2] aels/redcat
-    钩子：Agent又出新玩法，这个开源项目值得抄 ｜ https://github.com/aels/redcat
-
-## AI工具位（2 条）
-- [HuggingFace|评分34] facebook/dinov3-vith16plus-pretrain-lvd1689m（工具位模型）
-    钩子：工具位模型（不是对话助手）：它的真实用途和部署账 ｜ https://huggingface.co/facebook/dinov3-vith16plus-pretrain-lvd1689m
-- [HuggingFace|评分23] google/medgemma-2-E4B-it（工具位模型）
-    钩子：工具位模型（不是对话助手）：它的真实用途和部署账 ｜ https://huggingface.co/google/medgemma-2-E4B-it
-
-## 开源大模型（2 条）
-- [GitHub|评分5] zellige-ai/basinkv
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://github.com/zellige-ai/basinkv
-- [GitHub|评分2] tobi/dgx-station-autoresearch
-    钩子：又一个能白嫖的开源大模型，本地部署实测 ｜ https://github.com/tobi/dgx-station-autoresearch
-
-## AI视频/生成（1 条）
+## AI视频/生成（2 条）
 - [HuggingFace|评分60] Lightricks/LTX-2.5（本地生成视频）
     钩子：本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪 ｜ https://huggingface.co/Lightricks/LTX-2.5
+- [HuggingFace|评分33] Ashmotv/H3-Style-Transfer-LoRA（本地生成视频）
+    钩子：本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪 ｜ https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA
 
 ## AI检索/嵌入（1 条）
 - [HuggingFace|评分27] mistralai/Mistral-Multimodal-Embed-1B（本地检索）
     钩子：本地嵌入/检索模型：常驻一个召回服务值不值 ｜ https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
 
-## 无审查模型（1 条）
-- [GitHub|评分5] paipiange/uncensored-nsfw-ai-zh
-    钩子：这个模型什么都敢答？实测去审查模型的真实边界 ｜ https://github.com/paipiange/uncensored-nsfw-ai-zh
+## AI工具位（1 条）
+- [HuggingFace|评分24] google/medgemma-2-E4B-it（工具位模型）
+    钩子：工具位模型（不是对话助手）：它的真实用途和部署账 ｜ https://huggingface.co/google/medgemma-2-E4B-it
 
 ## AI视频/数字人（1 条）
 - [GitHub|评分5] PrivateInverter/ComfyUI

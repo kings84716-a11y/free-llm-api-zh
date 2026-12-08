@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07 17:00",
+ "date": "2026-12-08 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -24,7 +24,7 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-06T12:59:47.391Z",
+  "updated": "2026-12-07T14:51:21.928Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
@@ -41,14 +41,6 @@
     "data_use": "no-training",
     "ctx": 262144,
     "mod": "image,text,video"
-   },
-   {
-    "id": "baidu/ernie-5.5-flash-preview:free",
-    "health": "ok",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
-    "ctx": 1024000,
-    "mod": "text"
    },
    {
     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -84,7 +76,7 @@
    },
    {
     "id": "particle-ai/particle-1:free",
-    "health": "sick",
+    "health": "",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 1048576,
