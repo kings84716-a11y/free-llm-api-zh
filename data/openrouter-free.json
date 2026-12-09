@@ -1,6 +1,6 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-08T17:00:02+08:00",
+  "checked_at": "2026-12-09T17:00:01+08:00",
   "count": 15,
   "models": [
     {
@@ -32,6 +32,12 @@
       "name": "LiquidAI: LFM3-1.7B (free)",
       "context": 262144,
       "modality": "text"
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context": 1048576,
+      "modality": "text,image,video,file,audio"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -80,12 +86,6 @@
       "name": "ScaleDown: Toolcall (free)",
       "context": 1000000,
       "modality": "text"
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "context": 1048576,
-      "modality": "text,image,video,file,audio"
     },
     {
       "id": "~recursive/flint-latest:free",

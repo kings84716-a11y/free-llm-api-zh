@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-08 17:00",
+ "checked_at": "2026-12-09 17:00",
  "summary": {
-  "date": "2026-12-08",
-  "checked_at": "2026-12-08T17:00:02+08:00",
+  "date": "2026-12-09",
+  "checked_at": "2026-12-09T17:00:01+08:00",
   "providers_total": 17,
-  "alive_verified": 4,
+  "alive_verified": 3,
   "alive": 3,
   "alive_auth": 8,
-  "down": 2,
+  "down": 3,
   "unknown": 0,
   "keys_used": [
    "CF_ACCOUNT_ID",
@@ -38,15 +38,15 @@
    "gotcha": "免费共享池常429，要fallback；实测时自动选一个 :free 模型",
    "privacy": "部分模型 may-train，敏感数据勿用",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive",
    "http_status": 200,
-   "latency_ms": 56,
+   "latency_ms": 44,
    "alive_note": "GET /models 200",
    "verified": {
     "ok": false,
     "model": "cohere/north-mini-code:free",
-    "latency_ms": 128,
+    "latency_ms": 145,
     "detail": "HTTP 404: {\"error\":{\"message\":\"cohere/north-mini-code:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://op"
    }
   },
@@ -66,10 +66,10 @@
    "gotcha": "协议禁止多账号；部分地区直连403需走代理",
    "privacy": "看协议",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 56,
+   "latency_ms": 52,
    "alive_note": "GET /models 401（端点在线，要求鉴权）",
    "verified": {
     "ok": false,
@@ -94,15 +94,15 @@
    "gotcha": "非标准OpenAI端点，需 CF_ACCOUNT_ID，引擎用 CF 原生 /ai/run 实测；可用LiteLLM转换",
    "privacy": "",
    "base_url_note": "REST 原生端点，路径含 account_id，无 key 无法探活",
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_verified",
    "http_status": null,
-   "latency_ms": 329,
+   "latency_ms": 169,
    "alive_note": "非标准端点(需 account_id)，配 key 后直接实测推理",
    "verified": {
     "ok": true,
     "model": "@cf/meta/llama-3.1-8b-instruct",
-    "latency_ms": 329,
+    "latency_ms": 169,
     "detail": "CF 原生 /ai/run 200"
    }
   },
@@ -122,20 +122,16 @@
    "gotcha": "Google反批量最强，一账号；地区限制；无key裸探 /models 会403",
    "privacy": "免费层数据可能用于训练，勿放敏感内容",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
-   "today_status": "alive_verified",
+   "checked_at": "2026-12-09T17:00:01+08:00",
+   "today_status": "down",
    "http_status": 404,
-   "latency_ms": 1190,
+   "latency_ms": null,
    "alive_note": "/models->404",
    "verified": {
-    "ok": true,
-    "model": "GMcXa4OAHKHZ2OMPpb2nmQ8",
-    "latency_ms": 1190,
-    "detail": "返回正文: Hello! How can I help you today?",
-    "usage": {
-     "prompt": 2,
-     "completion": 9
-    }
+    "ok": false,
+    "model": "gemini-flash-lite-latest",
+    "latency_ms": 153,
+    "detail": "HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"User location is not supported for the API use.\",\n    \"status\": \"FAILED_PRECONDITION\"\n  }\n}\n]"
    }
   },
   {
@@ -154,10 +150,10 @@
    "gotcha": "Free Trial定位，政策可能变",
    "privacy": "",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 403,
-   "latency_ms": 88,
+   "latency_ms": 93,
    "alive_note": "GET /models 403（端点在线，要求鉴权）"
   },
   {
@@ -176,10 +172,10 @@
    "gotcha": "国内直连快",
    "privacy": "国内实名",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive",
    "http_status": 200,
-   "latency_ms": 1204,
+   "latency_ms": 1505,
    "alive_note": "GET /models 200"
   },
   {
@@ -198,10 +194,10 @@
    "gotcha": "官方调试定位，可能随时撤；端点域名可能随区域变化",
    "privacy": "",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "down",
    "http_status": null,
-   "latency_ms": 8,
+   "latency_ms": 7,
    "alive_note": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
   },
   {
@@ -220,10 +216,10 @@
    "gotcha": "国内直连，部分模型收费要看标价",
    "privacy": "国内实名",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 782,
+   "latency_ms": 1080,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -242,7 +238,7 @@
    "gotcha": "公测限时免费，付费档上线后政策可能变；最多20个API Key",
    "privacy": "看平台协议",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "down",
    "http_status": 404,
    "latency_ms": null,
@@ -264,10 +260,10 @@
    "gotcha": "免费额度官方未公示具体数额；限流返回429需指数退避",
    "privacy": "看平台协议",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 347,
+   "latency_ms": 397,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -286,15 +282,15 @@
    "gotcha": "要手机验证",
    "privacy": "",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_verified",
    "http_status": 200,
-   "latency_ms": 467,
+   "latency_ms": 473,
    "alive_note": "GET /models 200",
    "verified": {
     "ok": true,
-    "model": "chatcmpl-b468e82e-8842-4d10-a9fb-d0047b80390e",
-    "latency_ms": 467,
+    "model": "chatcmpl-3eaa431e-3dca-43c2-93ef-907982f14a51",
+    "latency_ms": 473,
     "detail": "返回正文: Hi! How can I help you today? 😊",
     "usage": {
      "prompt": 10,
@@ -318,10 +314,10 @@
    "gotcha": "月额度小",
    "privacy": "",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 71,
+   "latency_ms": 80,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -340,10 +336,10 @@
    "gotcha": "免费档基本不够用",
    "privacy": "",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive",
    "http_status": 200,
-   "latency_ms": 51,
+   "latency_ms": 48,
    "alive_note": "GET /models 200"
   },
   {
@@ -362,10 +358,10 @@
    "gotcha": "要手机+数据训练授权",
    "privacy": "免费层数据被训练",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 191,
+   "latency_ms": 176,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -384,10 +380,10 @@
    "gotcha": "赠送额度多为一次性",
    "privacy": "国内实名",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 1032,
+   "latency_ms": 951,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -406,10 +402,10 @@
    "gotcha": "要身份证实名",
    "privacy": "国内实名",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_auth",
    "http_status": 401,
-   "latency_ms": 472,
+   "latency_ms": 1407,
    "alive_note": "GET /models 401（端点在线，要求鉴权）"
   },
   {
@@ -428,15 +424,15 @@
    "gotcha": "无SLA，玩具/备用，不能当生产依赖；响应可能较慢",
    "privacy": "无保障",
    "base_url_note": null,
-   "checked_at": "2026-12-08T17:00:02+08:00",
+   "checked_at": "2026-12-09T17:00:01+08:00",
    "today_status": "alive_verified",
    "http_status": 200,
-   "latency_ms": 286,
+   "latency_ms": 294,
    "alive_note": "GET /models 200",
    "verified": {
     "ok": true,
     "model": "pllns_7ebbf8f9e4158438e3677512bc2066e5",
-    "latency_ms": 286,
+    "latency_ms": 294,
     "detail": "返回正文: Hey there! How's your day going? Anythin",
     "usage": {
      "prompt": 309,
@@ -475,6 +471,12 @@
    "name": "LiquidAI: LFM3-1.7B (free)",
    "context": 262144,
    "modality": "text"
+  },
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "context": 1048576,
+   "modality": "text,image,video,file,audio"
   },
   {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -525,12 +527,6 @@
    "modality": "text"
   },
   {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "context": 1048576,
-   "modality": "text,image,video,file,audio"
-  },
-  {
    "id": "~recursive/flint-latest:free",
    "name": "Recursive: Flint Latest (free)",
    "context": 262144,
@@ -555,11 +551,27 @@
    "modalities": "image,text,video"
   },
   {
+   "id": "particle-ai/particle-1:free",
+   "health": "ok",
+   "rate": "20 RPM · 50 RPD",
+   "data_use": null,
+   "context_window": 1048576,
+   "modalities": "text,image"
+  },
+  {
    "id": "recursive/flint-v1.1:free",
    "health": "ok",
    "rate": "20 RPM · 50 RPD",
    "data_use": "no-training",
    "context_window": 262144,
+   "modalities": "text"
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "health": "ok",
+   "rate": "20 RPM · 50 RPD",
+   "data_use": null,
+   "context_window": 1000000,
    "modalities": "text"
   },
   {

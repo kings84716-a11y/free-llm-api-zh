@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-07T14:51:21.928Z",
-  "checked_at": "2026-12-08T17:00:02+08:00",
+  "source_updated_at": "2026-12-08T15:15:39.422Z",
+  "checked_at": "2026-12-09T17:00:01+08:00",
   "count": 15,
   "models": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "id": "particle-ai/particle-1:free",
-      "health": "",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 1048576,
@@ -102,7 +102,7 @@
     },
     {
       "id": "scaledown/toolcall:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 1000000,

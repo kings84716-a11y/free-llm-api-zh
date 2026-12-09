@@ -1,5 +1,9 @@
 {
- "new_or_models": [],
- "gone_or_models": [],
+ "new_or_models": [
+  "meta/muse-ember-1.1:free"
+ ],
+ "gone_or_models": [
+  "stealth/tinsel-alpha"
+ ],
  "new_providers": []
 }
