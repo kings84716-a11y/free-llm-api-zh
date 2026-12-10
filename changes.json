@@ -1,9 +1,7 @@
 {
- "new_or_models": [
-  "meta/muse-ember-1.1:free"
- ],
+ "new_or_models": [],
  "gone_or_models": [
-  "stealth/tinsel-alpha"
+  "particle-ai/particle-1:free"
  ],
  "new_providers": []
 }

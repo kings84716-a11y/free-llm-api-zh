@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-09T17:00:01+08:00",
-  "count": 15,
+  "checked_at": "2026-12-10T17:00:01+08:00",
+  "count": 14,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -67,12 +67,6 @@
       "id": "openrouter/free",
       "name": "Free Models Router",
       "context": 200000,
-      "modality": "text,image"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context": 1048576,
       "modality": "text,image"
     },
     {

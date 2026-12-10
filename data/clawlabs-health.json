@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-08T15:15:39.422Z",
-  "checked_at": "2026-12-09T17:00:01+08:00",
+  "source_updated_at": "2026-12-09T17:43:09.188Z",
+  "checked_at": "2026-12-10T17:00:01+08:00",
   "count": 15,
   "models": [
     {
@@ -45,6 +45,14 @@
       "modalities": "text"
     },
     {
+      "id": "meta/muse-ember-1.1:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text,image,video,file,audio"
+    },
+    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "health": "",
       "rate": "20 RPM · 50 RPD",
@@ -78,7 +86,7 @@
     },
     {
       "id": "particle-ai/particle-1:free",
-      "health": "ok",
+      "health": "",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 1048576,
@@ -107,14 +115,6 @@
       "data_use": null,
       "context_window": 1000000,
       "modalities": "text"
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "health": "",
-      "rate": "20 RPM · 50 RPD",
-      "data_use": null,
-      "context_window": 1048576,
-      "modalities": "text,image,video,file,audio"
     },
     {
       "id": "~recursive/flint-latest:free",

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09 17:00",
+ "date": "2026-12-10 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -12,7 +12,6 @@
   "nvidia/nemotron-3.5-lightning:free",
   "nvidia/nemotron-3.5-super-vl:free",
   "openrouter/free",
-  "particle-ai/particle-1:free",
   "recursive/flint-v1.1:free",
   "scaledown/toolcall:free",
   "~recursive/flint-latest:free"
@@ -24,7 +23,7 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-08T15:15:39.422Z",
+  "updated": "2026-12-09T17:43:09.188Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
@@ -76,7 +75,7 @@
    },
    {
     "id": "particle-ai/particle-1:free",
-    "health": "ok",
+    "health": "",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 1048576,
@@ -89,6 +88,14 @@
     "data_use": null,
     "ctx": 1000000,
     "mod": "text"
+   },
+   {
+    "id": "meta/muse-ember-1.1:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text,image,video,file,audio"
    },
    {
     "id": "~recursive/flint-latest:free",
@@ -113,14 +120,6 @@
     "data_use": "may-train",
     "ctx": 262144,
     "mod": "text"
-   },
-   {
-    "id": "stealth/tinsel-alpha",
-    "health": "",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
-    "ctx": 1048576,
-    "mod": "text,image,video,file,audio"
    },
    {
     "id": "google/lyria-3-pro-preview",
