@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-10T17:00:24+0800",
+ "checked_at": "2026-12-11T17:00:23+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
    "name": "AMD Token Lab (Global)",
    "free_model_count": 7,
    "sample_models": [
-    "Gemma-4-31B-IT",
-    "MiniCPM5-2B",
     "MiniCPM-V-4.7-1B",
-    "Qwen3.8-27B",
-    "DeepSeek-V4-Flash"
+    "MiniCPM5-2B",
+    "DeepSeek-V4.1-Flash",
+    "DeepSeek-V4-Flash",
+    "Gemma-4-31B-IT"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -43,9 +43,9 @@
    "name": "InferAll",
    "free_model_count": 3,
    "sample_models": [
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "nvidia/nemotron-3-ultra-550b-a55b",
-    "nvidia/nemotron-3.5-super-vl-120b-a12b"
+    "nvidia/nemotron-3-ultra-550b-a55b"
    ],
    "api_base": "https://api.inferall.ai/v1",
    "env_var": [
@@ -124,6 +124,6 @@
   "clawlabs": "ok"
  },
  "openrouter_free_total": 14,
- "clawlabs_total": 15,
- "clawlabs_healthy": 5
+ "clawlabs_total": 14,
+ "clawlabs_healthy": 4
 }

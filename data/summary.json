@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "checked_at": "2026-12-10T17:00:01+08:00",
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T17:00:01+08:00",
   "providers_total": 17,
   "alive_verified": 3,
   "alive": 3,
@@ -17,5 +17,5 @@
     "OPENROUTER_API_KEY"
   ],
   "openrouter_free_count": 14,
-  "clawlabs_count": 15
+  "clawlabs_count": 14
 }
