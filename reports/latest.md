@@ -1,4 +1,4 @@
-# 全网免费 AI API 日报 · 2026-12-11
+# 全网免费 AI API 日报 · 2026-12-12
 
 > 自动巡检生成｜自用选模型 & 视频素材｜数据来自 OpenRouter 实时目录 + ClawLabs 健康库 + 平台实测
 
@@ -6,7 +6,7 @@
 
 - 收录平台：**17** 个（另有已失效/改收费 4 个单独标注）
 - OpenRouter 免费模型：**14** 个（新增 0 / 下架 0）
-- ClawLabs 健康库更新：2026-12-10
+- ClawLabs 健康库更新：2026-12-11
 - 已配置 key 实测：OPENROUTER_API_KEY, GROQ_API_KEY, GEMINI_API_KEY, CF_API_TOKEN, CF_ACCOUNT_ID, CF_API_BASE, NVIDIA_API_KEY
 - OpenRouter 今日免费请求：**0/1000**
 
