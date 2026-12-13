@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T17:00:23+0800",
+ "checked_at": "2026-12-13T17:00:22+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
@@ -7,10 +7,10 @@
    "free_model_count": 7,
    "sample_models": [
     "MiniCPM5-2B",
-    "Gemma-4-31B-IT",
-    "MiniCPM-V-4.7-35B-A3B",
-    "MiniCPM-V-4.7-1B",
-    "Qwen3.8-27B"
+    "DeepSeek-V4-Flash",
+    "DeepSeek-V4.1-Flash",
+    "Qwen3.8-27B",
+    "Gemma-4-31B-IT"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -25,10 +25,10 @@
    "name": "Token Harbor",
    "free_model_count": 4,
    "sample_models": [
-    "mimo-v2.5:free",
     "mimo-v2.6-flash:free",
-    "deepseek-v4-flash:free",
-    "deepseek-v4.1-flash:free"
+    "mimo-v2.5:free",
+    "deepseek-v4.1-flash:free",
+    "deepseek-v4-flash:free"
    ],
    "api_base": "https://tokenharbor.ai/v1",
    "env_var": [
@@ -125,5 +125,5 @@
  },
  "openrouter_free_total": 14,
  "clawlabs_total": 14,
- "clawlabs_healthy": 4
+ "clawlabs_healthy": 1
 }

@@ -1,18 +1,18 @@
 {
- "built_at": "2026-12-12T09:01:09.568050",
- "count": 33,
+ "built_at": "2026-12-13T09:01:05.766915",
+ "count": 35,
  "stats": {
   "hf_total": 119,
   "hf_buckets": {
-   "avoid": 99,
-   "tool_secondary": 32,
-   "unverified": 15,
+   "avoid": 98,
+   "tool_secondary": 30,
+   "unverified": 14,
    "recommend": 1,
-   "can_try": 4,
-   "hf_secondary": 32,
+   "can_try": 6,
+   "hf_secondary": 30,
    "hf_secondary_kept": 12
   },
-  "hf_selected": 17,
+  "hf_selected": 19,
   "hf_fallback": 0
  },
  "budget_basis": {
@@ -103,59 +103,6 @@
   },
   {
    "source": "HuggingFace",
-   "name": "bartowski/abhisheke203_cadence-9b-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q3_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 87,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q3_K_M",
-    "ctx_comfort_text": "32K 上下文",
-    "weight_gib": 4.153,
-    "ctx_comfort": 32768,
-    "peak_gib": 4.46,
-    "avail_gib": 6.7,
-    "margin_gib": 2.24,
-    "wired_headroom_gib": 7.54,
-    "state_gib": 0.057,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 3.3GiB；MTP 1 层(+4.0KiB/tok KV)；KV 32.0KiB/tok→@8192 0.25GiB；SSM 状态 0.03GiB(float32)",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q3_K_M 档常驻余量只剩 2.24GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q3_K_M 档常驻余量只剩 2.24GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2026-12-08T07:39",
-   "url": "https://huggingface.co/bartowski/abhisheke203_cadence-9b-GGUF"
-  },
-  {
-   "source": "HuggingFace",
    "name": "bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
@@ -206,6 +153,112 @@
    "next_check": [],
    "updated": "2026-12-08T08:00",
    "url": "https://huggingface.co/bartowski/MubitLabs_Mubit-Llama-3.1-8B-SecOps-CTI-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/Reasoner-8B-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 81,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "8K 上下文",
+    "weight_gib": 4.583,
+    "ctx_comfort": 8192,
+    "peak_gib": 5.583,
+    "avail_gib": 6.7,
+    "margin_gib": 1.12,
+    "wired_headroom_gib": 6.42,
+    "state_gib": 0.0,
+    "verdict": "ok_slow",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 3.0GiB；KV 128.0KiB/tok→@8192 1.00GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "Q4_K_M 档常驻余量只剩 1.12GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "Q4_K_M 档常驻余量只剩 1.12GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+   "next_check": [],
+   "updated": "2026-12-13T07:28",
+   "url": "https://huggingface.co/mradermacher/Reasoner-8B-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/Blurred-Beagle-7b-slerp-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 81,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "8K 上下文",
+    "weight_gib": 4.068,
+    "ctx_comfort": 8192,
+    "peak_gib": 5.068,
+    "avail_gib": 6.7,
+    "margin_gib": 1.63,
+    "wired_headroom_gib": 6.93,
+    "state_gib": 0.0,
+    "verdict": "ok_slow",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 2.5GiB；KV 128.0KiB/tok→@8192 1.00GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+   "next_check": [],
+   "updated": "2026-12-13T07:29",
+   "url": "https://huggingface.co/mradermacher/Blurred-Beagle-7b-slerp-GGUF"
   },
   {
    "source": "HuggingFace",
@@ -315,6 +368,59 @@
   },
   {
    "source": "HuggingFace",
+   "name": "mradermacher/LFM3-1.7B-Hindsight-Unified-v2-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 1.024,
+    "ctx_comfort": 65536,
+    "peak_gib": 1.196,
+    "avail_gib": 6.7,
+    "margin_gib": 5.5,
+    "wired_headroom_gib": 10.8,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 0.7GiB；KV 22.0KiB/tok→@8192 0.17GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 1.02GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 1.02GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-13T08:19",
+   "url": "https://huggingface.co/mradermacher/LFM3-1.7B-Hindsight-Unified-v2-GGUF"
+  },
+  {
+   "source": "HuggingFace",
    "name": "Lightricks/LTX-2.5",
    "track": "AI视频/生成",
    "angle": "本地生成视频",
@@ -336,8 +442,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 15281,
-   "downloads": 3148309,
+   "likes": 15383,
+   "downloads": 3191351,
    "updated": "",
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
@@ -364,8 +470,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 8476,
-   "downloads": 1276297,
+   "likes": 8514,
+   "downloads": 1206108,
    "updated": "",
    "url": "https://huggingface.co/facebook/sam3"
   },
@@ -392,8 +498,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 7186,
-   "downloads": 5509574,
+   "likes": 7202,
+   "downloads": 5536280,
    "updated": "",
    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
   },
@@ -420,8 +526,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 5684,
-   "downloads": 4856628,
+   "likes": 5711,
+   "downloads": 4872358,
    "updated": "",
    "url": "https://huggingface.co/pyannote/speaker-diarization-community-1"
   },
@@ -448,8 +554,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 4778,
-   "downloads": 880190,
+   "likes": 4831,
+   "downloads": 893167,
    "updated": "",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
   },
@@ -476,38 +582,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1625,
-   "downloads": 1200761,
+   "likes": 1643,
+   "downloads": 1264375,
    "updated": "",
    "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "track": "AI图像/生成",
-   "angle": "本地出图",
-   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
-   "tier": "secondary",
-   "tool_position": "tool:image",
-   "bucket": "avoid",
-   "score": 44,
-   "hw": {
-    "ram_tier": 16,
-    "pipeline_class": "tool:image",
-    "reasons": [
-     "pipeline=image-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
-    ],
-    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
-   },
-   "claims_to_verify": [
-    "tool_pipeline_mem",
-    "quality_sample"
-   ],
-   "claim_check": "pending",
-   "likes": 1447,
-   "downloads": 12824,
-   "updated": "",
-   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
   },
   {
    "source": "HuggingFace",
@@ -518,7 +596,7 @@
    "tier": "secondary",
    "tool_position": "tool:audio",
    "bucket": "avoid",
-   "score": 38,
+   "score": 39,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:audio",
@@ -532,8 +610,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 884,
-   "downloads": 18559,
+   "likes": 918,
+   "downloads": 23495,
    "updated": "",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
   },
@@ -560,8 +638,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 762,
-   "downloads": 11419,
+   "likes": 784,
+   "downloads": 12582,
    "updated": "",
    "url": "https://huggingface.co/google/medgemma-2-E4B-it"
   },
@@ -574,7 +652,7 @@
    "tier": "secondary",
    "tool_position": "tool:image",
    "bucket": "avoid",
-   "score": 36,
+   "score": 37,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:image",
@@ -588,10 +666,38 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 642,
-   "downloads": 116145,
+   "likes": 743,
+   "downloads": 226219,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "CohereLabs/cohere-transcribe-2.0-nano",
+   "track": "AI语音/音频",
+   "angle": "本地语音",
+   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "tier": "secondary",
+   "tool_position": "tool:audio",
+   "bucket": "avoid",
+   "score": 34,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:audio",
+    "reasons": [
+     "pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 486,
+   "downloads": 18006,
+   "updated": "",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
   },
   {
    "source": "HuggingFace",
@@ -602,7 +708,7 @@
    "tier": "secondary",
    "tool_position": "tool:image",
    "bucket": "avoid",
-   "score": 28,
+   "score": 29,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:image",
@@ -616,8 +722,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 854,
-   "downloads": 3749,
+   "likes": 929,
+   "downloads": 5285,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
   },
@@ -630,7 +736,7 @@
    "tier": "secondary",
    "tool_position": "tool:video",
    "bucket": "avoid",
-   "score": 25,
+   "score": 26,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:video",
@@ -644,32 +750,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 597,
+   "likes": 615,
    "downloads": 0,
    "updated": "",
    "url": "https://huggingface.co/GensPI/Vidu-S3"
-  },
-  {
-   "source": "GitHub",
-   "name": "skuza-oss/vodka",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 5,
-   "stars": 4125,
-   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "updated": "2026-12-06",
-   "url": "https://github.com/skuza-oss/vodka"
-  },
-  {
-   "source": "GitHub",
-   "name": "QwinkleTee/fastsh",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 5,
-   "stars": 2012,
-   "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "updated": "2026-12-06",
-   "url": "https://github.com/QwinkleTee/fastsh"
   },
   {
    "source": "GitHub",
@@ -677,7 +761,7 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 5,
-   "stars": 2569,
+   "stars": 2718,
    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
    "updated": "2026-12-07",
    "url": "https://github.com/sai2fast/zword"
@@ -688,7 +772,7 @@
    "track": "开源大模型",
    "hook": "又一个能白嫖的开源大模型，本地部署实测",
    "score": 5,
-   "stars": 2741,
+   "stars": 2999,
    "desc": "",
    "updated": "2026-12-08",
    "url": "https://github.com/QwenLM/Qwen-SVG"
@@ -699,7 +783,7 @@
    "track": "AI图像/老照片修复",
    "hook": "老照片修复/AI出图新神器，开源免费本地跑",
    "score": 5,
-   "stars": 961,
+   "stars": 1035,
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
    "updated": "2026-12-09",
    "url": "https://github.com/maobao-ai/banana3-25d-parallax"
@@ -710,10 +794,21 @@
    "track": "无审查模型",
    "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 5,
-   "stars": 5344,
+   "stars": 5972,
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "updated": "2026-12-10",
    "url": "https://github.com/51bodila/all-uncensored-ai"
+  },
+  {
+   "source": "GitHub",
+   "name": "51bodila/jailbreak-ai",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 5,
+   "stars": 235,
+   "desc": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+   "updated": "2026-12-10",
+   "url": "https://github.com/51bodila/jailbreak-ai"
   },
   {
    "source": "GitHub",
@@ -721,10 +816,21 @@
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 5,
-   "stars": 605,
+   "stars": 1517,
    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
    "updated": "2026-12-11",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "source": "GitHub",
+   "name": "51bodila/awesome-chatgpt-trading",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 5,
+   "stars": 925,
+   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+   "updated": "2026-12-11",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
   },
   {
    "source": "GitHub",
@@ -732,7 +838,7 @@
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 4,
-   "stars": 307,
+   "stars": 360,
    "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
    "updated": "2026-12-08",
    "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
@@ -743,21 +849,21 @@
    "track": "无审查模型",
    "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 4,
-   "stars": 296,
+   "stars": 297,
    "desc": "Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, we",
    "updated": "2026-12-08",
    "url": "https://github.com/vipeak/vipeak-ai-intro"
   },
   {
    "source": "GitHub",
-   "name": "51bodila/awesome-chatgpt-trading",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "name": "MANMAY01-bug/local-llm-chat-ui",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
    "score": 4,
-   "stars": 469,
-   "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+   "stars": 224,
+   "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
    "updated": "2026-12-11",
-   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui"
   },
   {
    "source": "GitHub",
@@ -776,7 +882,7 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 3,
-   "stars": 304,
+   "stars": 333,
    "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
    "updated": "2026-12-10",
    "url": "https://github.com/Jonnyhlkw/muse-xkit"
@@ -805,25 +911,25 @@
   },
   {
    "source": "GitHub",
-   "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 2,
-   "stars": 242,
-   "desc": "FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness detection for Android and iOS. Offline, no cloud. eKYC and face login.",
-   "updated": "2026-12-09",
-   "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
-  },
-  {
-   "source": "GitHub",
    "name": "egoist/motionscript",
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 2,
-   "stars": 225,
+   "stars": 250,
    "desc": "MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin",
    "updated": "2026-12-09",
    "url": "https://github.com/egoist/motionscript"
+  },
+  {
+   "source": "GitHub",
+   "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 240,
+   "desc": "FaceOnLive Face Recognition SDK for React Native: on-device face recognition, 1:N identification and passive liveness detection for Android and iOS. Offline, no cloud. eKYC and face login.",
+   "updated": "2026-12-09",
+   "url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative"
   }
  ]
 }
