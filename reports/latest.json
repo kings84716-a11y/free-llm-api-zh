@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13 17:00",
+ "date": "2026-12-14 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -23,7 +23,7 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-12T19:21:45.504Z",
+  "updated": "2026-12-13T18:54:16.942Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
@@ -35,7 +35,7 @@
    },
    {
     "id": "google/gemma-4-26b-a4b-it:free",
-    "health": "ok",
+    "health": "sick",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
