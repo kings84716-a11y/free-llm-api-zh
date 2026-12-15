@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-14T17:00:01+08:00",
-  "count": 14,
+  "checked_at": "2026-12-15T17:00:02+08:00",
+  "count": 16,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -82,9 +82,21 @@
       "modality": "text"
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context": 1048576,
+      "modality": "text"
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "context": 262144,
+      "modality": "text"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context": 1048576,
       "modality": "text"
     }
   ]

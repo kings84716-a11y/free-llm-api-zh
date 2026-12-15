@@ -1,12 +1,12 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-13T18:54:16.942Z",
-  "checked_at": "2026-12-14T17:00:01+08:00",
-  "count": 14,
+  "source_updated_at": "2026-12-14T20:31:39.534Z",
+  "checked_at": "2026-12-15T17:00:02+08:00",
+  "count": 16,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -14,7 +14,7 @@
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -94,7 +94,7 @@
     },
     {
       "id": "recursive/flint-v1.1:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -109,11 +109,27 @@
       "modalities": "text"
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text"
+    },
+    {
       "id": "~recursive/flint-latest:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 262144,
+      "modalities": "text"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
       "modalities": "text"
     }
   ]

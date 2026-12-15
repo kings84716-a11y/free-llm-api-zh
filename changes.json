@@ -1,5 +1,8 @@
 {
- "new_or_models": [],
+ "new_or_models": [
+  "z-ai/glm-5.3:free",
+  "~z-ai/glm-latest:free"
+ ],
  "gone_or_models": [],
  "new_providers": []
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14 17:00",
+ "date": "2026-12-15 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -14,7 +14,9 @@
   "openrouter/free",
   "recursive/flint-v1.1:free",
   "scaledown/toolcall:free",
-  "~recursive/flint-latest:free"
+  "z-ai/glm-5.3:free",
+  "~recursive/flint-latest:free",
+  "~z-ai/glm-latest:free"
  ],
  "openrouter_err": null,
  "openrouter_quota": {
@@ -23,11 +25,11 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-13T18:54:16.942Z",
+  "updated": "2026-12-14T20:31:39.534Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -35,11 +37,19 @@
    },
    {
     "id": "google/gemma-4-26b-a4b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
     "mod": "image,text,video"
+   },
+   {
+    "id": "z-ai/glm-5.3:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
    },
    {
     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -51,7 +61,7 @@
    },
    {
     "id": "recursive/flint-v1.1:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -90,8 +100,16 @@
     "mod": "text,image,video,file,audio"
    },
    {
+    "id": "~z-ai/glm-latest:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
     "id": "~recursive/flint-latest:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 262144,
