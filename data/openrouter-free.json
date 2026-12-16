@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-15T17:00:02+08:00",
-  "count": 16,
+  "checked_at": "2026-12-16T17:00:02+08:00",
+  "count": 17,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -28,16 +28,16 @@
       "modality": "text,image"
     },
     {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "context": 1048576,
+      "modality": "text,audio"
+    },
+    {
       "id": "liquid/lfm-3-1.7b:free",
       "name": "LiquidAI: LFM3-1.7B (free)",
       "context": 262144,
       "modality": "text"
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "context": 1048576,
-      "modality": "text,image,video,file,audio"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -73,6 +73,12 @@
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "context": 262144,
+      "modality": "text"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context": 100000,
       "modality": "text"
     },
     {

@@ -1,18 +1,19 @@
 {
- "date": "2026-12-15 17:00",
+ "date": "2026-12-16 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
   "google/lyria-3-clip-preview",
   "google/lyria-3-pro-preview",
+  "google/lyria-4",
   "liquid/lfm-3-1.7b:free",
-  "meta/muse-ember-1.1:free",
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
   "nvidia/nemotron-3-ultra-550b-a55b:free",
   "nvidia/nemotron-3.5-lightning:free",
   "nvidia/nemotron-3.5-super-vl:free",
   "openrouter/free",
   "recursive/flint-v1.1:free",
+  "scaledown/toolcall-fast:free",
   "scaledown/toolcall:free",
   "z-ai/glm-5.3:free",
   "~recursive/flint-latest:free",
@@ -25,7 +26,7 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-14T20:31:39.534Z",
+  "updated": "2026-12-16T00:06:01.152Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
@@ -37,7 +38,7 @@
    },
    {
     "id": "google/gemma-4-26b-a4b-it:free",
-    "health": "ok",
+    "health": "sick",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -81,6 +82,14 @@
     "rate": "20 RPM · 50 RPD",
     "data_use": "may-train",
     "ctx": 1000000,
+    "mod": "text"
+   },
+   {
+    "id": "scaledown/toolcall-fast:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 100000,
     "mod": "text"
    },
    {

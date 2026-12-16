@@ -1,12 +1,12 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-14T20:31:39.534Z",
-  "checked_at": "2026-12-15T17:00:02+08:00",
-  "count": 16,
+  "source_updated_at": "2026-12-16T00:06:01.152Z",
+  "checked_at": "2026-12-16T17:00:02+08:00",
+  "count": 17,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
-      "health": "ok",
+      "health": "sick",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -98,6 +98,14 @@
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
+      "modalities": "text"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 100000,
       "modalities": "text"
     },
     {

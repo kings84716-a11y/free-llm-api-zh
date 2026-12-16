@@ -1,8 +1,10 @@
 {
  "new_or_models": [
-  "z-ai/glm-5.3:free",
-  "~z-ai/glm-latest:free"
+  "google/lyria-4",
+  "scaledown/toolcall-fast:free"
  ],
- "gone_or_models": [],
+ "gone_or_models": [
+  "meta/muse-ember-1.1:free"
+ ],
  "new_providers": []
 }

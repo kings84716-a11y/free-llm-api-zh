@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "checked_at": "2026-12-15T17:00:02+08:00",
+  "date": "2026-12-16",
+  "checked_at": "2026-12-16T17:00:02+08:00",
   "providers_total": 17,
   "alive_verified": 2,
-  "alive": 4,
+  "alive": 3,
   "alive_auth": 8,
-  "down": 3,
+  "down": 4,
   "unknown": 0,
   "keys_used": [
     "CF_ACCOUNT_ID",
@@ -16,6 +16,6 @@
     "NVIDIA_API_KEY",
     "OPENROUTER_API_KEY"
   ],
-  "openrouter_free_count": 16,
-  "clawlabs_count": 16
+  "openrouter_free_count": 17,
+  "clawlabs_count": 17
 }
