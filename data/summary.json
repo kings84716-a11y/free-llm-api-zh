@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "checked_at": "2026-12-17T17:00:02+08:00",
+  "date": "2026-12-18",
+  "checked_at": "2026-12-18T17:00:01+08:00",
   "providers_total": 17,
-  "alive_verified": 3,
+  "alive_verified": 4,
   "alive": 3,
   "alive_auth": 8,
-  "down": 3,
+  "down": 2,
   "unknown": 0,
   "keys_used": [
     "CF_ACCOUNT_ID",

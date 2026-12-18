@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17 17:00",
+ "date": "2026-12-18 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -26,11 +26,11 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-16T15:10:07.897Z",
+  "updated": "2026-12-17T10:50:12.230Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -94,7 +94,7 @@
    },
    {
     "id": "scaledown/toolcall:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 1000000,
@@ -110,7 +110,7 @@
    },
    {
     "id": "~recursive/flint-latest:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 262144,
@@ -205,7 +205,7 @@
   ],
   "cohere": [
    "alive_auth",
-   403
+   401
   ],
   "sambanova": [
    "alive",

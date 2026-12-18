@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-16T15:10:07.897Z",
-  "checked_at": "2026-12-17T17:00:02+08:00",
+  "source_updated_at": "2026-12-17T10:50:12.230Z",
+  "checked_at": "2026-12-18T17:00:01+08:00",
   "count": 17,
   "models": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -110,7 +110,7 @@
     },
     {
       "id": "scaledown/toolcall:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 1000000,
@@ -126,7 +126,7 @@
     },
     {
       "id": "~recursive/flint-latest:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 262144,
