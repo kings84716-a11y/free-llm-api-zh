@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-18T17:00:01+08:00",
-  "count": 17,
+  "checked_at": "2026-12-19T17:00:02+08:00",
+  "count": 18,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -68,6 +68,12 @@
       "name": "Free Models Router",
       "context": 200000,
       "modality": "text,image"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "context": 1048576,
+      "modality": "text"
     },
     {
       "id": "recursive/flint-v1.1:free",
