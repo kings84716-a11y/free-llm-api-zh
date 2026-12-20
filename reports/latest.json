@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19 17:00",
+ "date": "2026-12-20 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -27,7 +27,7 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-18T10:24:14.325Z",
+  "updated": "2026-12-19T09:54:26.534Z",
   "models": [
    {
     "id": "google/gemma-4-31b-it:free",
@@ -46,7 +46,23 @@
     "mod": "image,text,video"
    },
    {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text"
+   },
+   {
     "id": "z-ai/glm-5.3:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
+    "id": "prime-intellect/intellect-4:free",
     "health": "",
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
@@ -60,6 +76,14 @@
     "data_use": "may-train",
     "ctx": 256000,
     "mod": "text,audio,image,video"
+   },
+   {
+    "id": "nvidia/nemotron-3.5-lightning:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text"
    },
    {
     "id": "recursive/flint-v1.1:free",
@@ -76,14 +100,6 @@
     "data_use": "may-train",
     "ctx": 1000000,
     "mod": "text,image,video"
-   },
-   {
-    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "health": "",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": "may-train",
-    "ctx": 1000000,
-    "mod": "text"
    },
    {
     "id": "scaledown/toolcall-fast:free",
@@ -115,14 +131,6 @@
     "rate": "20 RPM · 50 RPD",
     "data_use": null,
     "ctx": 262144,
-    "mod": "text"
-   },
-   {
-    "id": "nvidia/nemotron-3.5-lightning:free",
-    "health": "",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": "may-train",
-    "ctx": 1000000,
     "mod": "text"
    },
    {
@@ -209,8 +217,8 @@
    403
   ],
   "sambanova": [
-   "http_err",
-   405
+   "alive",
+   200
   ],
   "mistral": [
    "alive_auth",

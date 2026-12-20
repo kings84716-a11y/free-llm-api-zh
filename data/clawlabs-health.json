@@ -1,8 +1,8 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-18T10:24:14.325Z",
-  "checked_at": "2026-12-19T17:00:02+08:00",
-  "count": 17,
+  "source_updated_at": "2026-12-19T09:54:26.534Z",
+  "checked_at": "2026-12-20T17:00:01+08:00",
+  "count": 18,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -90,6 +90,14 @@
       "rate": "anonymous tier (no key)",
       "data_use": null,
       "context_window": null,
+      "modalities": "text"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
       "modalities": "text"
     },
     {
