@@ -1,18 +1,17 @@
 {
- "built_at": "2026-12-21T09:01:41.060776",
- "count": 45,
+ "built_at": "2026-12-22T09:01:46.311102",
+ "count": 44,
  "stats": {
   "hf_total": 116,
   "hf_buckets": {
-   "avoid": 83,
-   "unverified": 22,
-   "tool_secondary": 25,
-   "can_try": 9,
-   "recommend": 2,
-   "hf_secondary": 25,
+   "unverified": 20,
+   "avoid": 90,
+   "tool_secondary": 23,
+   "can_try": 6,
+   "hf_secondary": 23,
    "hf_secondary_kept": 12
   },
-  "hf_selected": 23,
+  "hf_selected": 18,
   "hf_fallback": 0
  },
  "budget_basis": {
@@ -45,100 +44,42 @@
  "topics": [
   {
    "source": "HuggingFace",
-   "name": "bartowski/flintglass_PrismTool-Clean-4B-GGUF",
+   "name": "mradermacher/Mellora_Aurora_14b-i1-GGUF",
    "track": "16GB常驻模型",
-   "angle": "实测选手",
-   "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
    "tier": "primary",
    "hooks": [
     {
      "who": "16GB Mac 用户",
-     "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 49,
-   "bucket": "recommend",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_S",
-    "ctx_comfort_text": "64K 上下文",
-    "weight_gib": 2.374,
-    "ctx_comfort": 65536,
-    "peak_gib": 2.681,
-    "avail_gib": 6.7,
-    "margin_gib": 4.02,
-    "wired_headroom_gib": 9.32,
-    "state_gib": 0.057,
-    "verdict": "smooth",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 1.5GiB；MTP 1 层(+4.0KiB/tok KV)；KV 32.0KiB/tok→@8192 0.25GiB；SSM 状态 0.03GiB(float32)",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_S 2.37GiB + KV 0.25G@8K + 状态/附加 0.06G = 2.68GiB → 常驻余量 4.02GiB / wired 余 9.32GiB；预算候选，未实测"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "rising",
-   "storyboard_ref": null,
-   "values": "Q4_K_S 2.37GiB + KV 0.25G@8K + 状态/附加 0.06G = 2.68GiB → 常驻余量 4.02GiB / wired 余 9.32GiB；预算候选，未实测",
-   "next_check": [
-    "decode tok/s ≥20？（512 tok × 3 次取中位）",
-    "4K prompt prefill <60s？",
-    "8K 跑满 + Q4_K_S 档，peak RSS 对照 2.68GiB",
-    "挂机 8h（Chrome 10 tab + 终端）swap 增量 Δ <0.3GiB、memory_pressure 绿"
-   ],
-   "updated": "2026-12-13T09:23",
-   "url": "https://huggingface.co/bartowski/flintglass_PrismTool-Clean-4B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/starlight-mini-i1-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "实测选手",
-   "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页"
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
     },
     {
      "who": "选题跟风党",
      "hook": "热搜上的 Q2_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
     }
    ],
-   "score": 48,
-   "bucket": "recommend",
+   "score": 57,
+   "bucket": "can_try",
    "hw": {
     "ram_tier": 16,
     "backend": "llama.cpp",
     "daily_preset": "heavy",
     "quant": "Q2_K_S",
-    "ctx_comfort_text": "32K 上下文",
-    "weight_gib": 2.639,
-    "ctx_comfort": 32768,
-    "peak_gib": 3.077,
+    "ctx_comfort_text": "4K 上下文",
+    "weight_gib": 5.02,
+    "ctx_comfort": 4096,
+    "peak_gib": 6.27,
     "avail_gib": 6.7,
-    "margin_gib": 3.62,
-    "wired_headroom_gib": 8.92,
+    "margin_gib": 0.43,
+    "wired_headroom_gib": 5.73,
     "state_gib": 0.0,
-    "verdict": "smooth",
+    "verdict": "demo",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 1.8GiB；KV 56.0KiB/tok→@8192 0.44GiB",
+    "bottleneck": "权重 3.3GiB；KV 160.0KiB/tok→@8192 1.25GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "Q2_K_S 2.64GiB + KV 0.44G@8K + 状态/附加 0.00G = 3.08GiB → 常驻余量 3.62GiB / wired 余 8.92GiB；预算候选，未实测"
+     "4K 上下文（Q2_K_S 5.02GiB + KV @8K 1.25G 已超可用 6.70GiB）→ 短任务可试"
     ]
    },
    "claims_to_verify": [
@@ -149,280 +90,10 @@
    "claim_check": "pending",
    "urgency": "hot",
    "storyboard_ref": null,
-   "values": "Q2_K_S 2.64GiB + KV 0.44G@8K + 状态/附加 0.00G = 3.08GiB → 常驻余量 3.62GiB / wired 余 8.92GiB；预算候选，未实测",
-   "next_check": [
-    "decode tok/s ≥20？（512 tok × 3 次取中位）",
-    "4K prompt prefill <60s？",
-    "8K 跑满 + Q2_K_S 档，peak RSS 对照 3.08GiB",
-    "挂机 8h（Chrome 10 tab + 终端）swap 增量 Δ <0.3GiB、memory_pressure 绿"
-   ],
-   "updated": "2026-12-21T08:15",
-   "url": "https://huggingface.co/mradermacher/starlight-mini-i1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "bartowski/AlperKTS_KTS-Bilge-9B-Reasoning-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q3_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q3_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.322,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.447,
-    "avail_gib": 6.7,
-    "margin_gib": 1.25,
-    "wired_headroom_gib": 6.55,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 3.4GiB；KV 144.0KiB/tok→@8192 1.12GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q3_K_M 档常驻余量只剩 1.25GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q3_K_M 档常驻余量只剩 1.25GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+   "values": "4K 上下文（Q2_K_S 5.02GiB + KV @8K 1.25G 已超可用 6.70GiB）→ 短任务可试",
    "next_check": [],
-   "updated": "2026-12-15T07:54",
-   "url": "https://huggingface.co/bartowski/AlperKTS_KTS-Bilge-9B-Reasoning-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/infinite-lemonade-SLERP-7B-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.068,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.068,
-    "avail_gib": 6.7,
-    "margin_gib": 1.63,
-    "wired_headroom_gib": 6.93,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.5GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2026-12-21T07:07",
-   "url": "https://huggingface.co/mradermacher/infinite-lemonade-SLERP-7B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Yamshadowexperiment28M70.89-0.49-0.98-0.33-0.12-0.61-7B-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.068,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.068,
-    "avail_gib": 6.7,
-    "margin_gib": 1.63,
-    "wired_headroom_gib": 6.93,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.5GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2026-12-21T07:07",
-   "url": "https://huggingface.co/mradermacher/Yamshadowexperiment28M70.89-0.49-0.98-0.33-0.12-0.61-7B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/RedSage-Qwen3-8B-CFW-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "7K 上下文",
-    "weight_gib": 4.682,
-    "ctx_comfort": 7168,
-    "peak_gib": 5.807,
-    "avail_gib": 6.7,
-    "margin_gib": 0.89,
-    "wired_headroom_gib": 6.19,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 3.1GiB；KV 144.0KiB/tok→@8192 1.12GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "7K 上下文（Q4_K_M 4.68GiB + KV @8K 1.12G 已超可用 6.70GiB）→ 短任务可试"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "7K 上下文（Q4_K_M 4.68GiB + KV @8K 1.12G 已超可用 6.70GiB）→ 短任务可试",
-   "next_check": [],
-   "updated": "2026-12-21T08:15",
-   "url": "https://huggingface.co/mradermacher/RedSage-Qwen3-8B-CFW-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/K2S3-Mistral-7b-v1.50-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.153,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.153,
-    "avail_gib": 6.7,
-    "margin_gib": 1.55,
-    "wired_headroom_gib": 6.85,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.6GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.55GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.55GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2026-12-21T08:17",
-   "url": "https://huggingface.co/mradermacher/K2S3-Mistral-7b-v1.50-GGUF"
+   "updated": "2026-12-22T07:05",
+   "url": "https://huggingface.co/mradermacher/Mellora_Aurora_14b-i1-GGUF"
   },
   {
    "source": "HuggingFace",
@@ -585,7 +256,7 @@
   },
   {
    "source": "HuggingFace",
-   "name": "bartowski/Akahsizrr_voltron-1.3-mini-GGUF",
+   "name": "mradermacher/Dolphin3.0-Qwen2.5-3b-i1-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -597,30 +268,30 @@
     },
     {
      "who": "选题跟风党",
-     "hook": "热搜上的 Q3_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+     "hook": "热搜上的 Q2_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
     }
    ],
-   "score": 40,
+   "score": 48,
    "bucket": "can_try",
    "hw": {
     "ram_tier": 16,
     "backend": "llama.cpp",
     "daily_preset": "heavy",
-    "quant": "Q3_K_M",
+    "quant": "Q2_K_S",
     "ctx_comfort_text": "64K 上下文",
-    "weight_gib": 0.926,
+    "weight_gib": 1.116,
     "ctx_comfort": 65536,
-    "peak_gib": 1.098,
+    "peak_gib": 1.397,
     "avail_gib": 6.7,
-    "margin_gib": 5.6,
-    "wired_headroom_gib": 10.9,
+    "margin_gib": 5.3,
+    "wired_headroom_gib": 10.6,
     "state_gib": 0.0,
     "verdict": "smooth",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 0.7GiB；KV 22.0KiB/tok→@8192 0.17GiB",
+    "bottleneck": "权重 0.7GiB；KV 36.0KiB/tok→@8192 0.28GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "体积 0.93GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+     "体积 1.12GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
     ]
    },
    "claims_to_verify": [
@@ -629,12 +300,65 @@
     "swap_delta_8h"
    ],
    "claim_check": "pending",
-   "urgency": "rising",
+   "urgency": "hot",
    "storyboard_ref": null,
-   "values": "体积 0.93GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "values": "体积 1.12GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
    "next_check": [],
-   "updated": "2026-12-13T09:29",
-   "url": "https://huggingface.co/bartowski/Akahsizrr_voltron-1.3-mini-GGUF"
+   "updated": "2026-12-22T06:29",
+   "url": "https://huggingface.co/mradermacher/Dolphin3.0-Qwen2.5-3b-i1-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/K2-Horizon-0.9B-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 0.62,
+    "ctx_comfort": 65536,
+    "peak_gib": 1.058,
+    "avail_gib": 6.7,
+    "margin_gib": 5.64,
+    "wired_headroom_gib": 10.94,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 0.4GiB；KV 56.0KiB/tok→@8192 0.44GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 0.62GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 0.62GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2026-12-22T07:35",
+   "url": "https://huggingface.co/mradermacher/K2-Horizon-0.9B-GGUF"
   },
   {
    "source": "HuggingFace",
@@ -659,8 +383,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 16565,
-   "downloads": 3420061,
+   "likes": 16720,
+   "downloads": 3497587,
    "updated": "",
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
@@ -687,10 +411,38 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 9174,
-   "downloads": 1069100,
+   "likes": 9247,
+   "downloads": 1048350,
    "updated": "",
    "url": "https://huggingface.co/facebook/sam3"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "MiniMaxAI/MiniMax-H3",
+   "track": "AI视频/生成",
+   "angle": "本地生成视频",
+   "hook": "本地跑 AI 视频（含音画同步）：这个新模型的真实门槛在哪",
+   "tier": "secondary",
+   "tool_position": "tool:video",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:video",
+    "reasons": [
+     "pipeline=image-text-to-video → 工具位（视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 7602,
+   "downloads": 6902210,
+   "updated": "",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
   },
   {
    "source": "HuggingFace",
@@ -715,8 +467,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 6202,
-   "downloads": 4916806,
+   "likes": 6263,
+   "downloads": 4921259,
    "updated": "",
    "url": "https://huggingface.co/pyannote/speaker-diarization-community-1"
   },
@@ -743,8 +495,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 5427,
-   "downloads": 1016714,
+   "likes": 5492,
+   "downloads": 1026350,
    "updated": "",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
   },
@@ -771,8 +523,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 3668,
-   "downloads": 585242,
+   "likes": 3739,
+   "downloads": 588893,
    "updated": "",
    "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m"
   },
@@ -785,7 +537,7 @@
    "tier": "secondary",
    "tool_position": "tool:image",
    "bucket": "avoid",
-   "score": 44,
+   "score": 45,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:image",
@@ -799,8 +551,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1464,
-   "downloads": 492524,
+   "likes": 1539,
+   "downloads": 509410,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
@@ -827,8 +579,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1443,
-   "downloads": 10321,
+   "likes": 1478,
+   "downloads": 10746,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
   },
@@ -841,7 +593,7 @@
    "tier": "secondary",
    "tool_position": "tool:audio",
    "bucket": "avoid",
-   "score": 42,
+   "score": 43,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:audio",
@@ -855,26 +607,26 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1292,
-   "downloads": 11706,
+   "likes": 1338,
+   "downloads": 12592,
    "updated": "",
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   },
   {
    "source": "HuggingFace",
-   "name": "CohereLabs/cohere-transcribe-2.0",
-   "track": "AI语音/音频",
-   "angle": "本地语音",
-   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "name": "apple/FLiTo",
+   "track": "AI工具位",
+   "angle": "工具位模型",
+   "hook": "工具位模型（不是对话助手）：它的真实用途和部署账",
    "tier": "secondary",
-   "tool_position": "tool:audio",
+   "tool_position": "tool:other",
    "bucket": "avoid",
-   "score": 42,
+   "score": 27,
    "hw": {
     "ram_tier": 16,
-    "pipeline_class": "tool:audio",
+    "pipeline_class": "tool:other",
     "reasons": [
-     "pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+     "pipeline=image-to-3d → 工具位（其它工具），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
     ],
     "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
    },
@@ -883,10 +635,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1261,
-   "downloads": 47635,
+   "likes": 790,
+   "downloads": 0,
    "updated": "",
-   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+   "url": "https://huggingface.co/apple/FLiTo"
   },
   {
    "source": "HuggingFace",
@@ -911,38 +663,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 713,
-   "downloads": 5021,
+   "likes": 753,
+   "downloads": 5267,
    "updated": "",
    "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "apple/FLiTo",
-   "track": "AI工具位",
-   "angle": "工具位模型",
-   "hook": "工具位模型（不是对话助手）：它的真实用途和部署账",
-   "tier": "secondary",
-   "tool_position": "tool:other",
-   "bucket": "avoid",
-   "score": 26,
-   "hw": {
-    "ram_tier": 16,
-    "pipeline_class": "tool:other",
-    "reasons": [
-     "pipeline=image-to-3d → 工具位（其它工具），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
-    ],
-    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
-   },
-   "claims_to_verify": [
-    "tool_pipeline_mem",
-    "quality_sample"
-   ],
-   "claim_check": "pending",
-   "likes": 667,
-   "downloads": 0,
-   "updated": "",
-   "url": "https://huggingface.co/apple/FLiTo"
   },
   {
    "source": "HuggingFace",
@@ -953,7 +677,7 @@
    "tier": "secondary",
    "tool_position": "tool:other",
    "bucket": "avoid",
-   "score": 24,
+   "score": 25,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:other",
@@ -967,87 +691,43 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 468,
-   "downloads": 2030,
+   "likes": 513,
+   "downloads": 2222,
    "updated": "",
    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
   },
   {
    "source": "GitHub",
-   "name": "lymvista/DeskDive",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "name": "yushu-ing/MacOverseas",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
    "score": 5,
-   "stars": 4681,
-   "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/lymvista/DeskDive"
-  },
-  {
-   "source": "GitHub",
-   "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 5,
-   "stars": 1215,
-   "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.i",
-   "updated": "2026-12-15",
-   "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator"
-  },
-  {
-   "source": "GitHub",
-   "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-   "track": "无审查模型",
-   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
-   "score": 5,
-   "stars": 1193,
-   "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.i",
-   "updated": "2026-12-15",
-   "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"
-  },
-  {
-   "source": "GitHub",
-   "name": "icodehq/icode-dive",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 5,
-   "stars": 574,
-   "desc": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
-   "updated": "2026-12-15",
-   "url": "https://github.com/icodehq/icode-dive"
-  },
-  {
-   "source": "GitHub",
-   "name": "EschatiaLabs/localdive",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 5,
-   "stars": 545,
-   "desc": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows an",
-   "updated": "2026-12-15",
-   "url": "https://github.com/EschatiaLabs/localdive"
-  },
-  {
-   "source": "GitHub",
-   "name": "zhbozkurt/toon-boom-harmony-24-advanced",
-   "track": "AI 3D/动画",
-   "hook": "一句话生成3D/动画，开源新玩家",
-   "score": 5,
-   "stars": 398,
-   "desc": "Toon Boom Animation's Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformation rigs and bitmap drawing tools, licensed for Windows workstations.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced"
-  },
-  {
-   "source": "GitHub",
-   "name": "huizhi-ai/AI-IAM",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 5,
-   "stars": 904,
-   "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "stars": 1335,
+   "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
    "updated": "2026-12-16",
-   "url": "https://github.com/huizhi-ai/AI-IAM"
+   "url": "https://github.com/yushu-ing/MacOverseas"
+  },
+  {
+   "source": "GitHub",
+   "name": "xuliang2024/lowb",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 5,
+   "stars": 939,
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+   "updated": "2026-12-16",
+   "url": "https://github.com/xuliang2024/lowb"
+  },
+  {
+   "source": "GitHub",
+   "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "track": "AI视频/数字人",
+   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
+   "score": 5,
+   "stars": 2227,
+   "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+   "updated": "2026-12-17",
+   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
   },
   {
    "source": "GitHub",
@@ -1055,7 +735,7 @@
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 5,
-   "stars": 1230,
+   "stars": 1318,
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
    "updated": "2026-12-17",
    "url": "https://github.com/web-casa/divemakeup"
@@ -1066,7 +746,7 @@
    "track": "无审查模型",
    "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 5,
-   "stars": 1213,
+   "stars": 1300,
    "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/",
    "updated": "2026-12-17",
    "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
@@ -1077,32 +757,21 @@
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
    "score": 5,
-   "stars": 1210,
+   "stars": 1295,
    "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
    "updated": "2026-12-17",
    "url": "https://github.com/arkanapatrick/AI-Waifu-Generator"
   },
   {
    "source": "GitHub",
-   "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "name": "AlibabaResearch/SparkDiffusion",
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 5,
-   "stars": 1175,
-   "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+   "stars": 428,
+   "desc": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX ",
    "updated": "2026-12-17",
-   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
-  },
-  {
-   "source": "GitHub",
-   "name": "Bndrwe/bob",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 5,
-   "stars": 2587,
-   "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
-   "updated": "2026-12-18",
-   "url": "https://github.com/Bndrwe/bob"
+   "url": "https://github.com/AlibabaResearch/SparkDiffusion"
   },
   {
    "source": "GitHub",
@@ -1117,36 +786,36 @@
   },
   {
    "source": "GitHub",
+   "name": "V3sr/chonk.cpp",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 5,
+   "stars": 319,
+   "desc": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+   "updated": "2026-12-18",
+   "url": "https://github.com/V3sr/chonk.cpp"
+  },
+  {
+   "source": "GitHub",
    "name": "Sudhendra/pretrain-index",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 5,
-   "stars": 1338,
+   "stars": 1701,
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "updated": "2026-12-19",
    "url": "https://github.com/Sudhendra/pretrain-index"
   },
   {
    "source": "GitHub",
-   "name": "Valen-Team/open-skydive",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 4,
-   "stars": 526,
-   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/Valen-Team/open-skydive"
-  },
-  {
-   "source": "GitHub",
-   "name": "xuliang2024/lowb",
+   "name": "huizhi-ai/AI-IAM",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 4,
-   "stars": 876,
-   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+   "stars": 864,
+   "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "updated": "2026-12-16",
-   "url": "https://github.com/xuliang2024/lowb"
+   "url": "https://github.com/huizhi-ai/AI-IAM"
   },
   {
    "source": "GitHub",
@@ -1154,54 +823,54 @@
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
    "score": 4,
-   "stars": 495,
+   "stars": 371,
    "desc": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.co",
    "updated": "2026-12-17",
    "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator"
   },
   {
    "source": "GitHub",
-   "name": "bharinosha/stock-research",
+   "name": "ndragun92/gamedev-craft",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 4,
+   "stars": 301,
+   "desc": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+   "updated": "2026-12-17",
+   "url": "https://github.com/ndragun92/gamedev-craft"
+  },
+  {
+   "source": "GitHub",
+   "name": "ubaada/kimodo-qwen-adapter",
+   "track": "AI 3D/动画",
+   "hook": "一句话生成3D/动画，开源新玩家",
+   "score": 4,
+   "stars": 335,
+   "desc": "An adapter for Qwen 0.6b to use it with Nvidia's kimodo model to generate animations for 3d humanoid figures. Replaces the unnecessarily large llama 8b model. Script for inference and retargeting.",
+   "updated": "2026-12-18",
+   "url": "https://github.com/ubaada/kimodo-qwen-adapter"
+  },
+  {
+   "source": "GitHub",
+   "name": "zhu-j-faceonlive/Chotu-TTS",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
+   "score": 4,
+   "stars": 235,
+   "desc": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+   "updated": "2026-12-20",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+  },
+  {
+   "source": "GitHub",
+   "name": "MiG-NJU/MiniSkydive",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 3,
-   "stars": 399,
-   "desc": "stock research — open-source AI agent skills for stock analysis, options research and financial research.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/bharinosha/stock-research"
-  },
-  {
-   "source": "GitHub",
-   "name": "mergesun2005/arturia-efx-fragments",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 3,
-   "stars": 399,
-   "desc": "For sound designers and electronic musicians, Arturia Efx Fragments is the granular effect plugin that reshapes samples into evolving textures and rhythmic grains.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/mergesun2005/arturia-efx-fragments"
-  },
-  {
-   "source": "GitHub",
-   "name": "best-deep-sand-402/topaz-gigapixel-ai-7",
-   "track": "AI图像/老照片修复",
-   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
-   "score": 3,
-   "stars": 398,
-   "desc": "Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resolution photos at higher pixel counts with detail recovery and batch processing.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7"
-  },
-  {
-   "source": "GitHub",
-   "name": "Limaramon/reason-studios-reason",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 3,
-   "stars": 398,
-   "desc": "Reason is a modular DAW for Windows that lets producers build virtual racks of instruments and effects and route them into a mix.",
-   "updated": "2026-12-15",
-   "url": "https://github.com/Limaramon/reason-studios-reason"
+   "stars": 596,
+   "desc": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "updated": "2026-12-16",
+   "url": "https://github.com/MiG-NJU/MiniSkydive"
   },
   {
    "source": "GitHub",
@@ -1209,10 +878,109 @@
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 3,
-   "stars": 529,
+   "stars": 559,
    "desc": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking hea",
    "updated": "2026-12-16",
    "url": "https://github.com/alesha-pro/weird-silicon"
+  },
+  {
+   "source": "GitHub",
+   "name": "tu95/Skypro",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 3,
+   "stars": 324,
+   "desc": "Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)",
+   "updated": "2026-12-16",
+   "url": "https://github.com/tu95/Skypro"
+  },
+  {
+   "source": "GitHub",
+   "name": "yyexee/dsh-go",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 3,
+   "stars": 393,
+   "desc": "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.",
+   "updated": "2026-12-18",
+   "url": "https://github.com/yyexee/dsh-go"
+  },
+  {
+   "source": "GitHub",
+   "name": "andrianapoplavskaya923-arch/ai-video-training",
+   "track": "无审查模型",
+   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
+   "score": 3,
+   "stars": 370,
+   "desc": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator.   https://huggingface.co/ai-porn-generator-tool.",
+   "updated": "2026-12-19",
+   "url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training"
+  },
+  {
+   "source": "GitHub",
+   "name": "witnesstodark/broken-sky",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 2,
+   "stars": 296,
+   "desc": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+   "updated": "2026-12-16",
+   "url": "https://github.com/witnesstodark/broken-sky"
+  },
+  {
+   "source": "GitHub",
+   "name": "LarryWg/freedive",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 248,
+   "desc": "An open-source Skydive alternative for Android.",
+   "updated": "2026-12-16",
+   "url": "https://github.com/LarryWg/freedive"
+  },
+  {
+   "source": "GitHub",
+   "name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 292,
+   "desc": "Vehicle and License Plate Recognition(ALPR/ANPR) SDK for Android, iOS, Flutter, React-Native, .NET-MAUI, Ionic-Cordova",
+   "updated": "2026-12-18",
+   "url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS"
+  },
+  {
+   "source": "GitHub",
+   "name": "Taichu-AI/ZDTaichu5.1-4B",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 273,
+   "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "updated": "2026-12-18",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+  },
+  {
+   "source": "GitHub",
+   "name": "nekt0/free-trading-apis",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 2,
+   "stars": 269,
+   "desc": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
+   "updated": "2026-12-18",
+   "url": "https://github.com/nekt0/free-trading-apis"
+  },
+  {
+   "source": "GitHub",
+   "name": "Destroyerterbarn/PClabs",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 2,
+   "stars": 273,
+   "desc": "",
+   "updated": "2026-12-21",
+   "url": "https://github.com/Destroyerterbarn/PClabs"
   }
  ]
 }
