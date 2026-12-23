@@ -1,6 +1,6 @@
 {
   "fetched": true,
-  "checked_at": "2026-12-22T17:00:01+08:00",
+  "checked_at": "2026-12-23T17:00:02+08:00",
   "count": 18,
   "models": [
     {
@@ -70,6 +70,12 @@
       "modality": "text,image"
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context": 1048576,
+      "modality": "text,image"
+    },
+    {
       "id": "prime-intellect/intellect-4:free",
       "name": "Prime Intellect: INTELLECT-4 (free)",
       "context": 1048576,
@@ -79,12 +85,6 @@
       "id": "recursive/flint-v1.1:free",
       "name": "Recursive: Flint 1.1 (free)",
       "context": 262144,
-      "modality": "text"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "context": 100000,
       "modality": "text"
     },
     {
