@@ -1,7 +1,7 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-22T11:08:26.540Z",
-  "checked_at": "2026-12-23T17:00:02+08:00",
+  "source_updated_at": "2026-12-23T11:15:15.784Z",
+  "checked_at": "2026-12-24T17:00:01+08:00",
   "count": 18,
   "models": [
     {
@@ -85,6 +85,14 @@
       "modalities": "text,image,video"
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text,image"
+    },
+    {
       "id": "pollinations/openai-fast",
       "health": "",
       "rate": "anonymous tier (no key)",
@@ -102,18 +110,10 @@
     },
     {
       "id": "recursive/flint-v1.1:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
-      "modalities": "text"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "health": "",
-      "rate": "20 RPM · 50 RPD",
-      "data_use": null,
-      "context_window": 100000,
       "modalities": "text"
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "id": "~recursive/flint-latest:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": null,
       "context_window": 262144,

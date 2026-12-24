@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-23T17:00:49+0800",
+ "checked_at": "2026-12-24T17:00:45+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
    "name": "AMD Token Lab (Global)",
    "free_model_count": 8,
    "sample_models": [
-    "MiniCPM-V-4.7-35B-A3B",
-    "DeepSeek-V4.1-Flash",
-    "Gemma-4-31B-IT",
+    "Qwen3.8-27B",
     "MiniCPM5-2B",
-    "DeepSeek-V4-Flash"
+    "Qwen4-35B-A3B",
+    "DeepSeek-V4-Flash",
+    "Gemma-4-31B-IT"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -43,9 +43,9 @@
    "name": "InferAll",
    "free_model_count": 3,
    "sample_models": [
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia/nemotron-3-ultra-550b-a55b",
-    "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "nvidia/nemotron-3-ultra-550b-a55b"
    ],
    "api_base": "https://api.inferall.ai/v1",
    "env_var": [
@@ -60,8 +60,8 @@
    "name": "Eden AI",
    "free_model_count": 2,
    "sample_models": [
-    "command-a-vision-07-2025",
-    "command-a-translate-08-2025"
+    "command-a-translate-08-2025",
+    "command-a-vision-07-2025"
    ],
    "api_base": "https://api.edenai.run/v3",
    "env_var": [
@@ -110,5 +110,5 @@
  },
  "openrouter_free_total": 18,
  "clawlabs_total": 18,
- "clawlabs_healthy": 2
+ "clawlabs_healthy": 4
 }
