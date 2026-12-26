@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-25T17:00:49+0800",
+ "checked_at": "2026-12-26T17:00:47+0800",
  "new_providers": [
   {
    "candidate_id": "amd-tokenlab",
    "name": "AMD Token Lab (Global)",
    "free_model_count": 8,
    "sample_models": [
-    "Qwen4-35B-A3B",
-    "MiniCPM5-2B",
     "DeepSeek-V4-Flash",
-    "MiniCPM-V-4.7-1B",
-    "MiniCPM-V-4.7-35B-A3B"
+    "MiniCPM5-2B",
+    "MiniCPM-V-4.7-35B-A3B",
+    "Gemma-4-31B-IT",
+    "MiniCPM-V-4.7-1B"
    ],
    "api_base": "https://api.tokenlab.amd.com/v1",
    "env_var": [
@@ -43,9 +43,9 @@
    "name": "InferAll",
    "free_model_count": 3,
    "sample_models": [
-    "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "nvidia/nemotron-3-ultra-550b-a55b"
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b"
    ],
    "api_base": "https://api.inferall.ai/v1",
    "env_var": [
@@ -106,7 +106,9 @@
  "sources_status": {
   "models.dev": "ok",
   "openrouter": "ok",
-  "clawlabs": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+  "clawlabs": "ok"
  },
- "openrouter_free_total": 18
+ "openrouter_free_total": 18,
+ "clawlabs_total": 18,
+ "clawlabs_healthy": 5
 }

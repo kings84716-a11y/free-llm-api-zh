@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25 17:00",
+ "date": "2026-12-26 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -26,7 +26,155 @@
   "free_used": 0,
   "free_limit": 1000
  },
- "clawlabs": [],
+ "clawlabs": {
+  "updated": "2026-12-25T11:23:28.126Z",
+  "models": [
+   {
+    "id": "google/gemma-4-31b-it:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 262144,
+    "mod": "image,text,video"
+   },
+   {
+    "id": "google/gemma-4-26b-a4b-it:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 262144,
+    "mod": "image,text,video"
+   },
+   {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text"
+   },
+   {
+    "id": "z-ai/glm-5.3:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
+    "id": "prime-intellect/intellect-4:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
+    "id": "nvidia/nemotron-3.5-lightning:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text"
+   },
+   {
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 256000,
+    "mod": "text,audio,image,video"
+   },
+   {
+    "id": "recursive/flint-v1.1:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 262144,
+    "mod": "text"
+   },
+   {
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text,image,video"
+   },
+   {
+    "id": "particle-ai/particle-1:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text,image"
+   },
+   {
+    "id": "scaledown/toolcall:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1000000,
+    "mod": "text"
+   },
+   {
+    "id": "~z-ai/glm-latest:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
+    "id": "~recursive/flint-latest:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": null,
+    "ctx": 262144,
+    "mod": "text"
+   },
+   {
+    "id": "liquid/lfm-3-1.7b:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 262144,
+    "mod": "text"
+   },
+   {
+    "id": "google/lyria-4",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 1048576,
+    "mod": "text,audio"
+   },
+   {
+    "id": "google/lyria-3-pro-preview",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 1048576,
+    "mod": "text,image,audio"
+   },
+   {
+    "id": "google/lyria-3-clip-preview",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 1048576,
+    "mod": "text,image,audio"
+   },
+   {
+    "id": "pollinations/openai-fast",
+    "health": "",
+    "rate": "anonymous tier (no key)",
+    "data_use": null,
+    "ctx": null,
+    "mod": "text"
+   }
+  ]
+ },
  "providers_alive": {
   "openrouter": [
    "alive",

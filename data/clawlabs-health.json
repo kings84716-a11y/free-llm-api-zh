@@ -1,6 +1,152 @@
 {
-  "fetched": false,
-  "error": "BadJSON: Expecting value: line 2 column 1 (char 1)",
-  "checked_at": "2026-12-25T17:00:02+08:00",
-  "models": []
+  "fetched": true,
+  "source_updated_at": "2026-12-25T11:23:28.126Z",
+  "checked_at": "2026-12-26T17:00:01+08:00",
+  "count": 18,
+  "models": [
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "health": "ok",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 262144,
+      "modalities": "image,text,video"
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "health": "ok",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 262144,
+      "modalities": "image,text,video"
+    },
+    {
+      "id": "google/lyria-3-clip-preview",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 1048576,
+      "modalities": "text,image,audio"
+    },
+    {
+      "id": "google/lyria-3-pro-preview",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 1048576,
+      "modalities": "text,image,audio"
+    },
+    {
+      "id": "google/lyria-4",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 1048576,
+      "modalities": "text,audio"
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "may-train",
+      "context_window": 262144,
+      "modalities": "text"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "may-train",
+      "context_window": 256000,
+      "modalities": "text,audio,image,video"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "may-train",
+      "context_window": 1000000,
+      "modalities": "text"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "may-train",
+      "context_window": 1000000,
+      "modalities": "text"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "may-train",
+      "context_window": 1000000,
+      "modalities": "text,image,video"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text,image"
+    },
+    {
+      "id": "pollinations/openai-fast",
+      "health": "",
+      "rate": "anonymous tier (no key)",
+      "data_use": null,
+      "context_window": null,
+      "modalities": "text"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text"
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "health": "ok",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": "no-training",
+      "context_window": 262144,
+      "modalities": "text"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "health": "ok",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1000000,
+      "modalities": "text"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "health": "ok",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 262144,
+      "modalities": "text"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "health": "",
+      "rate": "20 RPM · 50 RPD",
+      "data_use": null,
+      "context_window": 1048576,
+      "modalities": "text"
+    }
+  ]
 }
