@@ -1,18 +1,17 @@
 {
- "built_at": "2026-12-28T09:01:48.815134",
- "count": 38,
+ "built_at": "2026-12-29T09:01:35.483124",
+ "count": 35,
  "stats": {
   "hf_total": 117,
   "hf_buckets": {
-   "avoid": 87,
-   "unverified": 24,
-   "tool_secondary": 24,
-   "can_try": 4,
-   "recommend": 2,
-   "hf_secondary": 24,
+   "avoid": 95,
+   "tool_secondary": 27,
+   "unverified": 19,
+   "can_try": 3,
+   "hf_secondary": 27,
    "hf_secondary_kept": 12
   },
-  "hf_selected": 18,
+  "hf_selected": 15,
   "hf_fallback": 0
  },
  "budget_basis": {
@@ -43,122 +42,6 @@
   }
  },
  "topics": [
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Evaryx-Vortex-Coder-7B-i1-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "实测选手",
-   "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q2_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 51,
-   "bucket": "recommend",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q2_K_S",
-    "ctx_comfort_text": "32K 上下文",
-    "weight_gib": 2.639,
-    "ctx_comfort": 32768,
-    "peak_gib": 3.077,
-    "avail_gib": 6.7,
-    "margin_gib": 3.62,
-    "wired_headroom_gib": 8.92,
-    "state_gib": 0.0,
-    "verdict": "smooth",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 1.8GiB；KV 56.0KiB/tok→@8192 0.44GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q2_K_S 2.64GiB + KV 0.44G@8K + 状态/附加 0.00G = 3.08GiB → 常驻余量 3.62GiB / wired 余 8.92GiB；预算候选，未实测"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q2_K_S 2.64GiB + KV 0.44G@8K + 状态/附加 0.00G = 3.08GiB → 常驻余量 3.62GiB / wired 余 8.92GiB；预算候选，未实测",
-   "next_check": [
-    "decode tok/s ≥20？（512 tok × 3 次取中位）",
-    "4K prompt prefill <60s？",
-    "8K 跑满 + Q2_K_S 档，peak RSS 对照 3.08GiB",
-    "挂机 8h（Chrome 10 tab + 终端）swap 增量 Δ <0.3GiB、memory_pressure 绿"
-   ],
-   "updated": "2026-12-28T03:58",
-   "url": "https://huggingface.co/mradermacher/Evaryx-Vortex-Coder-7B-i1-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Hamanasu-4B-Instruct-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "实测选手",
-   "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "16GB Mac 到底能挂哪个大模型？这个 24 小时常驻不换页"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 48,
-   "bucket": "recommend",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "16K 上下文",
-    "weight_gib": 2.587,
-    "ctx_comfort": 16384,
-    "peak_gib": 3.587,
-    "avail_gib": 6.7,
-    "margin_gib": 3.11,
-    "wired_headroom_gib": 8.41,
-    "state_gib": 0.0,
-    "verdict": "smooth",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 1.7GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 2.59GiB + KV 1.00G@8K + 状态/附加 0.00G = 3.59GiB → 常驻余量 3.11GiB / wired 余 8.41GiB；预算候选，未实测"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 2.59GiB + KV 1.00G@8K + 状态/附加 0.00G = 3.59GiB → 常驻余量 3.11GiB / wired 余 8.41GiB；预算候选，未实测",
-   "next_check": [
-    "decode tok/s ≥20？（512 tok × 3 次取中位）",
-    "4K prompt prefill <60s？",
-    "8K 跑满 + Q4_K_M 档，peak RSS 对照 3.59GiB",
-    "挂机 8h（Chrome 10 tab + 终端）swap 增量 Δ <0.3GiB、memory_pressure 绿"
-   ],
-   "updated": "2026-12-28T02:55",
-   "url": "https://huggingface.co/mradermacher/Hamanasu-4B-Instruct-GGUF"
-  },
   {
    "source": "HuggingFace",
    "name": "bartowski/OPENZEKA_OpenZeka-Bilge-9B-V1.0-GGUF",
@@ -214,60 +97,7 @@
   },
   {
    "source": "HuggingFace",
-   "name": "mradermacher/YamshadowInex12_Experiment28Neuralsirkrishna-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.068,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.068,
-    "avail_gib": 6.7,
-    "margin_gib": 1.63,
-    "wired_headroom_gib": 6.93,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.5GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2026-12-28T01:44",
-   "url": "https://huggingface.co/mradermacher/YamshadowInex12_Experiment28Neuralsirkrishna-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/Kimina-Prover-Distill-1.7B-GGUF",
+   "name": "mradermacher/lexi-1.6B-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -289,20 +119,20 @@
     "backend": "llama.cpp",
     "daily_preset": "heavy",
     "quant": "Q4_K_M",
-    "ctx_comfort_text": "32K 上下文",
-    "weight_gib": 1.194,
-    "ctx_comfort": 32768,
-    "peak_gib": 2.069,
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 0.967,
+    "ctx_comfort": 65536,
+    "peak_gib": 1.201,
     "avail_gib": 6.7,
-    "margin_gib": 4.63,
-    "wired_headroom_gib": 9.93,
+    "margin_gib": 5.5,
+    "wired_headroom_gib": 10.8,
     "state_gib": 0.0,
     "verdict": "smooth",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 0.8GiB；KV 112.0KiB/tok→@8192 0.88GiB",
+    "bottleneck": "权重 0.7GiB；KV 30.0KiB/tok→@8192 0.23GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "体积 1.19GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+     "体积 0.97GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
     ]
    },
    "claims_to_verify": [
@@ -313,14 +143,14 @@
    "claim_check": "pending",
    "urgency": "hot",
    "storyboard_ref": null,
-   "values": "体积 1.19GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "values": "体积 0.97GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
    "next_check": [],
-   "updated": "2026-12-28T05:12",
-   "url": "https://huggingface.co/mradermacher/Kimina-Prover-Distill-1.7B-GGUF"
+   "updated": "2026-12-29T06:39",
+   "url": "https://huggingface.co/mradermacher/lexi-1.6B-GGUF"
   },
   {
    "source": "HuggingFace",
-   "name": "mradermacher/bling-1b-0.1-GGUF",
+   "name": "mradermacher/lexi-1.6B-i1-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -332,7 +162,7 @@
     },
     {
      "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+     "hook": "热搜上的 Q2_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
     }
    ],
    "score": 48,
@@ -341,21 +171,21 @@
     "ram_tier": 16,
     "backend": "llama.cpp",
     "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "32K 上下文",
-    "weight_gib": 0.613,
-    "ctx_comfort": 32768,
-    "peak_gib": 1.613,
+    "quant": "Q2_K_S",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 0.625,
+    "ctx_comfort": 65536,
+    "peak_gib": 0.859,
     "avail_gib": 6.7,
-    "margin_gib": 5.09,
-    "wired_headroom_gib": 10.39,
+    "margin_gib": 5.84,
+    "wired_headroom_gib": 11.14,
     "state_gib": 0.0,
     "verdict": "smooth",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 0.4GiB；KV 128.0KiB/tok→@8192 1.00GiB",
+    "bottleneck": "权重 0.4GiB；KV 30.0KiB/tok→@8192 0.23GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "体积 0.61GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+     "体积 0.62GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
     ]
    },
    "claims_to_verify": [
@@ -366,10 +196,10 @@
    "claim_check": "pending",
    "urgency": "hot",
    "storyboard_ref": null,
-   "values": "体积 0.61GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "values": "体积 0.62GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
    "next_check": [],
-   "updated": "2026-12-28T05:14",
-   "url": "https://huggingface.co/mradermacher/bling-1b-0.1-GGUF"
+   "updated": "2026-12-29T06:44",
+   "url": "https://huggingface.co/mradermacher/lexi-1.6B-i1-GGUF"
   },
   {
    "source": "HuggingFace",
@@ -394,8 +224,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 17652,
-   "downloads": 3776294,
+   "likes": 17848,
+   "downloads": 3805272,
    "updated": "",
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
@@ -422,8 +252,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 9661,
-   "downloads": 923622,
+   "likes": 9762,
+   "downloads": 913408,
    "updated": "",
    "url": "https://huggingface.co/facebook/sam3"
   },
@@ -450,8 +280,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 7791,
-   "downloads": 6863263,
+   "likes": 7847,
+   "downloads": 7037897,
    "updated": "",
    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
   },
@@ -478,8 +308,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 6083,
-   "downloads": 1174928,
+   "likes": 6203,
+   "downloads": 1201732,
    "updated": "",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
   },
@@ -506,10 +336,38 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 4071,
-   "downloads": 568971,
+   "likes": 4152,
+   "downloads": 571187,
    "updated": "",
    "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "track": "AI图像/生成",
+   "angle": "本地出图",
+   "hook": "本地出图新模型：显存账 + 出图质量一次看清",
+   "tier": "secondary",
+   "tool_position": "tool:image",
+   "bucket": "avoid",
+   "score": 55,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:image",
+    "reasons": [
+     "pipeline=text-to-image → 工具位（图像/视频），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 2521,
+   "downloads": 1978516,
+   "updated": "",
+   "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
   },
   {
    "source": "HuggingFace",
@@ -520,7 +378,7 @@
    "tier": "secondary",
    "tool_position": "tool:image",
    "bucket": "avoid",
-   "score": 49,
+   "score": 50,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:image",
@@ -534,8 +392,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1919,
-   "downloads": 613972,
+   "likes": 2006,
+   "downloads": 634052,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
   },
@@ -562,10 +420,38 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1118,
-   "downloads": 102513,
+   "likes": 1189,
+   "downloads": 105671,
    "updated": "",
    "url": "https://huggingface.co/apple/FLiTo"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "neuphonic/neutts-mini-1",
+   "track": "AI语音/音频",
+   "angle": "本地语音",
+   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "tier": "secondary",
+   "tool_position": "tool:audio",
+   "bucket": "avoid",
+   "score": 36,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:audio",
+    "reasons": [
+     "pipeline=text-to-speech → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 650,
+   "downloads": 11747,
+   "updated": "",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1"
   },
   {
    "source": "HuggingFace",
@@ -590,8 +476,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 511,
-   "downloads": 739053,
+   "likes": 554,
+   "downloads": 835533,
    "updated": "",
    "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3"
   },
@@ -604,7 +490,7 @@
    "tier": "secondary",
    "tool_position": "tool:audio",
    "bucket": "avoid",
-   "score": 27,
+   "score": 32,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:audio",
@@ -618,7 +504,7 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 764,
+   "likes": 1296,
    "downloads": 0,
    "updated": "",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR"
@@ -646,110 +532,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 504,
-   "downloads": 3242,
+   "likes": 548,
+   "downloads": 3385,
    "updated": "",
    "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "facebook/DeFormer",
-   "track": "AI语音/音频",
-   "angle": "本地语音",
-   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
-   "tier": "secondary",
-   "tool_position": "tool:audio",
-   "bucket": "avoid",
-   "score": 24,
-   "hw": {
-    "ram_tier": 16,
-    "pipeline_class": "tool:audio",
-    "reasons": [
-     "pipeline=audio-to-audio → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
-    ],
-    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
-   },
-   "claims_to_verify": [
-    "tool_pipeline_mem",
-    "quality_sample"
-   ],
-   "claim_check": "pending",
-   "likes": 480,
-   "downloads": 0,
-   "updated": "",
-   "url": "https://huggingface.co/facebook/DeFormer"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "neuphonic/neutts-mini-1",
-   "track": "AI语音/音频",
-   "angle": "本地语音",
-   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
-   "tier": "secondary",
-   "tool_position": "tool:audio",
-   "bucket": "avoid",
-   "score": 24,
-   "hw": {
-    "ram_tier": 16,
-    "pipeline_class": "tool:audio",
-    "reasons": [
-     "pipeline=text-to-speech → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
-    ],
-    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
-   },
-   "claims_to_verify": [
-    "tool_pipeline_mem",
-    "quality_sample"
-   ],
-   "claim_check": "pending",
-   "likes": 473,
-   "downloads": 9539,
-   "updated": "",
-   "url": "https://huggingface.co/neuphonic/neutts-mini-1"
-  },
-  {
-   "source": "GitHub",
-   "name": "erfanzar/inferrax",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 5,
-   "stars": 1004,
-   "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "updated": "2026-12-22",
-   "url": "https://github.com/erfanzar/inferrax"
-  },
-  {
-   "source": "GitHub",
-   "name": "OnlyTerp/TerpPilot",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 5,
-   "stars": 674,
-   "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/OnlyTerp/TerpPilot"
-  },
-  {
-   "source": "GitHub",
-   "name": "ramonw18/llama-stack",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 5,
-   "stars": 455,
-   "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/ramonw18/llama-stack"
-  },
-  {
-   "source": "GitHub",
-   "name": "rainworks1989/llama-cpp",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 5,
-   "stars": 455,
-   "desc": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/rainworks1989/llama-cpp"
   },
   {
    "source": "GitHub",
@@ -757,10 +543,21 @@
    "track": "开源大模型",
    "hook": "又一个能白嫖的开源大模型，本地部署实测",
    "score": 5,
-   "stars": 936,
+   "stars": 960,
    "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
    "updated": "2026-12-23",
    "url": "https://github.com/zeeekh35k/deepseek-pojia"
+  },
+  {
+   "source": "GitHub",
+   "name": "sherwinvishesh/bungee",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 5,
+   "stars": 697,
+   "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+   "updated": "2026-12-23",
+   "url": "https://github.com/sherwinvishesh/bungee"
   },
   {
    "source": "GitHub",
@@ -768,21 +565,10 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 5,
-   "stars": 7394,
+   "stars": 7891,
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "updated": "2026-12-24",
    "url": "https://github.com/yetone/alma"
-  },
-  {
-   "source": "GitHub",
-   "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "track": "AI视频/数字人",
-   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
-   "score": 5,
-   "stars": 3149,
-   "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-   "updated": "2026-12-24",
-   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
   },
   {
    "source": "GitHub",
@@ -790,7 +576,7 @@
    "track": "其他AI工具",
    "hook": "新出的AI开源项目，值不值得跟",
    "score": 5,
-   "stars": 4948,
+   "stars": 6318,
    "desc": "A code-first film studio written in Blood",
    "updated": "2026-12-25",
    "url": "https://github.com/anomalyco/bloodshot"
@@ -801,120 +587,76 @@
    "track": "无审查模型",
    "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 5,
-   "stars": 2615,
+   "stars": 3040,
    "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
    "updated": "2026-12-26",
    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
   },
   {
    "source": "GitHub",
-   "name": "ChaoTeam861/bentoml",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 4,
-   "stars": 459,
-   "desc": "BentoML; model serving and deployment framework for Python; containerized inference APIs, adaptive batching and multi-model serving. ML platform and backend teams.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/ChaoTeam861/bentoml"
+   "name": "SSS-Sunshine/QwenDive",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
+   "score": 5,
+   "stars": 378,
+   "desc": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+   "updated": "2026-12-26",
+   "url": "https://github.com/SSS-Sunshine/QwenDive"
   },
   {
    "source": "GitHub",
-   "name": "lukman-grigoriev-21/qwen-code-cli",
+   "name": "alesha-pro/Tundra",
    "track": "开源大模型",
    "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 5,
+   "stars": 340,
+   "desc": "Ampere-first LLM inference engine.",
+   "updated": "2026-12-26",
+   "url": "https://github.com/alesha-pro/Tundra"
+  },
+  {
+   "source": "GitHub",
+   "name": "Networkraclippers/AI-Image-Video-Generator",
+   "track": "无审查模型",
+   "hook": "这个模型什么都敢答？实测去审查模型的真实边界",
    "score": 4,
-   "stars": 456,
-   "desc": "For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen models and returns answers inline.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/lukman-grigoriev-21/qwen-code-cli"
+   "stars": 393,
+   "desc": "AI-powered image generator for creating adult-oriented digital artwork. - https://top-nsfw-ai.pages.dev/ Customize prompts, explore artistic styles, and bring creative ideas to life.",
+   "updated": "2026-12-23",
+   "url": "https://github.com/Networkraclippers/AI-Image-Video-Generator"
   },
   {
    "source": "GitHub",
-   "name": "cscsearching/ai-api-price-calculator",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 3,
-   "stars": 582,
-   "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
-   "updated": "2026-12-22",
-   "url": "https://github.com/cscsearching/ai-api-price-calculator"
-  },
-  {
-   "source": "GitHub",
-   "name": "realMatthewhsu/folkbench-mcp",
+   "name": "AliSharjeell/BUADive",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 3,
-   "stars": 541,
-   "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜",
-   "updated": "2026-12-22",
-   "url": "https://github.com/realMatthewhsu/folkbench-mcp"
+   "score": 4,
+   "stars": 738,
+   "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+   "updated": "2026-12-25",
+   "url": "https://github.com/AliSharjeell/BUADive"
   },
   {
    "source": "GitHub",
-   "name": "ZackO2o/WenFeng",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 3,
-   "stars": 491,
-   "desc": "WenFeng v1.19.0: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill (1M 66.9s), C=32 396.3, 0.34–1.6s loaded",
-   "updated": "2026-12-22",
-   "url": "https://github.com/ZackO2o/WenFeng"
+   "name": "EddizEge/nobody",
+   "track": "AI图像/老照片修复",
+   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
+   "score": 4,
+   "stars": 728,
+   "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+   "updated": "2026-12-27",
+   "url": "https://github.com/EddizEge/nobody"
   },
   {
    "source": "GitHub",
-   "name": "jia-jeffrey-1997/relab-vsr-s24",
+   "name": "doristeam/lossless-scaling",
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 3,
-   "stars": 463,
-   "desc": "For video editors working with vertical footage, Relab VSR S24 is the Windows tool that upscales and restores low-resolution video to sharper output.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/jia-jeffrey-1997/relab-vsr-s24"
-  },
-  {
-   "source": "GitHub",
-   "name": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
-   "track": "其他AI工具",
-   "hook": "新出的AI开源项目，值不值得跟",
-   "score": 3,
-   "stars": 459,
-   "desc": "For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3 Pro emulates the classic tube bass amp and its driven EQ in a Windows plugin.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro"
-  },
-  {
-   "source": "GitHub",
-   "name": "putramartins6/opencode-ai",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 3,
-   "stars": 458,
-   "desc": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/putramartins6/opencode-ai"
-  },
-  {
-   "source": "GitHub",
-   "name": "divyajones/zapier-mcp",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 3,
-   "stars": 456,
-   "desc": "Zapier MCP is an MCP server that lets AI assistants discover and run Zapier actions across thousands of connected apps from a single endpoint.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/divyajones/zapier-mcp"
-  },
-  {
-   "source": "GitHub",
-   "name": "Mehmet-team16/llm-cli-simonw",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 3,
-   "stars": 455,
-   "desc": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
-   "updated": "2026-12-22",
-   "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
+   "stars": 490,
+   "desc": "Upscales and frame-generates games and videos in real time on Windows with Lossless Scaling.",
+   "updated": "2026-12-23",
+   "url": "https://github.com/doristeam/lossless-scaling"
   },
   {
    "source": "GitHub",
@@ -922,10 +664,98 @@
    "track": "开源大模型",
    "hook": "又一个能白嫖的开源大模型，本地部署实测",
    "score": 3,
-   "stars": 458,
+   "stars": 461,
    "desc": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
    "updated": "2026-12-23",
    "url": "https://github.com/joranemla/dsh-pojia"
+  },
+  {
+   "source": "GitHub",
+   "name": "wangyenjen/MimicNow",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 3,
+   "stars": 354,
+   "desc": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "updated": "2026-12-23",
+   "url": "https://github.com/wangyenjen/MimicNow"
+  },
+  {
+   "source": "GitHub",
+   "name": "bharinosha/deepseek-harness-pojia",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 3,
+   "stars": 353,
+   "desc": "deepseek harness pojia — DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 相关：DSH破甲, DeepSeek Harness 破甲, deepseek harness jailbreak。",
+   "updated": "2026-12-23",
+   "url": "https://github.com/bharinosha/deepseek-harness-pojia"
+  },
+  {
+   "source": "GitHub",
+   "name": "Fluxdeskk/FluxDesk",
+   "track": "AI图像/老照片修复",
+   "hook": "老照片修复/AI出图新神器，开源免费本地跑",
+   "score": 3,
+   "stars": 349,
+   "desc": "Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypted end to end. Sharp text and quick response even on slow connections, with files, sound, SSH and a Teams serve",
+   "updated": "2026-12-23",
+   "url": "https://github.com/Fluxdeskk/FluxDesk"
+  },
+  {
+   "source": "GitHub",
+   "name": "Motionsites-AI/cinematic-scroll",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 3,
+   "stars": 474,
+   "desc": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By Moti",
+   "updated": "2026-12-25",
+   "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+  },
+  {
+   "source": "GitHub",
+   "name": "SenmuuuuW/dsh-Grind",
+   "track": "开源大模型",
+   "hook": "又一个能白嫖的开源大模型，本地部署实测",
+   "score": 3,
+   "stars": 352,
+   "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+   "updated": "2026-12-25",
+   "url": "https://github.com/SenmuuuuW/dsh-Grind"
+  },
+  {
+   "source": "GitHub",
+   "name": "Enderfga/PixRenderer",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 3,
+   "stars": 309,
+   "desc": "VAE-free streaming generative reference rendering",
+   "updated": "2026-12-25",
+   "url": "https://github.com/Enderfga/PixRenderer"
+  },
+  {
+   "source": "GitHub",
+   "name": "SandAI-org/MAGI-2",
+   "track": "AI视频/数字人",
+   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
+   "score": 3,
+   "stars": 512,
+   "desc": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "updated": "2026-12-28",
+   "url": "https://github.com/SandAI-org/MAGI-2"
+  },
+  {
+   "source": "GitHub",
+   "name": "kathaleenprahm/Disk-sentinel-cli",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 3,
+   "stars": 396,
+   "desc": "Lightweight cross-platform CLI disk health & S.M.A.R.T. sentinel that monitors SSD/NVMe wear levels, temperature anomalies, and predicts drive failure.",
+   "updated": "2026-12-28",
+   "url": "https://github.com/kathaleenprahm/Disk-sentinel-cli"
   }
  ]
 }
