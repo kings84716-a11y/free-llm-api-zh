@@ -1,12 +1,12 @@
 {
   "fetched": true,
-  "source_updated_at": "2026-12-30T11:37:52.207Z",
-  "checked_at": "2026-12-31T17:00:20+08:00",
-  "count": 18,
+  "source_updated_at": "2026-12-31T19:08:52.189Z",
+  "checked_at": "2027-01-01T17:01:23+08:00",
+  "count": 16,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
-      "health": "sick",
+      "health": "ok",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -14,7 +14,7 @@
     },
     {
       "id": "google/gemma-4-31b-it:free",
-      "health": "ok",
+      "health": "sick",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -86,9 +86,9 @@
     },
     {
       "id": "particle-ai/particle-1:free",
-      "health": "sick",
+      "health": "",
       "rate": "20 RPM · 50 RPD",
-      "data_use": null,
+      "data_use": "no-training",
       "context_window": 1048576,
       "modalities": "text,image"
     },
@@ -104,13 +104,13 @@
       "id": "prime-intellect/intellect-4:free",
       "health": "",
       "rate": "20 RPM · 50 RPD",
-      "data_use": null,
+      "data_use": "no-training",
       "context_window": 1048576,
       "modalities": "text"
     },
     {
       "id": "recursive/flint-v1.1:free",
-      "health": "ok",
+      "health": "sick",
       "rate": "20 RPM · 50 RPD",
       "data_use": "no-training",
       "context_window": 262144,
@@ -120,7 +120,7 @@
       "id": "scaledown/toolcall:free",
       "health": "sick",
       "rate": "20 RPM · 50 RPD",
-      "data_use": null,
+      "data_use": "no-training",
       "context_window": 1000000,
       "modalities": "text"
     },
@@ -128,23 +128,7 @@
       "id": "z-ai/glm-5.3:free",
       "health": "",
       "rate": "20 RPM · 50 RPD",
-      "data_use": null,
-      "context_window": 1048576,
-      "modalities": "text"
-    },
-    {
-      "id": "~recursive/flint-latest:free",
-      "health": "ok",
-      "rate": "20 RPM · 50 RPD",
-      "data_use": null,
-      "context_window": 262144,
-      "modalities": "text"
-    },
-    {
-      "id": "~z-ai/glm-latest:free",
-      "health": "",
-      "rate": "20 RPM · 50 RPD",
-      "data_use": null,
+      "data_use": "no-training",
       "context_window": 1048576,
       "modalities": "text"
     }

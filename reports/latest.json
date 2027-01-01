@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31 17:02",
+ "date": "2027-01-01 17:03",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -27,24 +27,8 @@
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-30T11:37:52.207Z",
+  "updated": "2026-12-31T19:08:52.189Z",
   "models": [
-   {
-    "id": "google/gemma-4-31b-it:free",
-    "health": "ok",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": "no-training",
-    "ctx": 262144,
-    "mod": "image,text,video"
-   },
-   {
-    "id": "google/gemma-4-26b-a4b-it:free",
-    "health": "sick",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": "no-training",
-    "ctx": 262144,
-    "mod": "image,text,video"
-   },
    {
     "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "health": "",
@@ -54,18 +38,26 @@
     "mod": "text"
    },
    {
+    "id": "google/gemma-4-31b-it:free",
+    "health": "sick",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 262144,
+    "mod": "image,text,video"
+   },
+   {
+    "id": "google/gemma-4-26b-a4b-it:free",
+    "health": "ok",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 262144,
+    "mod": "image,text,video"
+   },
+   {
     "id": "z-ai/glm-5.3:free",
     "health": "",
     "rate": "20 RPM · 50 RPD",
-    "data_use": null,
-    "ctx": 1048576,
-    "mod": "text"
-   },
-   {
-    "id": "prime-intellect/intellect-4:free",
-    "health": "",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
+    "data_use": "no-training",
     "ctx": 1048576,
     "mod": "text"
    },
@@ -78,6 +70,22 @@
     "mod": "text"
    },
    {
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "may-train",
+    "ctx": 1000000,
+    "mod": "text,image,video"
+   },
+   {
+    "id": "prime-intellect/intellect-4:free",
+    "health": "",
+    "rate": "20 RPM · 50 RPD",
+    "data_use": "no-training",
+    "ctx": 1048576,
+    "mod": "text"
+   },
+   {
     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "health": "",
     "rate": "20 RPM · 50 RPD",
@@ -87,25 +95,17 @@
    },
    {
     "id": "recursive/flint-v1.1:free",
-    "health": "ok",
+    "health": "sick",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
     "mod": "text"
    },
    {
-    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "id": "particle-ai/particle-1:free",
     "health": "",
     "rate": "20 RPM · 50 RPD",
-    "data_use": "may-train",
-    "ctx": 1000000,
-    "mod": "text,image,video"
-   },
-   {
-    "id": "particle-ai/particle-1:free",
-    "health": "sick",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
+    "data_use": "no-training",
     "ctx": 1048576,
     "mod": "text,image"
    },
@@ -113,24 +113,8 @@
     "id": "scaledown/toolcall:free",
     "health": "sick",
     "rate": "20 RPM · 50 RPD",
-    "data_use": null,
+    "data_use": "no-training",
     "ctx": 1000000,
-    "mod": "text"
-   },
-   {
-    "id": "~z-ai/glm-latest:free",
-    "health": "",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
-    "ctx": 1048576,
-    "mod": "text"
-   },
-   {
-    "id": "~recursive/flint-latest:free",
-    "health": "ok",
-    "rate": "20 RPM · 50 RPD",
-    "data_use": null,
-    "ctx": 262144,
     "mod": "text"
    },
    {
