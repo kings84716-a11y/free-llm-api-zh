@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01 17:03",
+ "date": "2027-01-02 17:00",
  "openrouter_free_models": [
   "google/gemma-4-26b-a4b-it:free",
   "google/gemma-4-31b-it:free",
@@ -23,11 +23,11 @@
  "openrouter_err": null,
  "openrouter_quota": {
   "free_tier": false,
-  "free_used": 0,
+  "free_used": 3,
   "free_limit": 1000
  },
  "clawlabs": {
-  "updated": "2026-12-31T19:08:52.189Z",
+  "updated": "2027-01-01T12:18:40.824Z",
   "models": [
    {
     "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -39,7 +39,7 @@
    },
    {
     "id": "google/gemma-4-31b-it:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -55,7 +55,7 @@
    },
    {
     "id": "z-ai/glm-5.3:free",
-    "health": "",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 1048576,
@@ -79,7 +79,7 @@
    },
    {
     "id": "prime-intellect/intellect-4:free",
-    "health": "",
+    "health": "sick",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 1048576,
@@ -95,7 +95,7 @@
    },
    {
     "id": "recursive/flint-v1.1:free",
-    "health": "sick",
+    "health": "ok",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 262144,
@@ -103,7 +103,7 @@
    },
    {
     "id": "particle-ai/particle-1:free",
-    "health": "",
+    "health": "sick",
     "rate": "20 RPM · 50 RPD",
     "data_use": "no-training",
     "ctx": 1048576,

@@ -1,14 +1,14 @@
 {
- "built_at": "2027-01-01T09:05:43.107345",
- "count": 39,
+ "built_at": "2027-01-02T09:01:52.389801",
+ "count": 36,
  "stats": {
-  "hf_total": 117,
+  "hf_total": 118,
   "hf_buckets": {
-   "avoid": 92,
-   "tool_secondary": 30,
+   "avoid": 93,
+   "tool_secondary": 31,
    "unverified": 20,
    "can_try": 5,
-   "hf_secondary": 30,
+   "hf_secondary": 31,
    "hf_secondary_kept": 12
   },
   "hf_selected": 17,
@@ -44,113 +44,7 @@
  "topics": [
   {
    "source": "HuggingFace",
-   "name": "mradermacher/Telemach-7B-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 84,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "16K 上下文",
-    "weight_gib": 4.361,
-    "ctx_comfort": 16384,
-    "peak_gib": 4.799,
-    "avail_gib": 6.7,
-    "margin_gib": 1.9,
-    "wired_headroom_gib": 7.2,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.8GiB；KV 56.0KiB/tok→@8192 0.44GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.90GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.90GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2027-01-01T07:59",
-   "url": "https://huggingface.co/mradermacher/Telemach-7B-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/MeliodasPercival_01_Inex16Calme-GGUF",
-   "track": "16GB常驻模型",
-   "angle": "翻车候选",
-   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
-   "tier": "primary",
-   "hooks": [
-    {
-     "who": "16GB Mac 用户",
-     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
-    },
-    {
-     "who": "选题跟风党",
-     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
-    }
-   ],
-   "score": 81,
-   "bucket": "can_try",
-   "hw": {
-    "ram_tier": 16,
-    "backend": "llama.cpp",
-    "daily_preset": "heavy",
-    "quant": "Q4_K_M",
-    "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 4.068,
-    "ctx_comfort": 8192,
-    "peak_gib": 5.068,
-    "avail_gib": 6.7,
-    "margin_gib": 1.63,
-    "wired_headroom_gib": 6.93,
-    "state_gib": 0.0,
-    "verdict": "ok_slow",
-    "evidence": "E2_config_file",
-    "bottleneck": "权重 2.5GiB；KV 128.0KiB/tok→@8192 1.00GiB",
-    "pipeline_class": "chat",
-    "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
-    ]
-   },
-   "claims_to_verify": [
-    "tok_s",
-    "prefill_4k_s",
-    "swap_delta_8h"
-   ],
-   "claim_check": "pending",
-   "urgency": "hot",
-   "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.63GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
-   "next_check": [],
-   "updated": "2027-01-01T04:31",
-   "url": "https://huggingface.co/mradermacher/MeliodasPercival_01_Inex16Calme-GGUF"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "mradermacher/SJT-4B-GGUF",
+   "name": "mradermacher/MFANN-phigments-slerp-1a-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -173,19 +67,20 @@
     "daily_preset": "heavy",
     "quant": "Q4_K_M",
     "ctx_comfort_text": "8K 上下文",
-    "weight_gib": 2.16,
+    "weight_gib": 1.618,
     "ctx_comfort": 8192,
-    "peak_gib": 5.16,
+    "peak_gib": 4.118,
     "avail_gib": 6.7,
-    "margin_gib": 1.54,
-    "wired_headroom_gib": 6.84,
+    "margin_gib": 2.58,
+    "wired_headroom_gib": 7.88,
     "state_gib": 0.0,
     "verdict": "smooth",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 1.3GiB；KV 384.0KiB/tok→@8192 3.00GiB",
+    "bottleneck": "权重 1.0GiB；KV 320.0KiB/tok→@8192 2.50GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "Q4_K_M 档常驻余量只剩 1.54GiB（<3.0）→ 能开、不能常驻（贴边，待真机）"
+     "Q4_K_M 档常驻余量只剩 2.58GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+     "体积 1.62GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
     ]
    },
    "claims_to_verify": [
@@ -196,14 +91,67 @@
    "claim_check": "pending",
    "urgency": "hot",
    "storyboard_ref": null,
-   "values": "Q4_K_M 档常驻余量只剩 1.54GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
+   "values": "Q4_K_M 档常驻余量只剩 2.58GiB（<3.0）→ 能开、不能常驻（贴边，待真机）",
    "next_check": [],
-   "updated": "2027-01-01T06:52",
-   "url": "https://huggingface.co/mradermacher/SJT-4B-GGUF"
+   "updated": "2027-01-02T08:22",
+   "url": "https://huggingface.co/mradermacher/MFANN-phigments-slerp-1a-GGUF"
   },
   {
    "source": "HuggingFace",
-   "name": "mradermacher/Atropos-0.8B-GGUF",
+   "name": "mradermacher/hofdichter-i1-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q2_K_S 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 57,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q2_K_S",
+    "ctx_comfort_text": "4K 上下文",
+    "weight_gib": 5.02,
+    "ctx_comfort": 4096,
+    "peak_gib": 6.27,
+    "avail_gib": 6.7,
+    "margin_gib": 0.43,
+    "wired_headroom_gib": 5.73,
+    "state_gib": 0.0,
+    "verdict": "demo",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 3.3GiB；KV 160.0KiB/tok→@8192 1.25GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "4K 上下文（Q2_K_S 5.02GiB + KV @8K 1.25G 已超可用 6.70GiB）→ 短任务可试"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "4K 上下文（Q2_K_S 5.02GiB + KV @8K 1.25G 已超可用 6.70GiB）→ 短任务可试",
+   "next_check": [],
+   "updated": "2027-01-02T08:12",
+   "url": "https://huggingface.co/mradermacher/hofdichter-i1-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/ThoxEdge-0.5B-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -218,7 +166,7 @@
      "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
     }
    ],
-   "score": 54,
+   "score": 48,
    "bucket": "can_try",
    "hw": {
     "ram_tier": 16,
@@ -226,19 +174,19 @@
     "daily_preset": "heavy",
     "quant": "Q4_K_M",
     "ctx_comfort_text": "64K 上下文",
-    "weight_gib": 0.499,
+    "weight_gib": 0.37,
     "ctx_comfort": 65536,
-    "peak_gib": 0.628,
+    "peak_gib": 0.464,
     "avail_gib": 6.7,
-    "margin_gib": 6.07,
-    "wired_headroom_gib": 11.37,
-    "state_gib": 0.035,
+    "margin_gib": 6.24,
+    "wired_headroom_gib": 11.54,
+    "state_gib": 0.0,
     "verdict": "smooth",
     "evidence": "E2_config_file",
-    "bottleneck": "权重 0.4GiB；MTP 1 层(+2.0KiB/tok KV)；KV 12.0KiB/tok→@8192 0.09GiB；SSM 状态 0.02GiB(float32)",
+    "bottleneck": "权重 0.3GiB；KV 12.0KiB/tok→@8192 0.09GiB",
     "pipeline_class": "chat",
     "reasons": [
-     "体积 0.50GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+     "体积 0.37GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
     ]
    },
    "claims_to_verify": [
@@ -249,14 +197,67 @@
    "claim_check": "pending",
    "urgency": "hot",
    "storyboard_ref": null,
-   "values": "体积 0.50GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "values": "体积 0.37GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
    "next_check": [],
-   "updated": "2027-01-01T04:34",
-   "url": "https://huggingface.co/mradermacher/Atropos-0.8B-GGUF"
+   "updated": "2027-01-02T07:05",
+   "url": "https://huggingface.co/mradermacher/ThoxEdge-0.5B-GGUF"
   },
   {
    "source": "HuggingFace",
-   "name": "mradermacher/TBAC-VLR1-3B-preview-GGUF",
+   "name": "mradermacher/valkyria_assistent_model_v3-Falcon3-Based-GGUF",
+   "track": "16GB常驻模型",
+   "angle": "翻车候选",
+   "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
+   "tier": "primary",
+   "hooks": [
+    {
+     "who": "16GB Mac 用户",
+     "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账"
+    },
+    {
+     "who": "选题跟风党",
+     "hook": "热搜上的 Q4_K_M 在 16GB 上到底挂不挂得住——一次算给你看"
+    }
+   ],
+   "score": 48,
+   "bucket": "can_try",
+   "hw": {
+    "ram_tier": 16,
+    "backend": "llama.cpp",
+    "daily_preset": "heavy",
+    "quant": "Q4_K_M",
+    "ctx_comfort_text": "64K 上下文",
+    "weight_gib": 0.984,
+    "ctx_comfort": 65536,
+    "peak_gib": 1.546,
+    "avail_gib": 6.7,
+    "margin_gib": 5.15,
+    "wired_headroom_gib": 10.45,
+    "state_gib": 0.0,
+    "verdict": "smooth",
+    "evidence": "E2_config_file",
+    "bottleneck": "权重 0.7GiB；KV 72.0KiB/tok→@8192 0.56GiB",
+    "pipeline_class": "chat",
+    "reasons": [
+     "体积 0.98GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）"
+    ]
+   },
+   "claims_to_verify": [
+    "tok_s",
+    "prefill_4k_s",
+    "swap_delta_8h"
+   ],
+   "claim_check": "pending",
+   "urgency": "hot",
+   "storyboard_ref": null,
+   "values": "体积 0.98GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
+   "next_check": [],
+   "updated": "2027-01-02T07:07",
+   "url": "https://huggingface.co/mradermacher/valkyria_assistent_model_v3-Falcon3-Based-GGUF"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "mradermacher/ViViDLayout3b_v1-GGUF",
    "track": "16GB常驻模型",
    "angle": "翻车候选",
    "hook": "看着能跑其实挂不住：16GB 上这个模型的真实内存账",
@@ -304,8 +305,8 @@
    "storyboard_ref": null,
    "values": "体积 1.80GiB 不在甜点区 [2.0,10.0]（能力/体积不在甜点区，真机读数也翻不了盘）",
    "next_check": [],
-   "updated": "2027-01-01T08:06",
-   "url": "https://huggingface.co/mradermacher/TBAC-VLR1-3B-preview-GGUF"
+   "updated": "2027-01-02T08:21",
+   "url": "https://huggingface.co/mradermacher/ViViDLayout3b_v1-GGUF"
   },
   {
    "source": "HuggingFace",
@@ -330,8 +331,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 18319,
-   "downloads": 3953660,
+   "likes": 18507,
+   "downloads": 3978334,
    "updated": "",
    "url": "https://huggingface.co/Lightricks/LTX-2.5"
   },
@@ -358,8 +359,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 9952,
-   "downloads": 842045,
+   "likes": 10015,
+   "downloads": 812211,
    "updated": "",
    "url": "https://huggingface.co/facebook/sam3"
   },
@@ -386,8 +387,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 7950,
-   "downloads": 7308546,
+   "likes": 7992,
+   "downloads": 7310937,
    "updated": "",
    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
   },
@@ -414,8 +415,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 6470,
-   "downloads": 1256045,
+   "likes": 6575,
+   "downloads": 1260314,
    "updated": "",
    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
   },
@@ -442,10 +443,38 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 4321,
-   "downloads": 567351,
+   "likes": 4382,
+   "downloads": 561456,
    "updated": "",
    "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m"
+  },
+  {
+   "source": "HuggingFace",
+   "name": "TelegramMessenger/TinyASR",
+   "track": "AI语音/音频",
+   "angle": "本地语音",
+   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
+   "tier": "secondary",
+   "tool_position": "tool:audio",
+   "bucket": "avoid",
+   "score": 60,
+   "hw": {
+    "ram_tier": 16,
+    "pipeline_class": "tool:audio",
+    "reasons": [
+     "pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
+    ],
+    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
+   },
+   "claims_to_verify": [
+    "tool_pipeline_mem",
+    "quality_sample"
+   ],
+   "claim_check": "pending",
+   "likes": 4333,
+   "downloads": 284439,
+   "updated": "",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR"
   },
   {
    "source": "HuggingFace",
@@ -470,8 +499,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 2729,
-   "downloads": 2116146,
+   "likes": 2784,
+   "downloads": 2139767,
    "updated": "",
    "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
   },
@@ -484,7 +513,7 @@
    "tier": "secondary",
    "tool_position": "tool:image",
    "bucket": "avoid",
-   "score": 51,
+   "score": 52,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:image",
@@ -498,38 +527,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 2183,
-   "downloads": 674653,
+   "likes": 2239,
+   "downloads": 684507,
    "updated": "",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
-  },
-  {
-   "source": "HuggingFace",
-   "name": "TelegramMessenger/TinyASR",
-   "track": "AI语音/音频",
-   "angle": "本地语音",
-   "hook": "本地语音/音频新模型：不用付费 API 能做到什么程度",
-   "tier": "secondary",
-   "tool_position": "tool:audio",
-   "bucket": "avoid",
-   "score": 50,
-   "hw": {
-    "ram_tier": 16,
-    "pipeline_class": "tool:audio",
-    "reasons": [
-     "pipeline=automatic-speech-recognition → 工具位（语音），不是文本助手；它的显存账只算权重，不能当常驻 chat 推荐"
-    ],
-    "notes": "工具位模型：不按 chat 常驻账估值；显存账需按扩散/语音管线单独算"
-   },
-   "claims_to_verify": [
-    "tool_pipeline_mem",
-    "quality_sample"
-   ],
-   "claim_check": "pending",
-   "likes": 3832,
-   "downloads": 0,
-   "updated": "",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR"
   },
   {
    "source": "HuggingFace",
@@ -540,7 +541,7 @@
    "tier": "secondary",
    "tool_position": "tool:other",
    "bucket": "avoid",
-   "score": 42,
+   "score": 43,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:other",
@@ -554,8 +555,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1286,
-   "downloads": 116020,
+   "likes": 1325,
+   "downloads": 118232,
    "updated": "",
    "url": "https://huggingface.co/apple/FLiTo"
   },
@@ -568,7 +569,7 @@
    "tier": "secondary",
    "tool_position": "tool:audio",
    "bucket": "avoid",
-   "score": 40,
+   "score": 41,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:audio",
@@ -582,8 +583,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 1026,
-   "downloads": 22587,
+   "likes": 1121,
+   "downloads": 24637,
    "updated": "",
    "url": "https://huggingface.co/neuphonic/neutts-mini-1"
   },
@@ -610,8 +611,8 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 807,
-   "downloads": 53247,
+   "likes": 847,
+   "downloads": 54640,
    "updated": "",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
   },
@@ -624,7 +625,7 @@
    "tier": "secondary",
    "tool_position": "tool:other",
    "bucket": "avoid",
-   "score": 29,
+   "score": 31,
    "hw": {
     "ram_tier": 16,
     "pipeline_class": "tool:other",
@@ -638,43 +639,10 @@
     "quality_sample"
    ],
    "claim_check": "pending",
-   "likes": 985,
-   "downloads": 3182,
+   "likes": 1121,
+   "downloads": 6204,
    "updated": "",
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
-  },
-  {
-   "source": "GitHub",
-   "name": "alesha-pro/Tundra",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 5,
-   "stars": 481,
-   "desc": "Ampere-first LLM inference engine.",
-   "updated": "2026-12-26",
-   "url": "https://github.com/alesha-pro/Tundra"
-  },
-  {
-   "source": "GitHub",
-   "name": "SSS-Sunshine/QwenDive",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 5,
-   "stars": 435,
-   "desc": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
-   "updated": "2026-12-26",
-   "url": "https://github.com/SSS-Sunshine/QwenDive"
-  },
-  {
-   "source": "GitHub",
-   "name": "skydivelight/SkydiveLight",
-   "track": "AI视频/数字人",
-   "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
-   "score": 5,
-   "stars": 301,
-   "desc": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
-   "updated": "2026-12-26",
-   "url": "https://github.com/skydivelight/SkydiveLight"
   },
   {
    "source": "GitHub",
@@ -682,7 +650,7 @@
    "track": "AI图像/老照片修复",
    "hook": "老照片修复/AI出图新神器，开源免费本地跑",
    "score": 5,
-   "stars": 1266,
+   "stars": 1314,
    "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
    "updated": "2026-12-27",
    "url": "https://github.com/EddizEge/nobody"
@@ -693,7 +661,7 @@
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 5,
-   "stars": 429,
+   "stars": 483,
    "desc": "English text to speech in 254 KB, engine included. Plain C99.",
    "updated": "2026-12-27",
    "url": "https://github.com/kantiai/kanti-tts"
@@ -704,7 +672,7 @@
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 5,
-   "stars": 727,
+   "stars": 787,
    "desc": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
    "updated": "2026-12-28",
    "url": "https://github.com/kevinzhow/mili-tts"
@@ -715,7 +683,7 @@
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 5,
-   "stars": 2165,
+   "stars": 2181,
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "updated": "2026-12-29",
    "url": "https://github.com/andrew-babo/gflow4ai"
@@ -726,10 +694,32 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 5,
-   "stars": 4391,
+   "stars": 5640,
    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
    "updated": "2026-12-30",
    "url": "https://github.com/DeadInternetStudios/wet-pixels"
+  },
+  {
+   "source": "GitHub",
+   "name": "Accio-org/SkyCUA",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 5,
+   "stars": 1343,
+   "desc": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+   "updated": "2026-12-30",
+   "url": "https://github.com/Accio-org/SkyCUA"
+  },
+  {
+   "source": "GitHub",
+   "name": "toyxyz/Anime-Character-AI-Guide",
+   "track": "AI Agent",
+   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "score": 5,
+   "stars": 902,
+   "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "updated": "2026-12-30",
+   "url": "https://github.com/toyxyz/Anime-Character-AI-Guide"
   },
   {
    "source": "GitHub",
@@ -737,7 +727,7 @@
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 5,
-   "stars": 996,
+   "stars": 979,
    "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
    "updated": "2026-12-31",
    "url": "https://github.com/destacalestari56/wan-motion-review"
@@ -748,7 +738,7 @@
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 5,
-   "stars": 863,
+   "stars": 857,
    "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
    "updated": "2026-12-31",
    "url": "https://github.com/indahcajames65/wan-video-cost-comparison"
@@ -759,54 +749,43 @@
    "track": "AI视频/数字人",
    "hook": "本地跑AI视频/数字人，新出的这个项目什么水平",
    "score": 4,
-   "stars": 834,
+   "stars": 854,
    "desc": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
    "updated": "2026-12-28",
    "url": "https://github.com/SandAI-org/MAGI-2"
   },
   {
    "source": "GitHub",
-   "name": "toyxyz/Anime-Character-AI-Guide",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "name": "mahimairaja/tinyasr.blood",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
    "score": 4,
-   "stars": 662,
-   "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "stars": 322,
+   "desc": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
    "updated": "2026-12-30",
-   "url": "https://github.com/toyxyz/Anime-Character-AI-Guide"
+   "url": "https://github.com/mahimairaja/tinyasr.blood"
   },
   {
    "source": "GitHub",
-   "name": "lusor-ai/blood-phone",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 3,
-   "stars": 444,
-   "desc": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
-   "updated": "2026-12-26",
-   "url": "https://github.com/lusor-ai/blood-phone"
+   "name": "di404/lvdou-tts",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
+   "score": 4,
+   "stars": 603,
+   "desc": "绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行",
+   "updated": "2026-12-31",
+   "url": "https://github.com/di404/lvdou-tts"
   },
   {
    "source": "GitHub",
-   "name": "raihankhan-rk/bloodwright",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
+   "name": "ecooxai/nixbox",
+   "track": "AI语音/音乐",
+   "hook": "语音克隆/配音新方案，不用付费API",
    "score": 3,
-   "stars": 324,
-   "desc": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
-   "updated": "2026-12-26",
-   "url": "https://github.com/raihankhan-rk/bloodwright"
-  },
-  {
-   "source": "GitHub",
-   "name": "r00tw00t/AnviLLM",
-   "track": "开源大模型",
-   "hook": "又一个能白嫖的开源大模型，本地部署实测",
-   "score": 3,
-   "stars": 310,
-   "desc": "Local AI chat app for Windows, written in Rust. Runs Qwen4 35B-A3B on a 6 GB GPU with 16 GB RAM, no server needed.",
-   "updated": "2026-12-26",
-   "url": "https://github.com/r00tw00t/AnviLLM"
+   "stars": 319,
+   "desc": "Arch Linux desktop as an ordinary Android app: no root, no VM, GPU accelerated on Snapdragon. camera microphone audio all work in nixbox.",
+   "updated": "2026-12-28",
+   "url": "https://github.com/ecooxai/nixbox"
   },
   {
    "source": "GitHub",
@@ -814,7 +793,7 @@
    "track": "AI图像/老照片修复",
    "hook": "老照片修复/AI出图新神器，开源免费本地跑",
    "score": 3,
-   "stars": 340,
+   "stars": 447,
    "desc": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
    "updated": "2026-12-29",
    "url": "https://github.com/sunmodza/picgrep"
@@ -825,21 +804,32 @@
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 3,
-   "stars": 325,
+   "stars": 349,
    "desc": "Spool is open-source Rust middleware for running AI agent swarms. Define a task in Python and switch protocols in YAML.",
    "updated": "2026-12-29",
    "url": "https://github.com/matt-quant-heads-io/spool"
   },
   {
    "source": "GitHub",
-   "name": "Accio-org/SkyCUA",
+   "name": "Keven-Crick/hardwire",
    "track": "AI Agent",
    "hook": "Agent又出新玩法，这个开源项目值得抄",
    "score": 3,
-   "stars": 384,
-   "desc": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+   "stars": 304,
+   "desc": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable c",
+   "updated": "2026-12-29",
+   "url": "https://github.com/Keven-Crick/hardwire"
+  },
+  {
+   "source": "GitHub",
+   "name": "enzoreael/freeside",
+   "track": "其他AI工具",
+   "hook": "新出的AI开源项目，值不值得跟",
+   "score": 3,
+   "stars": 488,
+   "desc": "On-device IPA signer and installer for iPhone, powered by lara-f2 / lara-nonce",
    "updated": "2026-12-30",
-   "url": "https://github.com/Accio-org/SkyCUA"
+   "url": "https://github.com/enzoreael/freeside"
   },
   {
    "source": "GitHub",
@@ -854,36 +844,14 @@
   },
   {
    "source": "GitHub",
-   "name": "mahimairaja/tinyasr.blood",
-   "track": "AI语音/音乐",
-   "hook": "语音克隆/配音新方案，不用付费API",
-   "score": 3,
-   "stars": 280,
-   "desc": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
-   "updated": "2026-12-30",
-   "url": "https://github.com/mahimairaja/tinyasr.blood"
-  },
-  {
-   "source": "GitHub",
    "name": "KinGao294/voicedive",
    "track": "AI语音/音乐",
    "hook": "语音克隆/配音新方案，不用付费API",
    "score": 3,
-   "stars": 359,
+   "stars": 484,
    "desc": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac,",
    "updated": "2026-12-31",
    "url": "https://github.com/KinGao294/voicedive"
-  },
-  {
-   "source": "GitHub",
-   "name": "Keven-Crick/hardwire",
-   "track": "AI Agent",
-   "hook": "Agent又出新玩法，这个开源项目值得抄",
-   "score": 2,
-   "stars": 291,
-   "desc": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable c",
-   "updated": "2026-12-29",
-   "url": "https://github.com/Keven-Crick/hardwire"
   }
  ]
 }
